@@ -274,6 +274,22 @@ Cusack's 2020 scholarly article reports that Lance Howard Whitaker conducted a 1
 
 **Next tests:** retrieve the cited thesis through ordinary library access; identify the original 1961 study/report and its commissioning body; verify Whitaker's exact appointment and professional status at the time; and compare with hospital annual reports, licensing records, and university/hospital archives.
 
+### 5.1B New scholarly source and Whitaker chronology cross-check (3 December 2026)
+
+**New publication:** “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” Journal of Australian Studies, published online 14 April 2026, DOI 10.1080/14443058.2026.2655773. This is a recent scholarly synthesis and cites original records and earlier research. For this index, use it only for non-operational historical, biographical, institutional, and archival leads.
+
+**New Whitaker bankruptcy cross-check:** The 2026 article cites “Bankruptcy District of the State of Victoria: Sequestration Orders,” Commonwealth of Australia Gazette, 29 May 1969, NLA newspaper-article identifier 241051587, and reports a bankruptcy in May 1969. The index already records a 1974 Gazette notice for proceeding 181/69, concerning Lance Howard Whitaker, 34 Rowland Street, Kew, medical practitioner, dated 14 May 1974.
+
+**Interpretation:** These references may describe different stages of the same proceeding: the 181/69 file number is consistent with a proceeding initiated in 1969 and a later 1974 notice. This is a plausible reconciliation, not yet a proven one. Do not create two separate bankruptcies unless the 1969 and 1974 Gazette entries show distinct proceedings.
+
+**Verification tasks:**
+1. Retrieve the 29 May 1969 Gazette page and transcribe the exact Whitaker entry, proceeding number, and notice type.
+2. Compare it with the 11 June 1974 Gazette, No. 48, page 28, entry 181/69, dated 14 May 1974.
+3. Search intervening Gazette notices for the same proceeding number and name.
+4. Update the existing bankruptcy record only after the sequence is established.
+
+**Additional chronology reported by the 2026 article:** Whitaker reportedly left Melbourne for a Mayday Hills appointment in 1970. Treat the appointment date and title as a lead to appointment, payroll, staff-register, and hospital administrative records; do not infer the exact date of his departure from the Family solely from the article.
+
 ### 5.2 Lance Howard Whitaker — official-record leads
 
 1. **Victorian Government Gazette, 1951:** lists Lance Howard Whitaker, medical registration no. 6176, registered 7 October 1947, MB BS Melbourne 1947, address 12 The Ridgeway, Ivanhoe. Legacy refs: `turn192658search38`, `turn550672search54`, `turn596344search17`.
@@ -805,6 +821,26 @@ The following identifiers were generated in earlier working drafts and are **not
 
 ---
 
+### 13.1A Priority PROV private-hospital and building-record series (new, 3 December 2026)
+
+A high-value archival route is Victorian government recordkeeping for private hospitals and privately operated public buildings. Search these series by institution name, known address variants, proprietor names, and date ranges. The series descriptions do not establish that Newhaven is present; item-level catalogue searches are still required.
+
+- VPRS 14844 — predecessor Hospital and Charities Board / Health Commission files; series material was progressively removed from 1955 onward into VPRS 14845. The series may contain earlier institutional records. Confirm the exact series title, date span, agency and item list in PROV's catalogue before ordering.
+- VPRS 14845 — Agency Files: Multiple Number; records relating to private hospitals, 1955–1986. ResearchData.edu.au's series description says it excludes files relating to private hospitals documented in VPRS 14844, and notes that some contents may extend back to 1923 through inherited records.
+- VPRS 14846 — policy matters for health institutions and benevolent societies; potentially relevant for sector-wide rules and administrative context, not necessarily Newhaven-specific.
+- Public Building Files and Plans — PROV states this series includes privately operated hospitals and records from the 1920s to 1988, often including building name, address, plans, correspondence, and health/safety compliance matters. Search Newhaven and address variants independently.
+- VPRS 5344 — building plans and blue-line drawings of public hospitals; likely not the first-choice series for a private hospital, but use only if a government project or later public-hospital connection is established.
+
+**Important scope distinction:** PROV's health guide says it does not hold records of non-government privately run institutions as institutional archives. That does not mean it holds no government-created records about them. VPRS 14844/14845 and Public Building Files are government-created regulatory/administrative records that may survive even where the private operator's own archive does not.
+
+**Priority catalogue search terms:** Newhaven; Newhaven Private Hospital; Newhaven Clinic; Normanby Road; East Kew; Kew; Vilimek / Villimek; Whitaker; Mackay. Test each independently and record exact catalogue hits and no-hit searches.
+
+**Sources:**
+- PROV, “Health and welfare,” last updated 20 November 2024: https://prov.vic.gov.au/explore-collection/explore-topic/health-and-welfare
+- PROV, “Public building files and plans”: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- ResearchData.edu.au, VPRS 14845 series description: https://researchdata.edu.au/vprs-14845-agency-multiple-number/148720
+- PROV, “Hospital patient records”: https://prov.vic.gov.au/explore-collection/explore-topic/health-and-welfare/hospital-patient-records
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -838,6 +874,10 @@ The following source references were present in prior working conversation conte
 - **Derivative survivor-account repost:** “Wikifreaks, Pt. 1 ‘Eat.Pray.Leak’,” psychedelicdungeon, 2 September 2010. Retain as a repost/provenance lead only; authenticate against the 1995 memoir.
 
 ## 15. Change log
+
+- **3 December 2026:** Added a new scholarly Whitaker/Mayday Hills source, flagged a likely but unverified reconciliation between the 1969 Gazette bankruptcy notice and the 1974 Gazette proceeding 181/69, and added a high-priority PROV archival route covering VPRS 14844, VPRS 14845, VPRS 14846 and Public Building Files. Clarified the difference between private institutional archives and government-created regulatory records concerning private institutions.
+
+
 
 ### 3 December 2026 — initial repository population
 - Created this single-file master index from the research context available in the active conversation.
