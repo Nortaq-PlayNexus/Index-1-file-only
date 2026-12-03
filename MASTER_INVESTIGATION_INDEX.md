@@ -2918,3 +2918,60 @@ It also summarises the institutional model, including the later development of t
 - **Australian Dictionary of Evangelical Biography**, Darrell Paproth, “John Moore Griffiths”: https://sites.google.com/view/australian-dictionary-of-evang/g/griffiths-john-moore-1855-1943 . Explicit parentage and Bolivia/Egypt summary; secondary biographical source.
 
 - 2026-12-03: Added §13.48 / §14.44 for the January 1926 contemporary missionary report. Strengthened the Egypt-to-Bolivia chronology and family cross-check; retained uncertainty over the 1926 versus 1927 Bolivia departure dates and the later Iran posting.
+
+
+### 13.49 Norman James Griffiths medical-register address chronology: 86 Normanby Road (1934) followed by 94 Doncaster Road, North Balwyn (1946–1967)
+
+**New primary-source cross-check:** the 1934, 1946, 1949, 1953 and 1954 Victorian Government medical registers and the 1967 estate notice now provide a longer professional-register address sequence for Norman James Griffiths.
+
+- **1934 register:** *Victoria Government Gazette*, 31 January 1934, register of medical practitioners, certificate no. **3952**, registration 7 May 1925, Norman James Griffiths, address **86 Normanby Road, East Kew, E.4**, qualification M.B., B.S., Melbourne 1925.
+- **1946 register:** *Victoria Government Gazette*, 31 January 1946, certificate no. **3952**, same registration date and qualification, address **94 Doncaster Road, North Balwyn**.
+- **1949 register:** *Victoria Government Gazette*, 28 January 1949, certificate no. **3952**, address **94 Doncaster Road, North Balwyn**.
+- **1953 register:** *Victoria Government Gazette*, 30 January 1953, certificate no. **3952**, address **94 Doncaster Road, North Balwyn**. The OCR/search extraction transcribes the certificate number as “2952” in one result, but visual inspection of the scanned Gazette page shows **3952**; the 1946 and 1954 registers also print 3952. Record 3952 as the verified number and note the 1953 OCR error.
+- **1954 register:** *Victoria Government Gazette*, 29 January 1954, certificate no. **3952**, address **94 Doncaster Road, North Balwyn**.
+- **1967 estate notice:** *Victoria Government Gazette*, 15 November 1967, describes Norman James Griffiths as a medical practitioner, late of 94 Doncaster Road, North Balwyn, who died 6 July 1967; his widow Muriel Elizabeth Griffiths and medical practitioner David Bruce Griffiths are named as executors.
+
+**What this sequence establishes:** the 1934 and later entries carry the same full name, certificate number, registration date and qualification, making it strong documentary continuity for the same registered practitioner. The published professional-register address changed from 86 Normanby Road in 1934 to 94 Doncaster Road by the 1946 register. The precise date of change is not established by the records inspected; it occurred sometime after the 1934 register snapshot and no later than 31 January 1946. The 1946–1954 registers and 1967 estate notice consistently use 94 Doncaster Road.
+
+**Crucial limitation:** a register's “address” is not necessarily a consulting-room address and does not, without corroboration, establish that a doctor treated patients at that property. The 1934 entry proves that the Medical Board's published register recorded Norman at 86 Normanby Road at that time. It does not establish that Goldthorns operated as a clinic, surgery, hospital, psychiatric facility or Newhaven predecessor. The later 94 Doncaster Road entries are consistent with the KHS account that Norman eventually settled in Balwyn and practised there, but do not by themselves prove the exact nature of the address.
+
+**Missionary-family clarification:** KHS Newsletter No.120 places Norman James (c.1901–1967) in Bolivia and later Iran. The same article separately states that his brother **Leslie George Griffiths** was stationed at Isfahan, Iran, with his family in 1938 and was killed there with his son in 1942. ADEB likewise separately identifies Dr Leslie as killed in Iran while serving with CMS and Dr Norman as a missionary in Bolivia and Egypt. These are two distinct brothers and two distinct biographies. Do not transfer Leslie's Isfahan station or 1942 death to Norman. KHS's statement that Norman was “also working in Iran” is a separate secondary-source claim, but contemporary primary confirmation of Norman's Iran posting has not yet been found.
+
+**Updated evidentiary status:**
+- **FACT:** the 1934 medical register lists Norman James Griffiths, certificate 3952, at 86 Normanby Road, East Kew.
+- **FACT:** the 1946, 1949, 1953 and 1954 medical registers list Norman James Griffiths, certificate 3952, at 94 Doncaster Road, North Balwyn.
+- **FACT:** the 1967 estate notice identifies Norman James Griffiths as a medical practitioner, late of 94 Doncaster Road, and records his death on 6 July 1967.
+- **STRONGLY SUPPORTED:** the 1934–1954 register entries and 1967 estate notice refer to the same practitioner, due to matching full name, registration certificate/date and qualification.
+- **NOT ESTABLISHED:** the exact date or reason for the move from the 86 Normanby Road register address to 94 Doncaster Road; whether the 1934 address was residential, correspondence or consulting; whether he practised at Goldthorns; any clinic/hospital operation at the site; any Newhaven connection.
+- **REPORTED (secondary):** Norman later worked in Iran, according to KHS; no contemporary posting record yet located.
+- **FACT (secondary-source content):** KHS and ADEB distinguish Norman's missionary career from brother Leslie's separate Iran posting and death in 1942.
+
+**Next tests:**
+1. Search the 1935–1945 annual medical registers to narrow the first year in which 94 Doncaster Road appears and establish the last year 86 Normanby Road appears.
+2. Search Sands & McDougall directories and electoral/rate records for 86 Normanby Road and 94 Doncaster Road in the 1930s–1940s, using only historical public records.
+3. Seek the Medical Board's original practitioner registration/change-of-address records if retained; this could establish when the registered address was amended.
+4. Seek mission society annual reports or contemporary newsletters naming Norman and Muriel in Iran, keeping Norman's record distinct from Leslie's Isfahan posting.
+5. Continue to treat the Goldthorns medical-use hypothesis as unproven unless independent property, licensing, directory or institutional records support it.
+
+**Sources:**
+- *Victoria Government Gazette*, No.13, 31 January 1934, register of medical practitioners, printed p.267–268: https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Norman James Griffiths, certificate 3952, address 86 Normanby Road, East Kew.
+- *Victoria Government Gazette*, No.18, 31 January 1946, register of medical practitioners, printed p.305: https://gazette.slv.vic.gov.au/images/1946/V/general/18.pdf . Norman James Griffiths, certificate 3952, address 94 Doncaster Road, North Balwyn.
+- *Victoria Government Gazette*, No.47, 28 January 1949, register of medical practitioners, printed p.319: https://gazette.slv.vic.gov.au/images/1949/V/general/47.pdf . Norman James Griffiths, certificate 3952, address 94 Doncaster Road, North Balwyn.
+- *Victoria Government Gazette*, No.21, 30 January 1953, register of medical practitioners, printed p.331: https://gazette.slv.vic.gov.au/images/1953/V/general/21.pdf . Norman James Griffiths, certificate 3952 (visually verified from scan; OCR/search text has one digit error), address 94 Doncaster Road, North Balwyn.
+- *Victoria Government Gazette*, No.37, 29 January 1954, register of medical practitioners, printed p.608: https://gazette.slv.vic.gov.au/images/1954/V/general/37.pdf . Norman James Griffiths, certificate 3952, address 94 Doncaster Road, North Balwyn.
+- *Victoria Government Gazette*, No.87, 15 November 1967, estate notice, printed p.3499: https://gazette.slv.vic.gov.au/images/1967/V/general/87.pdf . Norman James Griffiths, medical practitioner, late of 94 Doncaster Road, North Balwyn; died 6 July 1967.
+- Suzanne McWha, “The Griffiths of Kew: tea retailers and philanthropists,” *Kew Historical Society Newsletter*, No.120, September 2017, pp.4–5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Separately describes Norman's Bolivia/Iran missionary work and Leslie's Isfahan posting/death in 1942.
+- Darrell Paproth, “John Moore Griffiths (1855–1943),” *Australian Dictionary of Evangelical Biography*: https://sites.google.com/view/australian-dictionary-of-evang/g/griffiths-john-moore-1855-1943 . Distinguishes Dr Leslie's Iran death and Dr Norman's Bolivia/Egypt missionary career.
+
+### 14.45 Norman James Griffiths medical-register address sequence and missionary distinction
+
+- **1934 Victorian medical register**, *Victoria Government Gazette*, 31 January 1934, pp.267–268: https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Norman James Griffiths, certificate 3952, registered 7 May 1925, address 86 Normanby Road, East Kew.
+- **1946 Victorian medical register**, *Victoria Government Gazette*, 31 January 1946, p.305: https://gazette.slv.vic.gov.au/images/1946/V/general/18.pdf . Same name/certificate/registration date/qualification; address 94 Doncaster Road, North Balwyn.
+- **1949 Victorian medical register**, *Victoria Government Gazette*, 28 January 1949: https://gazette.slv.vic.gov.au/images/1949/V/general/47.pdf . Same name and certificate; 94 Doncaster Road, North Balwyn.
+- **1953 Victorian medical register**, *Victoria Government Gazette*, 30 January 1953, p.331: https://gazette.slv.vic.gov.au/images/1953/V/general/21.pdf . Same practitioner and 94 Doncaster Road. OCR result shows certificate 2952, but scan visually reads 3952; corroborated by adjacent years.
+- **1954 Victorian medical register**, *Victoria Government Gazette*, 29 January 1954, p.608: https://gazette.slv.vic.gov.au/images/1954/V/general/37.pdf . Same practitioner, certificate 3952, 94 Doncaster Road.
+- **1967 estate notice**, *Victoria Government Gazette*, 15 November 1967, p.3499: https://gazette.slv.vic.gov.au/images/1967/V/general/87.pdf . Norman James Griffiths, medical practitioner, late of 94 Doncaster Road, died 6 July 1967.
+- **Kew Historical Society Newsletter No.120**, September 2017, pp.4–5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Distinguishes Norman James's Bolivia/Iran missionary work from brother Leslie George's separate Isfahan posting and 1942 death.
+- **Australian Dictionary of Evangelical Biography**, John Moore Griffiths entry: https://sites.google.com/view/australian-dictionary-of-evang/g/griffiths-john-moore-1855-1943 . Distinguishes Norman's Bolivia/Egypt missionary career from Leslie's Iran death.
+
+- 2026-12-03: Added §13.49 / §14.45 documenting the 1934-to-1946 change in Norman James Griffiths' registered address, consistent 1946–1954 North Balwyn entries and 1967 estate address. Clarified that Leslie and Norman are separate brothers with distinct Iran evidence; Goldthorns medical use remains unproven.
