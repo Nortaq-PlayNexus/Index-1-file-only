@@ -2713,3 +2713,33 @@ It also summarises the institutional model, including the later development of t
 - **Boroondara Planning Scheme, HO schedule:** https://planning-schemes.app.planning.vic.gov.au/Boroondara/histories/VC308/ordinance/19368191 . HO102 identifies Formerly Goldthorns, 86 Normanby Road; HO109 separately identifies Former Willsmere Hospital.
 
 - 2026-12-03: Added §13.43 / §14.39 with the 1891 Griffiths occupancy and 1895 alteration baseline, explicitly quarantined Parkhill Road title references from the Goldthorns parcel, and documented LANDATA's predecessor-title research method. No title search was purchased or represented as completed.
+
+
+### 13.44 Government medical register address entry: Norman James Griffiths at 86 Normanby Road (1934 publication; registration 1925)
+
+**New primary-source hit:** the *Victoria Government Gazette*, 31 January 1934, published the Register of Medical Practitioners under the Medical Act 1933. The register lists **Norman James Griffiths**, certificate number **3952**, registration date **7 May 1925**, address **86 Normanby Road, East Kew, E.4**, and qualifications **M.B., B.S., Melbourne, 1925**. The entry appears in the alphabetical Griffiths section of the register. This is a government-published professional-register entry and directly establishes that the 1934 register recorded this practitioner at that address.
+
+**What it does and does not establish:** it is a notable address-level lead because 86 Normanby Road is also the heritage-identified Goldthorns address. It does not establish that Norman James Griffiths practised medicine from the mansion, that the address was a surgery rather than a residential/contact address, that any hospital operated there, or that he had any relationship to Newhaven. The 1931 executor's auction flyer and 1925 subdivision plan remain uninspected; they are needed to understand whether the address then denoted the mansion, a dwelling, or another part of the wider estate. No relationship between Norman James Griffiths and J. M. Griffiths is assumed from surname or address alone.
+
+**Research significance:** this entry adds a new pre-Newhaven medical-professional address lead to the property's chronology. It may be useful when comparing historical directories, rate books, title instruments and the physical parcel configuration. It must not be represented as evidence of psychiatric practice, hospital operation, patient treatment or institutional affiliation.
+
+**Evidentiary status:**
+- **FACT:** the 31 January 1934 *Victoria Government Gazette* medical register lists Norman James Griffiths, certificate 3952, registered 7 May 1925, at 86 Normanby Road, East Kew, with M.B., B.S., Melbourne, 1925.
+- **NOT ESTABLISHED:** whether 86 Normanby Road was his residence, consulting address or another correspondence address; whether he practised at Goldthorns; any family relationship to J. M. Griffiths; any hospital or Newhaven connection.
+- **NOT YET INSPECTED:** 1925 Goldthorns Hill Estate plan (both sides), 1931 four-page executor's flyer, relevant directories and municipal property records.
+
+**Next tests:**
+1. Compare the Gazette entry with the 1925, 1930 and 1935 Sands & McDougall directories, recording exact address formatting and any listed occupation/business description.
+2. Inspect the 1925 plan and 1931 flyer for the location and subdivision status of the mansion and any separate dwellings or lots.
+3. Search the relevant municipal rate/valuation entries and title instruments for the exact parcel and date range; distinguish owner, occupier and professional address.
+4. If a medical-practice connection is later asserted, require an independent source such as a contemporary directory listing, practice advertisement or official institutional record. Do not infer hospital use from this register entry.
+
+**Source:** *Victoria Government Gazette*, No. 13, Wednesday 31 January 1934, “Register of Medical Practitioners for 1934,” Gazette pp.267–268 (PDF scan page around p.19): https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . The Gazette states that the register was published under s.10 of the Medical Act 1933; the specific Griffiths entry is on printed p.268.
+
+### 14.40 Government Gazette medical-register entry at 86 Normanby Road (1934)
+
+- **Victoria Government Gazette**, No. 13, 31 January 1934, “Register of Medical Practitioners for 1934,” pp.267–268: https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Lists Norman James Griffiths, certificate 3952, registration date 7 May 1925, address 86 Normanby Road, East Kew, E.4, qualifications M.B., B.S., Melbourne, 1925. Primary source for the register entry and recorded address; not proof of clinical practice at the property or hospital operation.
+- **Kew Historical Society, 1925 Goldthorns Hill Estate subdivision plan, item 2016.0347.1:** https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574 . Needed to test the physical layout and whether the address could refer to the mansion or another dwelling/lot; original front and reverse not inspected.
+- **Kew Historical Society, 1931 Goldthorns executor's auction flyer, item 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Four-page flyer with house photograph, room list, site plan and garden photograph; original not inspected.
+
+- 2026-12-03: Added §13.44 / §14.40 recording the 1934 Gazette's 86 Normanby Road medical-register address entry for Norman James Griffiths. Explicitly limited the finding to the published register address; no inference of practice, hospital operation, kinship or Newhaven relationship.
