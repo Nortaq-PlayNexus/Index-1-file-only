@@ -2483,3 +2483,51 @@ Ask KHS to inspect the “Kew, City of – Management, 1958” subject file for 
 - **Kew Historical Society, December 2019 newsletter, “A Place of Deposit”:** https://victoriancollections.net.au/media/collectors/550653872162f11fb04854aa/items/5fd2f83efe1cda0ec8428683/item-media/5fd2f88efe1cda0ec842885b/original.pdf#page=2 . Describes former City of Kew council records and separate collections associated with Kew Mental Hospital and Children's Cottages. This index does not pursue personal medical records.
 
 - 2026-12-03: Added §13.38 / §14.34 documenting KHS Buildings (Kew) item 2017.0346, separate Willsmere naming chronology, Kewriosity and community-directory leads, electoral-roll privacy boundary, and correction of City of Kew Management file identifier to 2017.0519.
+
+
+### 13.39 Official PROV correction to Kew institution chronology and newly transferred Kew Asylum history records (3 December 2026)
+
+**Important correction to §13.38:** the KHS “Former Willsmere (Kew) Mental Hospital” catalogue summary gives a simplified sequence of public-facing names, but PROV's archival authority description for **VA 2840 – Kew** gives a more detailed administrative chronology:
+- Kew Asylum: 1871–1905
+- Kew Hospital for the Insane: 1905–1934
+- Kew Mental Hospital: 1934–c.1970s
+- Kew Mental/Psychiatric Hospital: c.1970s–1988
+
+PROV's separate institutional history says the facility opened in 1871 as a ward of Yarra Bend, was proclaimed a separate institution in October 1872, and was known as Willsmere Mental Hospital by the time it was decommissioned in December 1988. These descriptions answer slightly different questions: VA 2840's authority chronology tracks administrative agency names; “Willsmere” is the later institutional name described in PROV's narrative. Retain both, label their purpose, and do not silently replace one with the other. The former Willsmere/Kew Asylum is distinct from Goldthorns/Newhaven.
+
+**Major archival transfer discovered:** PROV reports that four series of Kew Asylum records were transferred from Kew Historical Society and the Department of Health in July/August 2022:
+- **VPRS 18804 – Portraits of Medical Superintendents (1970s–1980):** formal portraits used for exhibition purposes.
+- **VPRS 18805 – History of Kew Children's Cottages (1954–1964):** bound folio of original printed material relating to the Cottages.
+- **VPRS 18806 – Photographic collection (1871–1980s):** photographs of buildings, facilities and staff, with some resident images described in the series overview. For this project, use only building/facility views and non-identifying institutional context; do not seek, reproduce or index identifiable residents.
+- **VPRS 18807 – Numerical register of patients and staff (1969–1983):** one volume of daily aggregate counts of residents and staff on duty. It may help establish institutional scale and staffing levels over time, not identify individuals or demonstrate a link to Newhaven.
+
+PROV says these records were available to researchers in its North Melbourne reading room when announced in August 2022. Verify current catalogue entries, unit details and access status before ordering. The 2022 announcement also says the bound historical account was compiled by Irene Higgins, a social worker at the Cottages and Kew Asylum from 1951 to 1968; its typed timeline, statistics, newsletters and notes are a strong institutional-history source to inspect. This is a record of the Willsmere/Kew Asylum complex, not evidence about Newhaven.
+
+**Official closure-policy context:** PROV's history of the Victorian mental-health administration says the 1985 Social Development Committee report recommended closure of Willsmere Hospital and that the 1986 Mental Health Act formed part of the policy transition toward community-based care. This is useful context for the Willsmere closure chronology; it does not establish Newhaven's legal status, ownership or operational succession.
+
+**Privacy boundary:** Other PROV series named in older finding aids (including patient registers, nominal indexes, clinical notes, ward reports and admission records) contain personal medical information. They are outside the scope of this property/institutional governance investigation and are not to be searched, extracted, summarised or linked to identifiable people. The relevant public-history route is the institutional history folio, aggregate numerical register, official name/administrative chronology, and building/facility photographs without identifiable residents.
+
+**Research actions:**
+1. Inspect the Kew Asylum history folio VPRS 18805 for institutional chronology, site/building descriptions and citations; distinguish Cottages material from the main hospital.
+2. Inspect VPRS 18807 only at aggregate level to establish broad resident/staff totals and changes; do not infer individual identities or personal circumstances.
+3. If VPRS 18806 is used, select only building/facility views with no identifiable residents; log exact unit/item captions and dates.
+4. Use PROV VA 2840 name periods as administrative identifiers and the 1871/1872/December 1988 milestones as the separate institutional chronology.
+5. Keep all Willsmere findings in a distinct institution record. Do not infer any relationship with Goldthorns/Newhaven without an independent, primary documentary bridge.
+
+**Evidentiary status:**
+- **FACT (PROV):** VA 2840 administrative name periods are 1871–1905, 1905–1934, 1934–c.1970s, and c.1970s–1988.
+- **FACT (PROV):** Kew opened in 1871 as a Yarra Bend ward and became a separate institution in October 1872; Willsmere Mental Hospital name was in use by decommissioning in December 1988.
+- **FACT (PROV):** VPRS 18804–18807 transferred to PROV from KHS/Department of Health in 2022 with the date ranges and descriptions above.
+- **FACT (PROV):** VPRS 18805 contains a bound historical folio compiled by social worker Irene Higgins; inspect for institutional history.
+- **NOT YET INSPECTED:** VPRS 18805 history folio, VPRS 18807 aggregate register, and non-identifying building images from VPRS 18806.
+- **NOT ESTABLISHED:** any Goldthorns/Newhaven relationship to VA 2840/Willsmere; any succession, shared operator, ownership, staff or governance link.
+
+### 14.35 PROV VA 2840 chronology and VPRS 18804–18807 transfer (3 December 2026)
+
+- **PROV, “Chief Parliamentary Counsel and Kew Asylum records now at PROV,” 17 August 2022:** https://prov.vic.gov.au/about-us/our-blog/whats-new-2022-august . Announces VPRS 18804 (Portraits of Medical Superintendents, 1970s–1980), VPRS 18805 (History of Kew Children's Cottages, 1954–1964), VPRS 18806 (Photographic collection, 1871–1980s), and VPRS 18807 (Numerical register of patients and staff, 1969–1983); describes the history folio compiled by Irene Higgins and institutional milestones 1871, October 1872, and December 1988.
+- **PROV, “New Record Openings,” 23 April 2014:** https://prov.vic.gov.au/about-us/our-blog/new-record-openings . Lists VA 2840 administrative chronology and examples of archival series, including VPRS 7680 and VPRS 7692. Patient-related series are noted here only to explain scope exclusion; do not pursue.
+- **PROV, “From Mental Hygiene to Community Mental Health,” Provenance 2008:** https://prov.vic.gov.au/explore-collection/provenance-journal/provenance-2008/mental-hygiene-community-mental-health . Gives the 1985 Willsmere closure inquiry/report context and 1986 Mental Health Act policy transition; cites Social Development Committee, Report Upon the Inquiry into the Future Use of Willsmere Hospital (1985), pp. 95–100.
+- **PROV, “Who says ‘you can’t change history’?” Provenance 2015:** https://prov.vic.gov.au/explore-collection/provenance-journal/provenance-2015/who-says-you-cant-change-history . Reproduces VA 2840 administrative name/date sequence: Kew Asylum 1871–1905; Kew Hospital for the Insane 1905–1934; Kew Mental Hospital 1934–c.1970s; Kew Mental/Psychiatric Hospital c.1970s–1988.
+- **Kew Historical Society, “Former Willsmere (Kew) Mental Hospital,” Victorian Collections:** https://victoriancollections.net.au/items/6057eb9e19438d304c0fbfef . Earlier KHS catalogue summary retained as a separate public-facing name chronology; superseded for the VA 2840 administrative sequence by PROV's more detailed chronology.
+
+- 2026-12-03: Added §13.39 / §14.35 with PROV's VA 2840 administrative name chronology, 2022 transfer of Kew Asylum history/photo/statistical series VPRS 18804–18807, closure-policy context, and explicit exclusion of identifiable patient records.
