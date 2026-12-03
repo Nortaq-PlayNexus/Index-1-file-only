@@ -1684,6 +1684,9 @@ The following source references were present in prior working conversation conte
 
 ## 15. Change log
 
+- **3 December 2026 — correction:** Re-read the complete PROV VPRS 14845 series description and corrected a material series-number reversal in the preceding update. Private-hospital files are in VPRS 14844; VPRS 14845 excludes those files and concerns the related health-institution/benevolent-society file stream; VPRS 14846 is policy. Added an explicit correction section, distinguished government regulatory files from private institutions' own clinical records, and marked the VPRS 14844 item-level Newhaven search as outstanding. This correction supersedes the mistaken VPRS description in sections 13.24 and 14.20.
+
+
 - **3 December 2026:** Added the targeted private-hospital archival pathway through VPRS 14845 (1955–1986), its relationship to VPRS 14844 and VPRS 14846, and the historical Health Act 1958 registration/register provisions (ss.179 and 371). Added the KHS plan-collection handling detail that subdivision plans may preserve agent annotations of lot sales/prices and reverse-side photographs; recorded the 1925 Goldthorns plan's 41-versus-43 lot discrepancy and tightened the 1931 flyer retrieval controls. No Newhaven-specific VPRS item or completed 1931 subdivision is claimed.
 
 
@@ -1817,6 +1820,39 @@ The following source references were present in prior working conversation conte
 - **Kew Historical Society, *Goldthorns Hill Estate* subdivision plan, 1925, item 2016.0347.1:** https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574 . Catalogue identifies creator Jas R Mathers, Son, & McMillan; says 41 lots appear on the plan although contemporary advertisements offered 43; describes KHS holdings as working plans often annotated by agents with lots sold/prices and sometimes photographs on the reverse. The actual annotations and reverse remain uninspected.
 - **Kew Historical Society, Goldthorns 1931 executor's auction flyer, archive subject file 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Four-page flyer described as containing a house photograph, room list, site plan showing possible subdivisions and rear-garden photograph. Catalogue/access record, not proof that a proposed subdivision was completed.
 - **Victorian Collections, Goldthorns collection search result:** https://victoriancollections.net.au/collections?q=goldthorns+--+kew+(vic.) . Search results separately expose the 1925 plan, 1931 flyer subject-file record and an item-level document record for the flyer. Do not count catalogue/access records for the same flyer as independent documentary corroboration.
+
+
+### 13.25 Correction: VPRS 14844 is the private-hospital series; VPRS 14845 is not (3 December 2026)
+
+**Material correction to section 13.24 and source register 14.20:** The PROV series description for VPRS 14845 explicitly states that it **excludes files relating to private hospitals**, which are documented separately in **VPRS 14844**. It also distinguishes VPRS 14846 as the policy-file series. The same VPRS 14845 description explains that files relating to health institutions and benevolent societies registered in 1954 were progressively removed from the earlier VPRS 14844 filing arrangement from 1955 onwards, and that VPRS 14844 eventually held files relating exclusively to private hospitals. Read together, this establishes the correct practical priority: **VPRS 14844 first for private-hospital establishment/regulatory files; VPRS 14845 as the related health-institution/benevolent-society file series; VPRS 14846 for policy context.**
+
+The earlier section 13.24 and register 14.20 incorrectly described VPRS 14845 as the private-hospital series and VPRS 14844 as its predecessor. That description is withdrawn. The earlier text is retained for auditability, but this correction governs all future research and citations. Do not cite VPRS 14845 as the direct private-hospital series.
+
+**Important scope distinction:** These are government Commission / agency files about registration, oversight and administration. They are not automatically the private hospital's own clinical or patient files. PROV's health-record guidance says records of privately run institutions are generally not held as the institution's internal records. The existence of a government regulatory file series therefore does not establish that Newhaven's own patient files survive or are held by PROV.
+
+**Search status:** The VPRS 14845 series description names VPRS 14844 as the private-hospital series, but no item-level Newhaven / Wondong / Wodonga / 86 Normanby Road file has yet been identified in either series. No catalogue no-hit is claimed. The exact VPRS 14844 item list and item-level descriptions remain to be retrieved directly from PROV's Archives@Victoria catalogue or through PROV reference assistance.
+
+**Next actions:**
+1. Search VPRS 14844 first for item-level descriptions and any private-hospital file relating to Newhaven, Wondong, Wodonga, East Kew, 86 Normanby Road or the relevant proprietor/operator variants; capture exact unit/item identifiers and date spans.
+2. Search VPRS 14845 for associated health-institution, benevolent-society or predecessor-agency references that might clarify transfers, inspections, approvals or administrative links; do not classify these as private-hospital files.
+3. Search VPRS 14846 only for policy and procedural context, not as an establishment-specific file substitute.
+4. Ask PROV reference staff whether VPRS 14844 has a searchable item list, name/address index, register or untransferred card index; request the correct search terms and any successor series after 1986.
+5. Keep the separate municipal registration-register route open, because a local council register may independently document registration, renewal, transfer, address and proprietor.
+6. Do not infer the existence or absence of private hospital clinical records from the government regulatory series.
+
+**Evidentiary status:**
+- **FACT:** The VPRS 14845 series description expressly says private-hospital files are in VPRS 14844 and policy files are in VPRS 14846.
+- **FACT:** VPRS 14845 is not the private-hospital series; the earlier index description is corrected and superseded.
+- **INVESTIGATIVE LEAD:** VPRS 14844 may contain government regulatory/administrative files for private hospitals, potentially including a file relating to the Newhaven premises if it was registered and a file was retained.
+- **NOT ESTABLISHED:** That VPRS 14844 contains a Newhaven file; that any such file survives; that internal clinical or patient records survive; or that the absence of a public search result means no registration occurred.
+- **NOT YET INSPECTED:** VPRS 14844 item list and files; any Newhaven-related VPRS 14845/14846 files; municipal private-hospital registers; successor series after 1986.
+
+### 14.21 Correction and verification source for private-hospital series identification (3 December 2026)
+
+- **PROV / Research Data Australia, VPRS 14845, *Agency Files: Multiple Number*:** https://researchdata.edu.au/vprs-14845-agency-multiple-number/148720 . Full series description explicitly states: “This series excludes files relating to private hospitals which are documented in a separate series (VPRS 14844)” and identifies VPRS 14846 for policy files. It also describes the progressive removal of health-institution/benevolent-society files from VPRS 14844 from 1955 onwards, leaving VPRS 14844 to hold private-hospital files. This is the controlling source for correcting the prior series misidentification. The page does not provide a Newhaven item-level result.
+- **PROV, “Health and welfare”:** https://prov.vic.gov.au/explore-collection/explore-topic/health-and-welfare . States PROV holds records from many public hospitals and asylums but generally does not hold records of non-government, privately run institutions themselves. Distinguish institution-held clinical/patient files from government Commission regulatory/administrative files.
+- **PROV, *Private Lives, Public Records*, Chapter 7, “Selected health records,” p.104:** https://prov.vic.gov.au/sites/default/files/files/Private%20Lives%20Public%20Records%20complete%20%281%29.pdf#page=116 . Advises that records of private institutions are not part of PROV's collection; useful scope caveat when seeking internal records, not a reason to ignore government regulatory files.
+- **State Library Victoria, “Health and welfare records: Hospital records”:** https://guides.slv.vic.gov.au/healthandwelfare/hospital . Explains that records from closed hospitals may be transferred to successor hospitals, collecting institutions or university archives; availability depends on institution type and record survival. General guidance only, not evidence that Newhaven's own records survive.
 
 ## 16. Ongoing maintenance protocol
 
