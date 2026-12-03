@@ -2975,3 +2975,56 @@ It also summarises the institutional model, including the later development of t
 - **Australian Dictionary of Evangelical Biography**, John Moore Griffiths entry: https://sites.google.com/view/australian-dictionary-of-evang/g/griffiths-john-moore-1855-1943 . Distinguishes Norman's Bolivia/Egypt missionary career from Leslie's Iran death.
 
 - 2026-12-03: Added §13.49 / §14.45 documenting the 1934-to-1946 change in Norman James Griffiths' registered address, consistent 1946–1954 North Balwyn entries and 1967 estate address. Clarified that Leslie and Norman are separate brothers with distinct Iran evidence; Goldthorns medical use remains unproven.
+
+
+### 13.50 Griffiths family medical registrations in East Kew: Alan Frederick and Leslie George; directory research pathway confirmed
+
+**Additional primary-register evidence:** the 1946 *Victoria Government Gazette* medical register lists three Griffiths medical practitioners with distinct addresses:
+- **Alan Frederick Griffiths**, certificate 4742, registered 9 January 1935, address **816 High Street, East Kew, E.4**, qualification M.B., B.S., Melbourne 1934.
+- **Leslie George Griffiths**, certificate 4607, registered 21 September 1932, address **21 Adeney Avenue, East Kew, E.4**, qualification M.B., B.S., Melbourne 1932.
+- **Norman James Griffiths**, certificate 3952, registered 7 May 1925, address **94 Doncaster Road, North Balwyn**, qualification M.B., B.S., Melbourne 1925.
+
+The 1949 register lists Alan Frederick at **1451 Burke Road, East Kew**, and Norman James at 94 Doncaster Road, North Balwyn. The 1954 register repeats those respective addresses. Kew Historical Society Newsletter No.120 independently identifies Alan Frederick [Alec] as the youngest child of John Moore and Margaret Griffiths and says he initially practised in High Street, Kew, then from rooms at 1451 Burke Road. It also identifies Leslie George as a medical practitioner/missionary and separately describes Norman James's medical career. This gives primary-register corroboration for a wider Griffiths family medical presence in East Kew, while the listed addresses are not Goldthorns.
+
+**Why this matters / limits:** the family had more than one medically qualified member with a documented East Kew practice/address. This context makes it particularly important not to conflate the brothers' professional records or transfer their practice addresses to 86 Normanby Road. The medical registers show addresses as recorded by the Medical Board; they do not establish whether each was a home, consulting rooms or correspondence address. None of the additional entries places Alan or Leslie at Goldthorns. The only medical-register entry at 86 Normanby Road in the records currently examined remains Norman James's 1934 entry.
+
+**Directory research access clarified:** State Library Victoria's current research guide states that one in every five Sands & McDougall directories from 1860 to 1974 is digitised through its free online resource and offers keyword searching. SLV's 2022 Collection Discovery guide explains that the digitised years are organised into 1860–1895, 1900–1945 and 1950–1974 sub-collections; OCR text-search within each PDF is available, although the older dedicated content-search interface is no longer available. Kew Historical Society's research-help guide says the Society holds Sands & McDougall directories searchable on a computer by arrangement and that City of Kew rate books (1862–1993) are available through Kew Library/PROV pathways. This confirms a practical route for testing 86 Normanby Road across the 1930s and early 1940s, but **no actual directory entry for 86 Normanby Road in those years has yet been inspected in this phase**. Directories list occupants (often household heads) rather than owners, so compare them with rate books/title records rather than treating a directory entry as ownership evidence.
+
+**1953 certificate-number OCR correction:** the 1953 Gazette searchable text transcribes Norman James Griffiths's certificate as **2952**, whereas the 1934, 1946, 1949 and 1954 registers show **3952**. The 1953 page image (printed p.331) visually reads **3952**; this is an OCR/transcription error, not a different registration. The register's address is 94 Doncaster Road, North Balwyn. Keep 3952 as the verified number and note the OCR discrepancy.
+
+**Evidentiary status:**
+- **FACT:** the 1946 Gazette lists Alan Frederick Griffiths at 816 High Street, East Kew; Leslie George Griffiths at 21 Adeney Avenue, East Kew; and Norman James Griffiths at 94 Doncaster Road, North Balwyn.
+- **FACT:** the 1949 and 1954 Gazette registers list Alan Frederick at 1451 Burke Road, East Kew and Norman James at 94 Doncaster Road, North Balwyn.
+- **STRONGLY SUPPORTED:** the Gazette entries correspond to the respective brothers described in the KHS family history, on matching names, registration dates and professional context.
+- **NOT ESTABLISHED:** whether any of these addresses were consulting premises or residences; any medical practice at 86 Normanby Road beyond the register's address notation for Norman in 1934; any hospital, clinic or Newhaven activity at Goldthorns.
+- **NOT YET INSPECTED:** actual Sands & McDougall street-directory entries for 86 Normanby Road across 1931–1946; corresponding City of Kew rate-book entries and the 1931 auction flyer original.
+
+**Next tests:**
+1. Inspect digitised Sands & McDougall years around 1930, 1935, 1940 and 1945 for the Suburban Streets / Kew / Normanby Road sequence and for Griffiths names in the alphabetical index; note gaps and OCR limitations.
+2. Arrange access to Kew Historical Society's searchable directory collection if online sampled volumes do not provide enough coverage.
+3. Compare each identified occupant with City of Kew rate books to distinguish ratepayer/owner from occupant.
+4. Keep Alan's High Street/Burke Road addresses and Leslie's Adeney Avenue address as separate records; do not merge them with Norman's 1934 86 Normanby Road entry.
+5. Continue to require independent property or licensing evidence before claiming Goldthorns had a medical or hospital function.
+
+**Sources:**
+- *Victoria Government Gazette*, No.18, 31 January 1946, “Register of Medical Practitioners for 1946,” printed p.305: https://gazette.slv.vic.gov.au/images/1946/V/general/18.pdf . Alan Frederick Griffiths (4742), 816 High Street, East Kew; Leslie George Griffiths (4607), 21 Adeney Avenue, East Kew; Norman James Griffiths (3952), 94 Doncaster Road, North Balwyn.
+- *Victoria Government Gazette*, No.47, 28 January 1949, “Register of Medical Practitioners for 1949,” printed p.319: https://gazette.slv.vic.gov.au/images/1949/V/general/47.pdf . Alan Frederick at 1451 Burke Road, East Kew; Norman James at 94 Doncaster Road, North Balwyn.
+- *Victoria Government Gazette*, No.21, 30 January 1953, “Register of Medical Practitioners for 1953,” printed p.331: https://gazette.slv.vic.gov.au/images/1953/V/general/21.pdf#page=25 . Norman James at 94 Doncaster Road; page image visually shows certificate 3952 although OCR transcribes 2952.
+- *Victoria Government Gazette*, No.37, 29 January 1954, “Register of Medical Practitioners for 1954,” printed p.608: https://gazette.slv.vic.gov.au/images/1954/V/general/37.pdf . Alan Frederick at 1451 Burke Road, East Kew; Norman James at 94 Doncaster Road, North Balwyn.
+- Suzanne McWha, “The Griffiths of Kew: tea retailers and philanthropists,” *Kew Historical Society Newsletter*, No.120, September 2017, pp.4–5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Describes Alan's Kew practices, Leslie's distinct missionary history and Norman's separate career.
+- State Library Victoria, “Researching your Victorian ancestors: Post Office, Telephone & Municipal directories”: https://guides.slv.vic.gov.au/victorianancestors/directories . States one in every five Sands & McDougall directories from 1860–1974 is online and keyword searchable.
+- State Library Victoria, “Collection Discovery tips: Sands & McDougall's directories”: https://blogs.slv.vic.gov.au/tips-and-tricks/collection-discovery-tips-sands-mcdougalls-directories/ . Explains sub-collections and PDF OCR search; the former content-search tool is no longer available.
+- Kew Historical Society, “Research Tools”: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/researchself-help.pdf . States the Society holds computer-searchable Sands & McDougall directories by arrangement and describes City of Kew rate-book holdings.
+
+### 14.46 Griffiths family medical-register addresses and directory-access methodology
+
+- **Victoria Government Gazette, 31 January 1946**, medical register, printed p.305: https://gazette.slv.vic.gov.au/images/1946/V/general/18.pdf . Alan Frederick Griffiths, certificate 4742, 816 High Street, East Kew; Leslie George Griffiths, certificate 4607, 21 Adeney Avenue, East Kew; Norman James Griffiths, certificate 3952, 94 Doncaster Road, North Balwyn.
+- **Victoria Government Gazette, 28 January 1949**, medical register, printed p.319: https://gazette.slv.vic.gov.au/images/1949/V/general/47.pdf . Alan Frederick at 1451 Burke Road, East Kew; Norman James at 94 Doncaster Road.
+- **Victoria Government Gazette, 30 January 1953**, medical register, printed p.331: https://gazette.slv.vic.gov.au/images/1953/V/general/21.pdf#page=25 . Norman James at 94 Doncaster Road. Image reads certificate 3952; OCR transcription has 2952.
+- **Victoria Government Gazette, 29 January 1954**, medical register, printed p.608: https://gazette.slv.vic.gov.au/images/1954/V/general/37.pdf . Alan Frederick at 1451 Burke Road; Norman James at 94 Doncaster Road.
+- **Kew Historical Society Newsletter No.120**, September 2017, pp.4–5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Alan's separate Kew practice addresses; separate Norman and Leslie biographies.
+- **State Library Victoria research guide:** https://guides.slv.vic.gov.au/victorianancestors/directories . Online access to one-in-five Sands & McDougall volumes 1860–1974 with keyword search.
+- **State Library Victoria Collection Discovery guide:** https://blogs.slv.vic.gov.au/tips-and-tricks/collection-discovery-tips-sands-mcdougalls-directories/ . Digitised sub-collections and PDF OCR method.
+- **Kew Historical Society research tools:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/researchself-help.pdf . Computer-searchable directory access by arrangement; municipal rate-book research path.
+
+- 2026-12-03: Added §13.50 / §14.46 to document Alan Frederick and Leslie George's distinct East Kew medical-register addresses alongside Norman's North Balwyn entry; corrected the 1953 OCR error by reference to the page image; recorded verified directory and rate-book access pathways while noting no 1930s Normanby Road directory entry has yet been inspected.
