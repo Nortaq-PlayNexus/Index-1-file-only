@@ -1212,6 +1212,49 @@ The submission states that:
 - PROV, “Public building files and plans,” VPRS 7882, 8044 and 8050, private hospitals and box-level search method: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
 - PROV, “Charlton's Rex Theatre,” example showing how a VPRS 7882 Public Building File and a VPRS 8044 oversized plan are searched and linked: https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre
 
+### 13.11 Goldthorns → Wondong Private Hospital → Newhaven — Council heritage study establishes the institutional name sequence (3 December 2026)
+
+**Major source located and inspected:** City of Kew / City of Boroondara, Pru Sanderson Design Pty Ltd, *Kew Urban Conservation Study*, May 1988, Volume 2, Part 1, citation no. 32, “86 Normanby Road, formerly ‘Goldthorns’,” printed study pages 5/7–5/8 (PDF pages 125–127; the page break in the extracted text is around PDF pp. 126–127). The official Boroondara-hosted PDF states that:
+
+- The site was occupied by the Griffiths family and John Moore Griffiths was recorded as owning land there by 1891.
+- The mansion Goldthorns was established at the corner of Normanby and Argyle Roads by 1892.
+- On Saturday **30 November 1940**, Griffiths' land and residence was offered for sale as the Goldthorns Subdivision, with seven allotments and Goldthorns Avenue cutting through the estate.
+- The 1940 advertisement described an eighteen-room residence with verandahs, balconies and a modern electric lift, and suggested conversion into a hospital.
+- The study states that the purchasers established the former mansion as **“Wondong Private Hospital”**, which later became known as **“Newhaven.”**
+- The study describes the house as remaining a hospital at the time of the 1988 study.
+
+The study's footnote 12 cites Dorothy Rogers, *A History of Kew*, p. 177 for the Wondong-to-Newhaven statement. The 1940 sale references (footnotes 10–11) point to State Library of Victoria Map Library material. The study is a Council-commissioned heritage source and an important source in its own right, but its institutional-name statement is secondary and points to Rogers; obtain and inspect Rogers p.177 and the cited original map/advertisement before treating every detail as independently established.
+
+**Resolution of the Wondong/Wodonga spelling issue:** The 1988 study clearly prints **Wondong Private Hospital** (not “Wodonga”) for the former Goldthorns mansion at 86 Normanby Road, and says it later became Newhaven. This is a direct documentary correction to the index's former unresolved “Wondong/Wodonga” spelling lead. It does not prove that no other similarly named institution existed; it does establish the exact spelling used by this Council study for the predecessor institution at this address. Do not conflate it with the separate Wodonga District Hospital in regional Wodonga.
+
+**Cross-source triangulation:** The 2013/2014 Victorian Parliament submission by R. J. Stove independently places Newhaven at 86 Normanby Road, Kew, but its passage is sourced from/reproduces Broken Rites and does not itself identify Wondong. The 1988 Council study supplies the missing institutional-name bridge: Goldthorns → Wondong Private Hospital → Newhaven. These sources are not equally independent for every proposition; the Parliament/Broken Rites chain is one source family. The Council study's footnote to Rogers is a further secondary source trail, not yet inspected.
+
+**Important limitation:** The heritage study's phrase “the purchasers ... did indeed establish” does not identify the purchaser(s) or legal proprietor, does not establish the exact opening date, and does not prove who owned or operated Newhaven in later decades. The statement that the building remained a hospital in 1988 is a contemporaneous heritage-study observation, not a licensing record. The 1940 auction offering is not proof that the building was sold in that auction or that the whole estate was conveyed as one parcel.
+
+**Next verification targets:**
+1. Obtain Dorothy Rogers, *A History of Kew*, p.177; transcribe its exact Wondong/Newhaven passage and source notes. Treat as a secondary source until its cited records are inspected.
+2. Inspect State Library of Victoria Map Library material cited in the 1988 study's footnotes 10–11, including the 30 November 1940 Goldthorns sale advertisement/plan. The study identifies the auction date and seven-lot subdivision; recover the actual original map/advertisement and confirm the auctioneer, purchaser, sale conditions and building description.
+3. Obtain Kew City rate books and valuation records for 1940–1945, then follow the proprietor/occupier entries under 86 Normanby Road, Goldthorns, Wondong and Newhaven. Distinguish ratepayer, owner, occupier, licensee and hospital manager.
+4. Obtain title/transfer and subdivision plan records to identify the purchaser and separate the retained mansion parcel from the six additional lots (the study says seven allotments in total, with Goldthorns Avenue through the estate).
+5. Search contemporaneous Sands & McDougall directories, electoral rolls, newspapers and business directories for “Wondong Private Hospital” and “Newhaven” at 86 Normanby Road. Record exact spelling, date and address for every hit.
+6. Continue the VPRS 7882 / 8044 public-building regulation search as a separate government-building-safety route; do not expect PROV to hold private-hospital patient or clinical records.
+7. Test the 1988 “remains as a hospital” statement against the later reported 1992 cessation and any available registration/deregistration or council land-use record.
+
+**Evidentiary status:**
+- **FACT:** The official 1988 Council-commissioned study exists and its citation no.32 identifies 86 Normanby Road as formerly Goldthorns.
+- **STRONGLY SUPPORTED SECONDARY HISTORY:** The Council study explicitly gives the sequence Goldthorns → Wondong Private Hospital → Newhaven and points to Rogers p.177.
+- **REPORTED BY THE STUDY, NOT YET PRIMARY-RECORD VERIFIED:** 30 November 1940 sale offering; hospital conversion by purchasers; continuity of the hospital use through to 1988.
+- **NOT ESTABLISHED:** Purchaser's identity, conveyance, registered proprietor, hospital licensee/proprietor, exact opening date, legal relationship of the hospital operator to any named individual, and the precise transition/closure date.
+- **SPELLING CONTROL:** “Wondong” is the form in the Council study. Keep “Wodonga” only as a separate search variant, not as the preferred name for the 86 Normanby Road predecessor.
+
+**Durable sources:**
+- City of Boroondara, Pru Sanderson Design Pty Ltd, *Kew Urban Conservation Study* (May 1988), Volume 2, Part 1, citation 32, “86 Normanby Road, formerly Goldthorns,” pp. 5/7–5/8 (PDF pp. 126–127): https://www.boroondara.vic.gov.au/media/file/city-kew-urban-conservation-study-volume-2-part-1.pdf
+- City of Boroondara, completed heritage studies index (official download listing for all 1988 study volumes): https://www.boroondara.vic.gov.au/services/planning-and-building/heritage/heritage-studies-and-assessments/completed-heritage-studies
+- Victorian Heritage Database, Goldthorns, Place ID 22301, 86 Normanby Road, HO102: https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- Kew Historical Society, *Goldthorns House Estate* subdivision plan, 1940, collection identifier 2015.0433.2: https://victoriancollections.net.au/items/5907f3c6d0ce0f14e8846249
+- Kew Historical Society, *Goldthorns Hill Estate* subdivision plan, 1925, identifier 2016.0347.1: https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
+- R. J. Stove, *Sex Abuse in Victorian Catholicism: The Ronald Conway Connection*, Victorian Parliament submission, p.7 (Newhaven address): https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1278,7 +1321,19 @@ The following source references were present in prior working conversation conte
 - **PROV / ARDC:** VPRS 8044 *Public Building Plans*. Detailed description says plans were separated from VPRS 7882/P1 due to size; scope includes hospitals and benevolent/other asylums, and date period 1962–1988. https://researchdata.edu.au/vprs-8044-public-building-plans/149698
 - **PROV:** “Charlton's Rex Theatre,” an official worked example of locating a Public Building File in VPRS 7882 and a related oversized plan in VPRS 8044. https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre
 
+### 14.7 Goldthorns / Wondong / Newhaven institutional chronology — 3 December 2026
+
+- **City of Boroondara / former City of Kew:** Pru Sanderson Design Pty Ltd, *Kew Urban Conservation Study* (May 1988), Volume 2, Part 1, citation 32, “86 Normanby Road, formerly Goldthorns,” printed pp. 5/7–5/8, PDF pp. 126–127. Explicitly states the 30 November 1940 Goldthorns sale offering, hospital conversion, and predecessor name “Wondong Private Hospital,” later known as “Newhaven.” Footnote 12 cites Dorothy Rogers, *A History of Kew*, p.177; footnotes 10–11 point to State Library of Victoria Map Library material. https://www.boroondara.vic.gov.au/media/file/city-kew-urban-conservation-study-volume-2-part-1.pdf
+- **City of Boroondara:** Official index listing the 1988 Kew Urban Conservation Study volumes. https://www.boroondara.vic.gov.au/services/planning-and-building/heritage/heritage-studies-and-assessments/completed-heritage-studies
+- **Victorian Heritage Database:** Goldthorns, Place ID 22301, 86 Normanby Road, HO102. https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- **Kew Historical Society:** *Goldthorns House Estate* subdivision plan, 1940, identifier 2015.0433.2. https://victoriancollections.net.au/items/5907f3c6d0ce0f14e8846249
+- **Kew Historical Society:** *Goldthorns Hill Estate* subdivision plan, 1925, identifier 2016.0347.1. https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
+
 ## 15. Change log
+
+- **3 December 2026:** Added the inspected 1988 City of Kew Urban Conservation Study citation 32, which explicitly links 86 Normanby Road / Goldthorns to “Wondong Private Hospital” and then Newhaven, and records the 30 November 1940 sale offering and hospital-conversion account. Corrected the preferred spelling for the predecessor institution at this address to “Wondong” (not “Wodonga”), while retaining purchaser, conveyance, licensing, opening-date and closure questions as unresolved. Added the 1940 Kew Historical Society Goldthorns House Estate plan and source register entry. Added a research path to Rogers p.177, SLV sale material, rate books, titles and contemporaneous directories.
+
+
 
 - **3 December 2026:** Added the Parliament-hosted R. J. Stove submission and a source-dependency audit showing that its Newhaven passage reproduces Broken Rites material; recorded the 86 Normanby Road, Marion Villimek, Hamilton-Byrne administrator, sessional consulting-room and 1992 claims as reported rather than proven. Preserved the submission's express statement that Conway and Seal were not involved with The Family. Added detailed VPRS 8044 metadata: oversized plans separated from VPRS 7882/P1, hospital/asylum scope, 1962–1988 coverage and identifying particulars. No Newhaven-specific government plan or registration record has yet been located.
 
