@@ -930,6 +930,60 @@ This is a useful source map, but the article mixes witness testimony, academic w
 - Kew Historical Society, “Subdivision Plan, Goldthorns Hill Estate,” 1925, identifier 2016.0347.1, Victorian Collections. https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
 
 
+
+### 13.4 Kew Historical Society archival holdings — expanded local record targets (3 December 2026)
+
+A review of the Kew Historical Society's Victorian Collections catalogue has identified several physical archival files beyond the two Goldthorns-specific items already recorded. These are **catalogue-level leads only**: their contents have not been inspected in person or obtained as scans, and no claim is made that they contain Newhaven records. They are valuable because they offer independent local-history, council, building, aged-care, practitioner and map series that can be cross-checked against the hospital chronology.
+
+**A. Aged Care Facilities (Kew) — identifier 2017.0295**
+- Catalogue: https://victoriancollections.net.au/items/5bd54eb721ead106749ed610
+- Described as a reference file containing information about aged-care providers in Kew, including dated newspaper articles/cuttings, mostly from local newspapers.
+- Date span recorded: 1958–2020; physical paper file.
+- Relevance: likely route to test the Kew Historical Society's statement that the Goldthorns/Newhaven premises were a private nursing home in 1992 and to identify the subsequent facility name/operator. It may contain no item relating to Goldthorns; confirm with the Society before assuming.
+
+**B. Buildings (Kew) — identifier 2017.0346**
+- Catalogue: https://victoriancollections.net.au/items/5bd572fa21eb3706745dcd18
+- Described as a physical paper subject file with newspaper clippings, research and correspondence. Its research notes explicitly include Kew Mental Hospital, among other Kew buildings.
+- Earliest item: 1964 letter from the Society to the City of Kew about Ellesmore; the file is not described as Newhaven-specific.
+- Relevance: ask the archivist to check for references to Goldthorns, Wodonga Hospital, Newhaven, Normanby Road, private psychiatric hospitals and relevant planning/building correspondence.
+
+**C. Medical practitioners — identifier 2017.600**
+- Catalogue: https://victoriancollections.net.au/items/60e7af893f60538185ddd5a4
+- Described as a physical file containing primary and secondary sources on medical practice in Kew, including documents about doctors who practised in Kew, media profiles, a vaccination certificate and correspondence.
+- Date span recorded: 1909–2012.
+- Relevance: a possible local source for practitioner/address chronology, but the catalogue's listed keywords do not identify Lance Howard Whitaker or Newhaven. Do not imply that either appears in the file without inspection.
+
+**D. Kew City Municipal Collection — identifier 2017.0367**
+- Catalogue: https://victoriancollections.net.au/items/5bd6af9821ea670cf866d98b
+- Described as a physical paper file about the civic collection of the City of Boroondara and correspondence relating to the former City of Kew's municipal collection. The description does not identify property-rate or planning files.
+- Relevance: lower-priority route to locate municipal photographs, maps, council collection references or directions to the actual City of Kew records. It is not itself evidence of a Goldthorns title or planning file.
+
+**E. Maps and plans — identifier to verify from catalogue**
+- Catalogue: https://victoriacollections.net.au/items/6242d915c76681e76131a2d1
+- Kew Historical Society catalogue title: “Maps and plans, 1838–1998.” The catalogue page was identified, but its detailed contents and identifier were not yet extracted in this review.
+- Relevance: request a search for Normanby Road, Argyle Road, Lady Loch's Drive, Goldthorns Hill Estate and the Goldthorns mansion; compare historical plan references with the 1925 Goldthorns Hill Estate plan (2016.0347.1) and 1931 auction flyer (2017.0447). Do not assign an identifier until the catalogue metadata is checked.
+
+**F. Wider KHS archive navigation**
+The Kew Historical Society's subject-file catalogue also lists “Early Landowners (Kew),” “Electoral Rolls (Kew),” “Development (Kew),” “Businesses (Kew),” “Houses [Kew],” “Heritage Studies [Kew & Boroondara],” and “Kew Advertiser.” These are catalogue categories visible in the same collection, not yet individually inspected for relevant content. Search their item-level contents for the Goldthorns site, former owners, facility operators and relevant dates. Electoral rolls may establish occupancy at an address, but do not prove property ownership or employment.
+
+**Recommended archive enquiry schedule:**
+1. Ask Kew Historical Society to inspect 2017.0447 (1931 flyer) and 2016.0347.1 (1925 subdivision plan) and provide high-resolution images of the full plans, reverse sides, annotations and any attached notes, subject to its access and reproduction rules.
+2. Ask for a targeted check of 2017.0295 for “Newhaven,” “Wodonga Hospital,” “Goldthorns,” “Normanby Road,” and the 1992 nursing-home reference.
+3. Ask for a targeted check of 2017.0346 for “Newhaven,” “Wodonga Hospital,” “Goldthorns,” “Normanby Road,” “Kew Mental Hospital,” and any building/planning correspondence.
+4. Ask for a targeted check of 2017.600 for Whitaker and any medical practitioners connected with the identified premises; treat any name match as a lead until the original document is examined.
+5. Ask whether the Maps and plans series or City of Kew Municipal Collection includes council maps, valuation/rate extracts, property photographs, planning records or building plans for the site; catalogue descriptions alone do not establish that these records exist.
+6. Record the archivist's response, exact item identifiers, dates, page counts, access restrictions and reproduction conditions. If a search returns no hit, record the precise terms and scope rather than describing the entire archive as empty.
+
+**Source-quality boundary:** These catalogue records establish that the described archival files exist and give a summary of their contents. They do not establish that any particular person, hospital, address or allegation appears inside them. The 2017 Kew Historical Society newsletter remains the published local-history source for the reported sequence Goldthorns → Wodonga Hospital → Newhaven → private nursing home; the catalogue files are potential independent corroboration to be inspected.
+
+**New durable source records:**
+- Kew Historical Society, “Aged Care Facilities (Kew),” Victorian Collections identifier 2017.0295. https://victoriancollections.net.au/items/5bd54eb721ead106749ed610
+- Kew Historical Society, “Buildings (Kew),” Victorian Collections identifier 2017.0346. https://victoriancollections.net.au/items/5bd572fa21eb3706745dcd18
+- Kew Historical Society, “Medical practitioners,” Victorian Collections identifier 2017.600. https://victoriancollections.net.au/items/60e7af893f60538185ddd5a4
+- Kew Historical Society, “Kew, City of — Municipal Collection,” Victorian Collections identifier 2017.0367. https://victoriancollections.net.au/items/5bd6af9821ea670cf866d98b
+- Kew Historical Society, “Maps and plans, 1838–1998,” Victorian Collections. https://victoriacollections.net.au/items/6242d915c76681e76131a2d1 (catalogue identifier to be verified).
+
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -964,7 +1018,7 @@ The following source references were present in prior working conversation conte
 
 ## 15. Change log
 
-- **3 December 2026:** Cross-matched the Kew Historical Society's Goldthorns-to-Wodonga Hospital-to-Newhaven chronology with the Victorian Heritage Database Place ID 22301 and Boroondara Amendment C208. Upgraded 86 Normanby Road from an uncorroborated address lead to STRONGLY SUPPORTED as the Newhaven site address, while retaining primary title, parcel and building-file verification as outstanding.
+- **3 December 2026:** Expanded the Goldthorns/Newhaven archival programme using Kew Historical Society catalogue records: Aged Care Facilities (Kew) 2017.0295; Buildings (Kew) 2017.0346; Medical practitioners 2017.600; and Kew City Municipal Collection 2017.0367. Added Maps and plans (1838–1998) as a catalogue lead with identifier still to verify. Explicitly distinguished catalogue existence and descriptions from uninspected file contents; added a targeted archivist enquiry schedule.\n\n- **3 December 2026:** Cross-matched the Kew Historical Society's Goldthorns-to-Wodonga Hospital-to-Newhaven chronology with the Victorian Heritage Database Place ID 22301 and Boroondara Amendment C208. Upgraded 86 Normanby Road from an uncorroborated address lead to STRONGLY SUPPORTED as the Newhaven site address, while retaining primary title, parcel and building-file verification as outstanding.
 
 - **3 December 2026:** Added Kew Historical Society's 2017 property chronology linking the Goldthorns mansion to successive Wodonga Hospital and Newhaven uses; added two catalogued Kew Historical Society archival items (1931 Goldthorns executor's auction flyer, identifier 2017.0447; 1925 Goldthorns Hill Estate subdivision plan, identifier 2016.0347.1). Reframed the 86 Normanby Road issue as an unresolved parcel/street-number mapping question rather than a presumed building-identity contradiction; opened title, subdivision, municipal and building-plan tests.\n\n- **3 December 2026:** Added a source-dependency audit for the 2026 *Journal of Australian Studies* article and the Entheogenesis Australis synthesis; separated the competing post-1969 foundation descriptions (joint trustee/executor versus sole executor) into distinct legal questions; added the 1992 Newhaven inquest newspaper leads while prohibiting an unsupported identification of the deceased as Kevin Joseph Storey; reiterated that 86 Normanby Road remains unverified; added primary-record tests for the foundation, premises, inquest and Whitaker bankruptcy chronology.\n\n- **3 December 2026:** Added a new scholarly Whitaker/Mayday Hills source, flagged a likely but unverified reconciliation between the 1969 Gazette bankruptcy notice and the 1974 Gazette proceeding 181/69, and added a high-priority PROV archival route covering VPRS 14844, VPRS 14845, VPRS 14846 and Public Building Files. Clarified the difference between private institutional archives and government-created regulatory records concerning private institutions. Refined the building-record route: PROV identifies Public Building Files and Plans (VPRS 7882, 8044 and 8050) as including privately operated hospitals; qualified VPRS 5344 and PWD plans as conditional rather than direct Newhaven evidence.
 
