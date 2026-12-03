@@ -2301,3 +2301,53 @@ The KHS newsletter remains a secondary local-history account and does not establ
 - **Citec Confirm, “Vic title tracking”:** https://www.confirm.com.au/support/land/vic-land-searches/title-tracking/ . Service guidance says historical searches may return folio creation details, VOTS/ALTS dealings and paper-title images; use only after obtaining the correct parcel/title reference. Secondary service documentation, not legal advice.
 
 - 2026-12-03: Added §13.34 / §14.30 with the correct pre-1970 probate route (VPRS 3340/P2, VPRS 28 and VPRS 7591), VPRS 8040 valuation-register lead and official title/instrument search workflow; explicitly marked all target records as not yet searched.
+
+
+### 13.35 Operational search protocol for VPRS 8040 and Kew municipal rate records (3 December 2026)
+
+**New practical detail from PROV's current VPRS 8040 guide:** researchers need the property address and locality. The online catalogue is browsed by geographic/street groupings (for example, letter ranges), rather than treated as a single global owner-name search. VPRS 8040 is separate from municipal council rate records. The series may contain house number, land dimensions, lot and lodged plan, improvements, valuation, sale price/date/transfer terms, owner/taxpayer and title volume/folio. The broader series description says metropolitan entries may be arranged in house-number order, or in lodged-plan order; urban municipalities may have separate registers for flats/apartment buildings. Do not assume one register arrangement applies to every Kew volume.
+
+**Important correction to the previous shorthand:** VPRS 8040 is not an online searchable list of every owner. PROV's guide describes browsing by location and street groupings; the records themselves must be consulted to verify entries. No Kew entry for Goldthorns, 86 Normanby Road, Wodonga Hospital or Newhaven has been located or inspected in this research pass.
+
+**Parallel municipal rate-book route:** PROV's rate-record guide states council rate books may record address, owner and/or current tenants, tenants' occupations, valuation, rates and date range; they can help establish ownership/occupancy changes, property improvements and construction dates. It warns that council names, house numbers and street names can change. Its research guide recommends using neighbouring properties as continuity markers when street numbering changes. These municipal records are distinct from VPRS 8040 state valuation registers and should be cross-checked, not merged.
+
+**1931 auction clarification:** Kew Historical Society's catalogue item 2017.0447 is a physical archive subject-file item whose description identifies the enclosed four-page flyer as the Executor's Auction of Goldthorns, Normanby Road at Argyle Road, on 24 October 1931. The catalogue page's broader subject-file date range (1958–present) is not the date of the flyer. The flyer itself is dated 1931. This distinction should be preserved in citations and search logs.
+
+**Recommended exact extraction worksheet for each VPRS 8040/rate-book entry:**
+- Source series and full archival citation (agency, VPRS, consignment, unit, item/page).
+- Municipality/ward and register volume/date.
+- Exact street name and house number as written.
+- Neighbouring properties and sequence position.
+- Lot, lodged plan, dimensions and parcel description.
+- Owner/taxpayer and tenant/occupier recorded, in separate fields.
+- Building/improvement description.
+- Valuation and rate figures (record values only where relevant to property chronology).
+- Sale/transfer date and price if shown.
+- Title volume/folio and instrument reference if shown.
+- Whether the entry is original, later annotation, or inferred continuity.
+- Confidence and unresolved ambiguity.
+
+**Execution order:**
+1. Request KHS inspection or research-quality images of the 1925 Goldthorns plan (both sides) and 1931 four-page flyer. The plan catalogue describes a 41/43 allotment discrepancy and working-plan annotations; inspect rather than infer.
+2. From the plan/flyer, record exact allotment, dimensions, plan and boundary references.
+3. Browse PROV VPRS 8040 for Kew using the historic and current street-name/number variants and, if necessary, the lodged-plan arrangement. Capture all volume/unit details before requesting inspection.
+4. Independently identify the relevant City of Kew council agency and rate-book series in PROV's catalogue. Search across the likely transition years and record neighbours to maintain parcel identity when numbers change.
+5. Compare VPRS 8040 and municipal rate books. Use a matching title volume/folio or parcel reference to obtain the historical title and registered instruments.
+6. Only then attribute ownership or occupancy to a named individual or entity. Valuation taxpayer, council ratepayer, tenant, registered proprietor, hospital operator and licence holder remain separate roles.
+
+**Evidentiary status:**
+- **FACT:** PROV's VPRS 8040 guide requires address and locality and directs researchers to browse geographic/street groupings; the series may record parcel, improvements, sale/transfer and title-reference data.
+- **FACT:** PROV describes municipal rate records as potentially listing owners and/or tenants, occupations, valuations, rates and date ranges, and warns of historic numbering and council-name changes.
+- **FACT:** KHS item 2017.0447 describes a four-page 24 October 1931 executor's auction flyer contained in a broader subject file.
+- **NOT YET INSPECTED:** the original 1925 plan, its reverse, the four-page 1931 flyer, relevant VPRS 8040 Kew register, and relevant City of Kew rate books.
+- **NOT ESTABLISHED:** whether the 1931 auction completed, the purchaser, the parcel's owner/occupier sequence, and the date/terms of any later transfer to a hospital operator.
+
+### 14.31 VPRS 8040 browsing method, municipal rate-book cross-check and KHS catalogue-date clarification (3 December 2026)
+
+- **PROV, “Valuation registers (1930–1979),” VPRS 8040:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers . Current guide says researchers need address and locality and browse geographic/street groupings; entries may include house number, land dimensions, lot/plan, improvements, valuation, sale price/date/transfer terms, owner/taxpayer and title volume/folio. Distinct from municipal council rate records.
+- **PROV, “VPRS 8040 Valuation Registers,” series description:** https://researchdata.edu.au/vprs-8040-valuation-registers/155483 . Describes loose-leaf state valuation registers, metropolitan house-number or lodged-plan ordering, separate flat/apartment registers in some municipalities, and potential parcel/ownership/sale/title details. The arrangement may vary; inspect the actual Kew register.
+- **PROV, “Rate records”:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/rate-records . Council rate records may include address, owner and/or tenants, tenant occupations, valuation, rates and date range. PROV warns that council names, street names and house numbers can change.
+- **PROV, “What do I need to know to find rate records?” Historic Home Research Guide:** https://prov.vic.gov.au/sites/default/files/2016-07/Historic%20Home%20no%20bleed%20flipbook%20V1.0%20AJ%2020150504compressed.pdf . Recommends using neighbours as markers where street numbers change and consulting the relevant council ward/series.
+- **Kew Historical Society, “Goldthorns” subject file, item 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . The broader subject-file series is dated 1958–present, but the described enclosed executor's auction flyer is specifically dated 24 October 1931 and comprises four pages. Do not mistake the subject-file date range for the event/document date.
+
+- 2026-12-03: Added §13.35 / §14.31 with VPRS 8040 geographic browsing method, separate municipal rate-book cross-check, a structured extraction worksheet and clarification of the 1931 flyer date versus its broader KHS subject-file date range.
