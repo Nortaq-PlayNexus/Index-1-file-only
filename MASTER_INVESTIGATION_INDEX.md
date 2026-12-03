@@ -1603,11 +1603,33 @@ The following source references were present in prior working conversation conte
 - **KHS subject file 2017.0447, “‘Goldthorns’ (Houses, Kew)”:** Victorian Collections record https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Catalogue describes a four-page 1931 executor's auction flyer. Treat as a subject-file access point to the same underlying flyer as 2018.0020 unless inspection establishes otherwise.
 
 
+### 13.20 Contemporary 1918 Griffiths address entry — Royal Agricultural Society subscriber list (3 December 2026)
+
+**A contemporary printed record places “Griffiths, J.M.” at 86 Normanby-road, Kew.** The *Report of Proceedings for the Year 1918* of the Royal Agricultural Society of Victoria includes an alphabetical “List of Subscribers” in its contents (printed pages 19–75). Within the G–H section, printed page 42, the entry reads: “Griffiths, J. M. | 86 Normanby-road, Kew”. This is a contemporary address association and is consistent with the later Kew Historical Society account that John Moore Griffiths and Margaret Wightman Davidson occupied Goldthorns from 1891.
+
+**Important source-type qualification.** This is not a general residential street directory, electoral roll, rate book or title record. The entry occurs in the Royal Agricultural Society's list of subscribers. It establishes that the Society's 1918 publication associated a subscriber styled “J.M. Griffiths” with the address; it does not, by itself, establish that the person lived there, owned the property, or was necessarily John Moore Griffiths. The identification is plausible in light of the separate KHS family history, but should remain a cross-source identification rather than be treated as explicit in the 1918 entry.
+
+**Cross-check and limits.** The KHS 2017 newsletter identifies John Moore Griffiths (c.1856–1943), says he married Margaret Wightman Davidson in 1891, and places the couple at Goldthorns on the corner of Argyle and “Normandy” Roads. The VHD Goldthorns place record independently identifies 86 Normanby Road as the historic Goldthorns house built for J.M. Griffiths. These are useful converging records, but the newsletter and heritage citation are later historical sources, not substitutes for the underlying title or rate-book chain. Preserve “Normandy” as the newsletter's printed spelling; do not silently harmonise it with Normanby Road.
+
+**Next actions:**
+1. Search adjacent Royal Agricultural Society annual reports for repeated J.M. Griffiths subscriber entries and record any change in address; treat each as membership/subscriber evidence only.
+2. Compare the 1918 address with annual Kew rate books, Sands & McDougall directories, electoral rolls where available, and title instruments to distinguish subscriber correspondence address, residence, tenancy and ownership.
+3. Retrieve Dorothy Rogers, *A History of Kew* (1973), p.177 and its working notes, which the 2014 C208 history cites for the Griffiths/Goldthorns chronology.
+4. Keep the identity of “Mrs J.M. Griffiths” tied to the church-history and family-record tests; the 1918 male-initials entry does not independently identify her.
+
 ### 14.15 Kew Baptist Church archival source for the 1905 Griffiths lead (3 December 2026)
 
 - **Kew Historical Society, Victorian Collections item 2017.0313, “Archive (Sub-series) — Subject File, Baptist Church”:** https://victoriancollections.net.au/items/5bd5588721eaf90674c9d448 . Physical subject file, catalogue date span 1958–2015. Describes holdings including *Kew Baptist Church History 1856–1906* (bound photocopy), *Kew Baptist Church: A Record of 75 Years 1856–1931* (first edition), *The Achievements and Progress during 75 years* (bound photocopy), and a Young People’s Society jubilee history; also minister research notes and a letter relating to church records. Catalogue confirms the archival retrieval target, not the contents of uninspected pages.
 - **Kew Historical Society, Victorian Collections item 2018.0033, “Presentation Trowel, Kew Baptist Church School Hall”:** https://victoriancollections.net.au/items/5ae1143221ea6717e02a8e24 . The trowel record reproduces the school-history passage attributing the 21 October 1905 foundation-stone ceremony to Mrs John M. Griffiths and the hall funding to Mr and Mrs Griffiths. This is currently a catalogue transcription; direct inspection of the cited 1856–1906 volume remains outstanding.
+### 14.16 Royal Agricultural Society of Victoria 1918 subscriber-list entry (3 December 2026)
+
+- **Royal Agricultural Society of Victoria, *Report of Proceedings for the Year 1918*, “List of Subscribers”, printed p.42 (G–H section):** https://www.melbourneroyal.com.au/media/4095/annual-report-of-proceedings-1918-part-1.pdf . Contents identify the subscriber list as printed pp.19–75; the entry reads “Griffiths, J. M. | 86 Normanby-road, Kew”. This is a contemporary association between a subscriber and an address, not a general street directory, rate book, electoral roll or title record.
+- **Kew Historical Society Newsletter No.120, September 2017, “The Griffiths of Kew”:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Identifies John Moore Griffiths and Margaret Wightman Davidson, their 1891 marriage and reported Goldthorns occupancy. Secondary historical synthesis; preserve the printed “Normandy Roads” spelling as a textual discrepancy.
+- **Victorian Heritage Database, Goldthorns, 86 Normanby Road, Place ID 22301 / HO102:** https://vhdstaging.heritagecouncil.vic.gov.au/places/22301 . Identifies the historic house and its association with J.M. Griffiths; does not itself provide title history or a full occupancy register.
+
 ## 15. Change log
+
+- **3 December 2026:** Added the 1918 Royal Agricultural Society of Victoria *Report of Proceedings* subscriber-list entry “Griffiths, J.M. — 86 Normanby-road, Kew” (printed p.42) as contemporary address evidence. Qualified its classification: it is a Society subscriber list, not a general street directory, and does not independently prove residence, ownership or full identity. Cross-referenced the KHS Griffiths newsletter and VHD Goldthorns record while preserving the “Normandy”/Normanby wording discrepancy.
 
 - **3 December 2026:** Located KHS physical subject file 2017.0313, “Baptist Church”, which lists the 1856–1906 Kew Baptist Church history cited in the trowel catalogue, plus a 1931 church history and related materials. Added the archive as the primary retrieval target for checking the quoted 1905 Mrs John M. Griffiths foundation-stone passage, and recorded that the underlying volume has not yet been directly inspected. No full identity or Goldthorns title ownership inference added.
 
