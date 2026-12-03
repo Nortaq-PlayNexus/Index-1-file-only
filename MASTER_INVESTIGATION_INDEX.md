@@ -3120,3 +3120,30 @@ The 1949 register lists Alan Frederick at **1451 Burke Road, East Kew**, and Nor
 - **Next records:** 1940–1945 Kew Sands & McDougall street and alphabetical entries; City of Kew 1942 rate/valuation record; Colchester licensing/administrative records; Goldthorns title and subdivision chain.
 
 - 2026-12-03: Added §13.52 / §14.48. Cross-referenced Mary Elizabeth Trembath (Nurses Board registration 3595) between her 1940 official register address at Colchester Private Hospital, 68 James Street, Northcote, and her 1942 restoration-register address at 86 Normanby Road, East Kew. Compared with Darebin Libraries' local-history identification of “Mrs M. Trembath” as Colchester's operator from c.1935/36. Classified the identity match as strongly supported and Goldthorns hospital use/Newhaven connection as not established.
+
+
+### 13.53 Goldthorns: PROV valuation registers identified as the priority 1930s–1940s property series
+
+- **New primary-record pathway:** Public Record Office Victoria identifies **VPRS 8040, Valuation Registers (1930–1979)**. The registers were created by the Department of the Treasurer / Office of the Valuer-General and may record metropolitan house number, land dimensions, lot and lodged-plan identifiers, improvements, municipal valuation year, sale price and transfer date, owners, and title volume/folio.
+- This series is a stronger first target for reconstructing the ownership and property chronology of Goldthorns (86 Normanby Road, Kew) in the 1930s–1940s than relying on the limited City of Kew rate-book material exposed by the Ancestry/SLV guide. It is a separate state valuation record series, not the council's rate books.
+- **Search status:** VPRS 8040 has been identified as a relevant series, but the specific 86 Normanby Road register entry has not yet been located or inspected. No owner, transfer date, sale price, lot/plan number or title folio is asserted from this lead.
+- **Directory access clarified:** SLV's Victorian ancestors guide lists digitised Sands & McDougall directories and identifies the 1942 volume among the Ancestry collection years. SLV's Collection Discovery instructions explain the 1900–1945 sub-collection, street-name index, image navigation and OCR/PDF search. The actual 1942 street entry for 86 Normanby Road remains uninspected. A directory listing would identify a main householder/occupant, not necessarily the legal owner.
+- **Cross-reference:** The official 1943 Gazette supplement records Mary Elizabeth Trembath, Nurses Board registration 3595, at 86 Normanby Road on restoration dated 6 February 1942. The official 1946 medical register records Norman James Griffiths, certificate 3952, at 94 Doncaster Road, North Balwyn. These are separate professional-register address facts; neither identifies the owner or nature of use of Goldthorns.
+- **Evidentiary status:** FACT as to the existence, date span and described contents of VPRS 8040 and the published directory access pathway; INVESTIGATIVE LEAD as to the specific Goldthorns entries; NOT ESTABLISHED as to ownership, occupation or institutional use in 1942.
+
+**Sources:**
+- PROV, “Valuation registers (1930–1979),” VPRS 8040: https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers .
+- State Library Victoria, “Post Office, Telephone & Municipal directories”: https://guides.slv.vic.gov.au/victorianancestors/directories .
+- State Library Victoria, “Collection Discovery tips: Sands & McDougall’s directories”: https://blogs.slv.vic.gov.au/tips-and-tricks/collection-discovery-tips-sands-mcdougalls-directories/ .
+- *Victoria Government Gazette*, No.123, 28 June 1943, Nurses Board supplement: https://gazette.slv.vic.gov.au/images/1943/V/general/123.pdf#page=25 .
+- *Victoria Government Gazette*, No.18, 31 January 1946, medical register: https://gazette.slv.vic.gov.au/images/1946/V/general/18.pdf#page=22 .
+
+### 14.49 Goldthorns property chronology: valuation-register and directory retrieval targets
+
+- **Priority 1:** Search PROV VPRS 8040 for 86 Normanby Road / Goldthorns, Kew, across available 1930s–1940s register years. Capture the precise series/item/unit, image/page, property description, owner, transfer dates, sale price, valuation, improvements, lot/plan and title volume/folio. Record gaps or illegible fields rather than interpolate.
+- **Priority 2:** Inspect the 1942 Sands & McDougall street-directory entry for Normanby Road, Kew, and the alphabetical householders section for any named occupant. Compare with 1935 and 1938 where available. Directory data is evidence of a listed householder/occupant, not legal ownership.
+- **Priority 3:** Use any title volume/folio identified in VPRS 8040 to obtain the relevant title chain and test the 1931 executor-auction event against actual registered transfers. An auction advertisement alone does not prove a completed sale or purchaser.
+- **Priority 4:** Compare the 1942 Trembath professional-register address with the directory and valuation evidence. Do not infer that Trembath owned, occupied, managed or worked at Goldthorns solely from the Nurses Board address.
+- **Boundary:** Keep the 1942 Trembath register address, the 1946 Norman Griffiths address and the later Newhaven history separate unless independent records establish a relationship.
+
+- 2026-12-03: Added §13.53 / §14.49. Identified PROV VPRS 8040 Valuation Registers (1930–1979) as the priority state property-record series for testing Goldthorns ownership and transfer history; clarified the SLV route to the 1942 Sands & McDougall directory; recorded that neither the specific valuation entry nor directory page has yet been inspected. Cross-referenced the 1942 Trembath and 1946 Griffiths professional-register addresses without treating either as proof of property ownership or institutional use.
