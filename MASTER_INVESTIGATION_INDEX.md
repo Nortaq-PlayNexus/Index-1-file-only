@@ -2393,3 +2393,45 @@ The KHS newsletter remains a secondary local-history account and does not establ
 - **KHS Victorian Collections, full archive listing:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Listing includes a “Buildings (Kew)” subject file dated 1964; contents not inspected.
 
 - 2026-12-03: Added §13.36 / §14.32 documenting KHS-reported City of Kew rate books 1862–1993, Sands & McDougall directories 1863–1974, Ancestry coverage limitation, and additional KHS municipal/buildings archive leads.
+
+
+### 13.37 City of Kew rate-record format transition and municipal council archive provenance (3 December 2026)
+
+**Correction/refinement to §13.36:** KHS's self-help guide reports City of Kew rate books annually from 1862–1993 and says they can be viewed at PROV, while its explicit microfilm availability at Kew Library is 1862–1900. However, PROV's current rate-record guide explains that local-government rate records changed format: bound rate books initially, rate cards from the 1930s, and mostly automated systems in the 1980s–1990s. Different formats are registered as separate archival series. Therefore, do not assume one continuous bound-book series, a single VPRS number, or that every year is held at PROV. Ask PROV and City of Boroondara to identify the actual Kew rate-book, rate-card, property-register and later electronic/printout series, with date gaps and custody.
+
+**Direct City of Boroondara confirmation of the research route:** Council's “Research the history of your house” guide identifies former City of Kew records as valuable and says rate books can list owners, occupiers, occupations, construction material, room count and rates. Its local-history guide identifies PROV as holding council rate books, but does not publish the exact City of Kew series identifiers or guarantee every year is in PROV custody. This supports the archival route but not the existence of a particular record/unit.
+
+**New primary municipal archive lead at KHS:** KHS Victorian Collections catalogue item “Kew, City of – Management, 1958” describes a large City of Kew archive file, primarily council documents, with documents dating earlier and later than the 1958 catalogue date. Its described contents include a 1913 cleansing contract, 1923 annual statement of accounts, 1939 by-law on erection/construction/removal of buildings and advertising signs, financial statements from 1986 and 1987, model local laws from 1989, a municipal emergency management plan from 1990, and committee minutes from 1992. This is a potentially relevant municipal-governance/building-control source, but the catalogue does not say it contains Goldthorns, 86 Normanby Road, or rate books. The catalogue's 1958 label is a subject-file start/date label, not the date of all enclosed documents.
+
+**Additional KHS custody evidence:** KHS's December 2019 newsletter says it holds some former City of Kew public records donated over decades, including Kew Council minutes on microfiche for 1861–1946, MMBW maps from the Engineer's Department, electoral material and other municipal items. This establishes KHS as a repository for some former City of Kew records; it does not establish that KHS holds the rate books or later rate cards.
+
+**Important negative result:** A targeted web/catalogue search did not identify a definitive VPRS series number or PROV unit list for City of Kew rate records after 1900. The online Ancestry/SLV dataset lists Kew only to 1899. Do not substitute a similarly named rate-book VPRS from another municipality. Exact Kew post-1900 archival identifiers remain unresolved.
+
+**Priority records request (not yet sent):** Ask PROV and City of Boroondara for the archival identifiers, date coverage, custody, access conditions and indexing of all former City of Kew:
+- annual rate books and ward/assessor indexes;
+- rate cards / property assessment cards from the 1930s onward;
+- register of rateable properties and separate rates/payment ledgers;
+- later automated valuation/rate printouts and system exports;
+- valuation field books, property description books and any street renumbering indexes;
+- transfer lists, disposal authorities and gaps in the series.
+Ask KHS to inspect the “Kew, City of – Management, 1958” subject file for any building-control, planning, property, hospital or rate-record references, and separately inspect its Council minute microfiche indexes for references to 86 Normanby Road, Goldthorns, Normanby Road, Argyle Road and relevant property descriptions. This is a research request recommendation, not a claim that any request has been made.
+
+**Evidentiary status:**
+- **FACT (official PROV guide):** municipal rate records shifted from books to cards from the 1930s and mostly to automated systems in the 1980s/1990s; separate formats may be separate series.
+- **FACT (Boroondara guide):** former City of Kew rate books are identified as useful records for house history and may list owner/occupier and property characteristics.
+- **FACT (KHS catalogue):** KHS holds a City of Kew municipal management subject file whose described contents include council documents from 1913 through 1992.
+- **FACT (KHS newsletter):** KHS holds some former City of Kew public records, including council minutes on microfiche 1861–1946.
+- **NOT YET INSPECTED:** Kew rate records after 1900; rate cards; automated printouts; KHS municipal management file; Council minute microfiche entries for Goldthorns/86 Normanby Road.
+- **NOT ESTABLISHED:** exact post-1900 Kew rate-record VPRS identifiers, completeness of 1862–1993 coverage, and any owner/occupier chronology for Goldthorns/Newhaven from these records.
+
+### 14.33 City of Kew rate-record format transition and municipal archive sources (3 December 2026)
+
+- **PROV, “Rate records,” updated 7 August 2025:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/rate-records . Official guide explains that rate records may include address, owner and/or tenant, tenant occupation, valuation, rate amount and date range; warns of council/street/number changes; says early records were books, rate cards introduced from the 1930s, and automated systems mostly used in the 1980s/1990s. Different formats are registered separately.
+- **City of Boroondara, “Research the history of your house”:** https://www.boroondara.vic.gov.au/your-council/history-and-demographics/local-history/research-history-your-house . Identifies former City of Kew council records and rate books as useful house-history sources; lists owner/occupier, occupations and property characteristics as potential contents.
+- **City of Boroondara, “Research your local history”:** https://www.boroondara.vic.gov.au/your-council/history-and-demographics/local-history/research-your-local-history . Identifies PROV as a repository for council rate books, field books, land records and probate.
+- **Kew Historical Society, “Kew, City of – Management, 1958,” Victorian Collections item:** https://victoriancollections.net.au/items/5c1649c521eb020ab485f108 . Catalogue describes a large municipal subject file with council documents including 1913, 1923, 1939, 1986–1992 material. Contents not inspected.
+- **Kew Historical Society, December 2019 newsletter:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-December-2019-Newslette.pdf . Reports KHS holds some former City of Kew public records, including Council minutes on microfiche 1861–1946 and MMBW maps. Does not state that rate books are held there.
+- **State Library Victoria, “Researching your Victorian ancestors: Rate books”:** https://guides.slv.vic.gov.au/victorianancestors/rates . Lists the Ancestry City of Kew digitised rate-book coverage as 1862–1899 only; this is not a complete holdings statement.
+- **PROV, “Valuation registers (1930–1979),” VPRS 8040:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers . Separate state valuation series; address and locality required; browse street groupings. Not a substitute for municipal rate records.
+
+- 2026-12-03: Added §13.37 / §14.33 correcting the assumption of a continuous City of Kew rate-book series, documenting the book-to-card-to-automated format transition, Boroondara's former-Kew research guidance, and KHS municipal archive provenance.
