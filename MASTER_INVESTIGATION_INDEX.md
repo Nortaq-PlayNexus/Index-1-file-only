@@ -1266,6 +1266,58 @@ The study's footnote 12 cites Dorothy Rogers, *A History of Kew*, p. 177 for the
 - **State Library Victoria:** MMBW plan access guide; search by “MMBW” and intersecting streets; PROV holds a complete set of the 40-foot-to-one-inch detail plans if SLV lacks a particular plan. https://guides.slv.vic.gov.au/MMBWplans/access
 - **State Library Victoria:** MMBW plan collection description, including building outlines, garden layouts and ownership boundaries. https://www.slv.vic.gov.au/search-discover/explore-collections-format/maps/maps-melbourne-city-suburbs/mmbw-plans
 
+### 13.12 Kew rate books, directories and 1940 subdivision-plan controls — owner/occupier reconstruction route (3 December 2026)
+
+**New direct archival access route:** Kew Historical Society's published research guide states:
+- City of Kew Rate Books were published annually from **1862 to 1993** and list property owners.
+- Copies for **1862–1900** are available on microfilm at Kew Library; the guide also identifies PROV as a viewing location.
+- Sands & McDougall Melbourne Postal Directories were published annually from **1863 to 1974**, list Kew streets and occupants (sometimes occupations), and can be consulted in print at Kew Library or searched on a Kew Historical Society computer by arrangement.
+
+This is a more precise and actionable route than the prior general reference to rate books. It is especially useful for separating owner, ratepayer and occupier and tracing changes around the 1940 subdivision and later hospital use. The 1862–1993 range is the KHS guide's stated coverage, not confirmation that every annual volume survives or is online. PROV's general rate-record guide explains that surviving records may identify the owner and/or tenant, occupation, property description, valuation and date range, and warns that street numbers and names can change. Begin with address, street, ward and year; use neighbouring properties and the same position in successive volumes to follow a parcel.
+
+**1940 plan interpretation — important qualification:** The Kew Historical Society catalogue record for *Goldthorns House Estate*, identifier **2015.0433.2**, describes a subdivision plan made in 1940. Its catalogue narrative says the first subdivision created Goldthorns Hill Estate; after that, seven additional lots were offered between Normanby Road, Argyle Road and Lady Loch's Drive, on the proviso that the estate, including Goldthorns, was not sold as a single lot. The record says the plan shows the outline of Goldthorns as it appeared in the mid-to-late 1920s. This is a catalogue description of the plan, not proof that all seven lots sold, that Goldthorns itself was sold in 1940, or that the hospital opened then.
+
+The 1988 Council study's account of a 30 November 1940 sale offering and the 1940 plan catalogue should therefore be treated as related but not identical evidence. Do not flatten them into a claim that the house itself was sold to a hospital operator on that date. The 1940 plan's condition that the estate including Goldthorns not be sold as one lot is a specific lead requiring inspection of the actual plan, its reverse, sale advertisement and any handwritten agent annotations.
+
+**Chronology conflict register:**
+- 1988 City of Kew Urban Conservation Study, citation 32: reports the 30 November 1940 offering and says purchasers established Wondong Private Hospital, later Newhaven.
+- KHS catalogue, 1940 Goldthorns House Estate plan 2015.0433.2: says seven additional lots were offered after the earlier Goldthorns Hill Estate subdivision and the estate including the house was not to be sold as a single lot; catalogue narrative says the plan depicts the house's mid-to-late 1920s outline.
+- KHS Newsletter No.120 (September 2017), “The Griffiths of Kew”: says the house was sold in the late 1950s, was previously subdivided, and became “Wodonga Hospital” then Newhaven in the late 1960s–1970s; says it was a private nursing home in 1992.
+- Parliament submission by R. J. Stove (2013), drawing on Broken Rites: says Newhaven was at 86 Normanby Road and ceased being a hospital in 1992.
+
+These accounts are not fully aligned on sale date, spelling, start of hospital use and 1992 use. The 1988 Council study's “Wondong” spelling is stronger for the predecessor-name transcription at this address than the 2017 newsletter's “Wodonga,” but the newsletter is a distinct later secondary account and must remain in the discrepancy register. The 2017 newsletter's statement that the house was sold in the late 1950s may refer to a later transaction, a different parcel, or may conflict with the 1940 sale narrative; it cannot be resolved without title and rate records. Likewise, “private nursing home in 1992” does not necessarily conflict with “ceased being a hospital in 1992”; it may describe a use transition, but the exact dates and legal classifications are not established.
+
+**MMBW Detail Plan 2406 — retrieval method now grounded:** Boroondara's reproduced C208 heritage assessment identifies MMBW Detail Plan No. 2406 in connection with Goldthorns at 86 Normanby Road. State Library Victoria says MMBW detail plans are in its Maps Collection, searchable by “MMBW” and two intersecting streets; the 40-foot-to-one-inch plans show building outlines, garden layouts, ownership boundaries, laneways, drains and other site features. SLV says its digitised detail-plan collection does not contain every plan, while PROV holds a complete set of the 40-foot-to-one-inch series. Do not claim that plan 2406 itself has been located or inspected yet. Search the catalogue by Normanby Road and Argyle Road (also try Lady Loch's Drive), then use the plan index/PROV complete set if not held at SLV.
+
+**Dorothy Rogers retrieval lead:** Kew Historical Society's catalogue identifies its copy of Dorothy Rogers, *A History of Kew* (1973), as collection item **2017.0789**, a 256-page hardcover. The 1988 Council study cites p.177 for the Wondong-to-Newhaven transition. The catalogue establishes that KHS holds a copy, not that page 177 has been inspected. Obtain permission/access through KHS and verify the page and its source references.
+
+**Next verification steps:**
+1. Inspect the front and reverse of the 1940 Goldthorns House Estate plan 2015.0433.2, record every lot number, boundary, handwritten sale annotation, named agent, purchaser and sale condition; do not infer a completed sale from an offer.
+2. Inspect Dorothy Rogers, *A History of Kew* (1973), p.177, via KHS item 2017.0789; record exact spelling, chronology and cited sources.
+3. Trace the parcel in Kew rate/valuation books at intervals around 1931, 1940, 1941, 1945, 1950, 1955, 1960, 1965, 1970, 1975, 1980, 1985, 1988, 1990, 1992 and 1993; once found, work year by year through any ownership/occupier change. These are proposed research years, not claims that every volume survives.
+4. Search Sands & McDougall directories for Goldthorns, 86 Normanby Road, Wondong, Wodonga and Newhaven; capture exact annual entries and occupant occupations.
+5. Obtain certified title/transfer history and subdivision instruments for each parcel, and reconcile lot/plan identifiers against the 1940 plan and the 1925 Goldthorns Hill Estate plan.
+6. Search MMBW plan 2406 via SLV Maps catalogue using intersecting streets, and consult PROV's complete set if SLV lacks it.
+7. Keep the 1931 executor auction flyer (KHS 2017.0447), 1940 subdivision plan (2015.0433.2), 1940 sale narrative in the 1988 study, and 2017 newsletter's late-1950s sale statement as separate source records until reconciled.
+
+**Evidentiary status:**
+- **FACT:** KHS's guide states its rate-book and directory coverage/access details; its collection catalogue identifies the 1940 plan and its described contents; KHS catalogue identifies the 1973 Rogers book.
+- **REPORTED SECONDARY HISTORY:** the 1940 offering, purchaser hospital conversion and Wondong-to-Newhaven sequence in the 1988 study; late-1950s sale, “Wodonga Hospital,” later Newhaven and 1992 nursing-home use in the 2017 newsletter.
+- **NOT ESTABLISHED:** whether the Goldthorns mansion was sold in 1940 or later, the identity of any purchaser, actual completion of the seven-lot sale, the legal parcel retained for the mansion, the date Wondong opened, the exact use transition in 1992, and the underlying ownership/operator identities.
+- **NOT YET INSPECTED:** original 1940 plan image/reverse and annotations; Rogers p.177; rate-book entries; directory entries; MMBW Plan 2406; title/transfer instruments.
+
+**Durable sources:**
+- Kew Historical Society, *Goldthorns House Estate* subdivision plan, 1940, identifier 2015.0433.2: https://victoriancollections.net.au/items/5907f3c6d0ce0f14e8846249
+- Kew Historical Society, Research Tools / Local History Self-Help guide (rate books 1862–1993; Sands & McDougall directories 1863–1974): https://kewhistoricalsociety.org.au/khs/wp-content/uploads/researchself-help.pdf
+- PROV, “Rate records” (contents, search approach and limitations): https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/rate-records
+- State Library Victoria, “How to read the MMBW 40ft to the inch detail plans — access”: https://guides.slv.vic.gov.au/MMBWplans/access
+- State Library Victoria, “MMBW plans”: https://www.slv.vic.gov.au/search-discover/explore-collections-format/maps/maps-melbourne-city-suburbs/mmbw-plans
+- Kew Historical Society, Dorothy Rogers, *A History of Kew* (1973), collection identifier 2017.0789: https://victoriancollections.net.au/items/5f017d29c7804c18a8946ec6
+- Kew Historical Society, *Goldthorns* subject file, 1931 executor auction flyer, identifier 2017.0447: https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5
+- Kew Historical Society, Newsletter No.120, September 2017, “The Griffiths of Kew”: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf#page=5
+- State Library Victoria, research guide to MMBW detail plans: https://guides.slv.vic.gov.au/mapsforlocalhistory/suburban
+- Boroondara Amendment C208 heritage assessment reproduction identifying MMBW Detail Plan 2406: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1339,58 +1391,6 @@ The following source references were present in prior working conversation conte
 - **Victorian Heritage Database:** Goldthorns, Place ID 22301, 86 Normanby Road, HO102. https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
 - **Kew Historical Society:** *Goldthorns House Estate* subdivision plan, 1940, identifier 2015.0433.2. https://victoriancollections.net.au/items/5907f3c6d0ce0f14e8846249
 - **Kew Historical Society:** *Goldthorns Hill Estate* subdivision plan, 1925, identifier 2016.0347.1. https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
-
-### 13.12 Kew rate books, directories and 1940 subdivision-plan controls — owner/occupier reconstruction route (3 December 2026)
-
-**New direct archival access route:** Kew Historical Society's published research guide states:
-- City of Kew Rate Books were published annually from **1862 to 1993** and list property owners.
-- Copies for **1862–1900** are available on microfilm at Kew Library; the guide also identifies PROV as a viewing location.
-- Sands & McDougall Melbourne Postal Directories were published annually from **1863 to 1974**, list Kew streets and occupants (sometimes occupations), and can be consulted in print at Kew Library or searched on a Kew Historical Society computer by arrangement.
-
-This is a more precise and actionable route than the prior general reference to rate books. It is especially useful for separating owner, ratepayer and occupier and tracing changes around the 1940 subdivision and later hospital use. The 1862–1993 range is the KHS guide's stated coverage, not confirmation that every annual volume survives or is online. PROV's general rate-record guide explains that surviving records may identify the owner and/or tenant, occupation, property description, valuation and date range, and warns that street numbers and names can change. Begin with address, street, ward and year; use neighbouring properties and the same position in successive volumes to follow a parcel.
-
-**1940 plan interpretation — important qualification:** The Kew Historical Society catalogue record for *Goldthorns House Estate*, identifier **2015.0433.2**, describes a subdivision plan made in 1940. Its catalogue narrative says the first subdivision created Goldthorns Hill Estate; after that, seven additional lots were offered between Normanby Road, Argyle Road and Lady Loch's Drive, on the proviso that the estate, including Goldthorns, was not sold as a single lot. The record says the plan shows the outline of Goldthorns as it appeared in the mid-to-late 1920s. This is a catalogue description of the plan, not proof that all seven lots sold, that Goldthorns itself was sold in 1940, or that the hospital opened then.
-
-The 1988 Council study's account of a 30 November 1940 sale offering and the 1940 plan catalogue should therefore be treated as related but not identical evidence. Do not flatten them into a claim that the house itself was sold to a hospital operator on that date. The 1940 plan's condition that the estate including Goldthorns not be sold as one lot is a specific lead requiring inspection of the actual plan, its reverse, sale advertisement and any handwritten agent annotations.
-
-**Chronology conflict register:**
-- 1988 City of Kew Urban Conservation Study, citation 32: reports the 30 November 1940 offering and says purchasers established Wondong Private Hospital, later Newhaven.
-- KHS catalogue, 1940 Goldthorns House Estate plan 2015.0433.2: says seven additional lots were offered after the earlier Goldthorns Hill Estate subdivision and the estate including the house was not to be sold as a single lot; catalogue narrative says the plan depicts the house's mid-to-late 1920s outline.
-- KHS Newsletter No.120 (September 2017), “The Griffiths of Kew”: says the house was sold in the late 1950s, was previously subdivided, and became “Wodonga Hospital” then Newhaven in the late 1960s–1970s; says it was a private nursing home in 1992.
-- Parliament submission by R. J. Stove (2013), drawing on Broken Rites: says Newhaven was at 86 Normanby Road and ceased being a hospital in 1992.
-
-These accounts are not fully aligned on sale date, spelling, start of hospital use and 1992 use. The 1988 Council study's “Wondong” spelling is stronger for the predecessor-name transcription at this address than the 2017 newsletter's “Wodonga,” but the newsletter is a distinct later secondary account and must remain in the discrepancy register. The 2017 newsletter's statement that the house was sold in the late 1950s may refer to a later transaction, a different parcel, or may conflict with the 1940 sale narrative; it cannot be resolved without title and rate records. Likewise, “private nursing home in 1992” does not necessarily conflict with “ceased being a hospital in 1992”; it may describe a use transition, but the exact dates and legal classifications are not established.
-
-**MMBW Detail Plan 2406 — retrieval method now grounded:** Boroondara's reproduced C208 heritage assessment identifies MMBW Detail Plan No. 2406 in connection with Goldthorns at 86 Normanby Road. State Library Victoria says MMBW detail plans are in its Maps Collection, searchable by “MMBW” and two intersecting streets; the 40-foot-to-one-inch plans show building outlines, garden layouts, ownership boundaries, laneways, drains and other site features. SLV says its digitised detail-plan collection does not contain every plan, while PROV holds a complete set of the 40-foot-to-one-inch series. Do not claim that plan 2406 itself has been located or inspected yet. Search the catalogue by Normanby Road and Argyle Road (also try Lady Loch's Drive), then use the plan index/PROV complete set if not held at SLV.
-
-**Dorothy Rogers retrieval lead:** Kew Historical Society's catalogue identifies its copy of Dorothy Rogers, *A History of Kew* (1973), as collection item **2017.0789**, a 256-page hardcover. The 1988 Council study cites p.177 for the Wondong-to-Newhaven transition. The catalogue establishes that KHS holds a copy, not that page 177 has been inspected. Obtain permission/access through KHS and verify the page and its source references.
-
-**Next verification steps:**
-1. Inspect the front and reverse of the 1940 Goldthorns House Estate plan 2015.0433.2, record every lot number, boundary, handwritten sale annotation, named agent, purchaser and sale condition; do not infer a completed sale from an offer.
-2. Inspect Dorothy Rogers, *A History of Kew* (1973), p.177, via KHS item 2017.0789; record exact spelling, chronology and cited sources.
-3. Trace the parcel in Kew rate/valuation books at intervals around 1931, 1940, 1941, 1945, 1950, 1955, 1960, 1965, 1970, 1975, 1980, 1985, 1988, 1990, 1992 and 1993; once found, work year by year through any ownership/occupier change. These are proposed research years, not claims that every volume survives.
-4. Search Sands & McDougall directories for Goldthorns, 86 Normanby Road, Wondong, Wodonga and Newhaven; capture exact annual entries and occupant occupations.
-5. Obtain certified title/transfer history and subdivision instruments for each parcel, and reconcile lot/plan identifiers against the 1940 plan and the 1925 Goldthorns Hill Estate plan.
-6. Search MMBW plan 2406 via SLV Maps catalogue using intersecting streets, and consult PROV's complete set if SLV lacks it.
-7. Keep the 1931 executor auction flyer (KHS 2017.0447), 1940 subdivision plan (2015.0433.2), 1940 sale narrative in the 1988 study, and 2017 newsletter's late-1950s sale statement as separate source records until reconciled.
-
-**Evidentiary status:**
-- **FACT:** KHS's guide states its rate-book and directory coverage/access details; its collection catalogue identifies the 1940 plan and its described contents; KHS catalogue identifies the 1973 Rogers book.
-- **REPORTED SECONDARY HISTORY:** the 1940 offering, purchaser hospital conversion and Wondong-to-Newhaven sequence in the 1988 study; late-1950s sale, “Wodonga Hospital,” later Newhaven and 1992 nursing-home use in the 2017 newsletter.
-- **NOT ESTABLISHED:** whether the Goldthorns mansion was sold in 1940 or later, the identity of any purchaser, actual completion of the seven-lot sale, the legal parcel retained for the mansion, the date Wondong opened, the exact use transition in 1992, and the underlying ownership/operator identities.
-- **NOT YET INSPECTED:** original 1940 plan image/reverse and annotations; Rogers p.177; rate-book entries; directory entries; MMBW Plan 2406; title/transfer instruments.
-
-**Durable sources:**
-- Kew Historical Society, *Goldthorns House Estate* subdivision plan, 1940, identifier 2015.0433.2: https://victoriancollections.net.au/items/5907f3c6d0ce0f14e8846249
-- Kew Historical Society, Research Tools / Local History Self-Help guide (rate books 1862–1993; Sands & McDougall directories 1863–1974): https://kewhistoricalsociety.org.au/khs/wp-content/uploads/researchself-help.pdf
-- PROV, “Rate records” (contents, search approach and limitations): https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/rate-records
-- State Library Victoria, “How to read the MMBW 40ft to the inch detail plans — access”: https://guides.slv.vic.gov.au/MMBWplans/access
-- State Library Victoria, “MMBW plans”: https://www.slv.vic.gov.au/search-discover/explore-collections-format/maps/maps-melbourne-city-suburbs/mmbw-plans
-- Kew Historical Society, Dorothy Rogers, *A History of Kew* (1973), collection identifier 2017.0789: https://victoriancollections.net.au/items/5f017d29c7804c18a8946ec6
-- Kew Historical Society, *Goldthorns* subject file, 1931 executor auction flyer, identifier 2017.0447: https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5
-- Kew Historical Society, Newsletter No.120, September 2017, “The Griffiths of Kew”: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf#page=5
-- State Library Victoria, research guide to MMBW detail plans: https://guides.slv.vic.gov.au/mapsforlocalhistory/suburban
-- Boroondara Amendment C208 heritage assessment reproduction identifying MMBW Detail Plan 2406: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
 
 ## 15. Change log
 
