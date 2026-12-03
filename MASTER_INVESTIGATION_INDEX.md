@@ -1054,6 +1054,48 @@ The Kew Historical Society's subject-file catalogue also lists “Early Landowne
 - PROV, PROS 19/08 PDF, issued 10 July 2019: https://prov.vic.gov.au/sites/default/files/files/documents/1908.pdf
 - Victorian Department of Health, “Private hospitals,” current explanation of private-hospital registration under Part 4 of the *Health Services Act 1988*: https://www.health.vic.gov.au/private-health-service-establishments/private-hospitals
 
+### 13.7 Pre-1989 private-hospital registration, statutory register books and building approvals (3 December 2026)
+
+**Major primary-law finding:** The historical *Health Act 1958* (Vic), No. 6270, Division 3 of Part X (ss 178–186), regulated private hospitals. The authorised historical Act states:
+- **s 179:** all private hospitals were required to be registered with the Hospitals and Charities Commission. Applications for registration/renewal required consideration of the suitability of the premises and site, the applicant's fitness, and the hospital's management, equipment and staff.
+- **s 182:** before building, rebuilding, adding to or altering premises for use as a private hospital, the proprietor had to submit plans and specifications to the Commission and obtain approval.
+- **s 371:** the Commission and each council had to prepare and keep register books containing prescribed particulars of all registrations, renewals and transfers under the Act. The section provided for certified copies of entries to be supplied to an authorised officer free of charge and to any other person on payment of the prescribed fee; a certified copy was prima facie evidence of the stated facts.
+- **s 368:** registration was renewed annually.
+- **s 388:** where Commission approval of works was required, the applicant had to lodge a copy of approved plans/specifications with the relevant municipal council; the council could be required to supervise/report on the work.
+
+**Why this matters:** This is a direct statutory register trail for the pre-1988 period, not merely a speculative catalogue search. It creates two separate primary-record targets: (1) the Commission's register books for private-hospital registrations, annual renewals and transfers; and (2) municipal copies of approved building plans/specifications for premises used as a private hospital. A Newhaven entry has not yet been found, and the statute does not prove that Newhaven was registered.
+
+**Transition into the Health Services Act 1988:** The currently authorised *Health Services Act 1988* (Vic), s 160, contains a transitional rule for private hospitals registered under Division 3 of Part X of the *Health Act 1958* immediately before commencement. Such premises were deemed registered under the new Act as a private hospital/day procedure centre as determined by the Secretary, or as a nursing home if they had been classed as a nursing home under the old Act. The person in whose name the premises were registered under the old Act was deemed to be the proprietor; bed numbers and other registration particulars were carried across subject to variation, and the Secretary was to issue a certificate. This creates a statutory bridge by which a surviving pre-1988 registration could appear in later Departmental records. It is particularly relevant to testing, but does not confirm, the Kew Historical Society's later report that the premises were a private nursing home in 1992.
+
+**Archive-agency trail:** PROV's description of VPRS 5344 states that, up until 1985, private hospitals were registered under several Health Acts and were subject to some control by:
+- **VA 695 — Health Department I**
+- **VA 652 — Health Commission**
+- **VA 2695 — Health Department II**
+
+These agency identifiers are direct search targets for the register books and private-hospital regulatory correspondence. The description also says private hospitals under the Health Act were exempt from the Hospitals and Charities Acts. Consequently, **VPRS 5344 itself is a public-hospital building-plan series and should not be treated as the expected Newhaven file**. Its description directs researchers to Public Works Department / Building Services Agency plans VPRS 3686 and VPRS 3821 for plans of hospital buildings exempted from the Hospitals and Charities Acts. Those PWD/BSA series are only a conditional lead: their catalogue descriptions principally cover buildings designed and/or constructed by those agencies, so do not assume they contain privately funded Newhaven plans. The municipal copy route under Health Act s 388 may be more direct if approved works occurred.
+
+**Priority searches and requests:**
+1. Search PROV's catalogue by agency IDs **VA 695, VA 652 and VA 2695**, using exact terms and variants: private hospital, registration, register book, renewal, transfer, Health Act 1958, Newhaven, Newhaven Private Hospital, Newhaven Private Psychiatric Hospital, Wodonga Hospital and Kew.
+2. Ask PROV whether the Hospitals and Charities Commission / successor agencies' s 371 private-hospital register books survive, and request exact VPRS, unit, item, date coverage and access status. Ask separately for annual renewal and transfer registers.
+3. Ask whether a register entry can identify the registered proprietor, registered address, facility classification, bed number and dates. Do not equate the statutory proprietor with the freehold owner: s 178's definition included an owner, occupier or person managing/controlling the facility.
+4. Search the former City of Kew / Boroondara municipal archives for plans/specifications lodged under s 388, building permit files, health inspection correspondence, and any records received from the Commission. Search by historic parcel description as well as street address because subdivisions and street numbering may differ.
+5. Ask whether the Commission's s 182 building-approval files or plan registers survive in VA 695 / VA 652 / VA 2695 holdings. Keep registration and building approval as separate record classes.
+6. Test the s 160 transition: if a Newhaven premises was registered under the 1958 Act immediately before the 1988 Act provisions commenced, seek the deemed-registration particulars and certificate; determine whether it was carried over as a private hospital or nursing home and identify the named proprietor at transition.
+7. Treat VPRS 3686 / VPRS 3821 as secondary plan-search leads only if the PWD/BSA catalogue or index returns a Newhaven/Normanby Road match. Do not infer the existence of a plan from the series description alone.
+8. Record exact search terms, date coverage, agency, series, negative results and any formal destruction authority. A failure to find a register in the online catalogue is not proof it never existed.
+
+**Refinement to prior VPRS 5344 lead:** The earlier index included VPRS 5344 among conditional hospital-building leads. The series description now reviewed makes the distinction clearer: VPRS 5344 covers public-hospital building plans and explicitly identifies private hospitals under the Health Act as exempt from the Hospitals and Charities Acts. Do not present VPRS 5344 as a likely Newhaven plan file. Retain VPRS 3686 / 3821 only as conditional PWD/BSA routes and prioritise the statutory Commission register books and municipal copies under ss 371 and 388.
+
+**Current evidentiary status:** **FACT** — the historical Health Act 1958 required private-hospital registration and register books; the Health Services Act 1988 s 160 provided a transition for qualifying registered premises. **INVESTIGATIVE LEAD** — surviving register books under VA 695 / VA 652 / VA 2695 and municipal building-plan copies may establish Newhaven's formal classification, registered proprietor, address, bed count and chronology. **UNVERIFIED** — whether Newhaven was registered under the 1958 Act, whether a matching register-book entry survives, and whether approved plans were lodged with Kew Council. No Newhaven entry or plan has yet been located in this research pass.
+
+**Durable sources:**
+- *Health Act 1958* (Vic), No. 6270, especially ss 178–186, 368, 371, 382 and 388: https://classic.austlii.edu.au/au/legis/vic/hist_act/ha195869.pdf
+- *Health Services Act 1988* (Vic), authorised version incorporating amendments as at 1 November 2026, s 160 and ss 161–163: https://content.legislation.vic.gov.au/sites/default/files/2026-10/88-49aa191-authorised.pdf
+- PROV / ARDC, “VPRS 5344 Building Plans and Blue Line Drawings of Public Hospitals,” including the agency-history and series-scope description: https://researchdata.edu.au/vprs-5344-building-public-hospitals/493051
+- PROV, “Public building files and plans,” including privately-operated hospitals as a category of building in that series: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- PROV, “Public Works Department plans,” VPRS 3686, 3687, 3821, 11519 and 5344: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-works-department-plans
+- PROV, “Researching land and property,” including public building files/plans and PWD plans: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1093,7 +1135,19 @@ The following source references were present in prior working conversation conte
 - **Public Record Office Victoria:** “Organisational Response to Child Sexual Abuse Incidents and Allegations — PROS 19/08.” Scope, recordkeeping exceptions and regulatory/oversight relationships. https://prov.vic.gov.au/recordkeeping-government/document-library/pros-1908-organisational-response-child-sexual-abuse
 - **Victorian Department of Health:** “Private hospitals.” Current explanation of registration under Part 4 of the *Health Services Act 1988*. https://www.health.vic.gov.au/private-health-service-establishments/private-hospitals
 
+### 14.3 New pre-1989 private-hospital law and archive sources added 3 December 2026
+
+- **Victorian statute:** *Health Act 1958* (Vic), No. 6270, Division 3 of Part X (ss 178–186), plus Part XIX (including ss 368 and 371) and s 388. Establishes private-hospital registration, annual renewals, Commission register books, building-plan approval and municipal copy requirements. https://classic.austlii.edu.au/au/legis/vic/hist_act/ha195869.pdf
+- **Victorian statute:** *Health Services Act 1988* (Vic), authorised version incorporating amendments as at 1 November 2026, especially s 160 transitional registration for qualifying private hospitals/nursing homes previously registered under the Health Act 1958. https://content.legislation.vic.gov.au/sites/default/files/2026-10/88-49aa191-authorised.pdf
+- **PROV / ARDC series description:** VPRS 5344, *Building Plans and Blue Line Drawings of Public Hospitals*, including historical agency oversight and its express distinction between public-hospital plans and private hospitals regulated under Health Acts. https://researchdata.edu.au/vprs-5344-building-public-hospitals/493051
+- **PROV:** “Public building files and plans,” identifying privately-operated hospitals among the building types represented. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- **PROV:** “Public Works Department plans,” record series VPRS 3686, 3687, 3821, 11519 and 5344. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-works-department-plans
+
 ## 15. Change log
+
+- **3 December 2026:** Added a pre-1989 private-hospital statutory and archive pathway. Verified Health Act 1958 ss 179, 182, 368, 371 and 388: private-hospital registration, annual renewal, Commission register books, building-plan approvals and municipal copies. Added Health Services Act 1988 s 160 transitional registration for qualifying legacy hospitals/nursing homes. Refined VPRS 5344: its description is for public-hospital building plans and explicitly treats private hospitals under the Health Act as exempt; retained VPRS 3686/3821 only as conditional PWD/BSA leads. Added VA 695, VA 652 and VA 2695 as health-regulator agency search targets. No Newhaven register entry or building plan has been located.
+
+
 
 - **3 December 2026:** Added a primary government-record pathway for Newhaven's late-period institutional identity: PROS 12/05 VAR 3 classes 4.1.1–4.4.2. Distinguished the permanent summary register and permanent revocation/significant investigation records from temporary application, change-notification and routine-investigation records. Added the explicit PROS 19/08 organisational-response route and its exceptions. Clarified that these provisions do not establish Newhaven's registration or cover its entire pre-1988 history; added a targeted PROV/Department enquiry plan and recorded that no Newhaven register entry has yet been located.
 
