@@ -2743,3 +2743,46 @@ It also summarises the institutional model, including the later development of t
 - **Kew Historical Society, 1931 Goldthorns executor's auction flyer, item 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Four-page flyer with house photograph, room list, site plan and garden photograph; original not inspected.
 
 - 2026-12-03: Added §13.44 / §14.40 recording the 1934 Gazette's 86 Normanby Road medical-register address entry for Norman James Griffiths. Explicitly limited the finding to the published register address; no inference of practice, hospital operation, kinship or Newhaven relationship.
+
+
+### 13.45 Cross-source address chronology: J. M. Griffiths (1918) and Norman James Griffiths (1925–1934; death 1967) at 86 Normanby Road
+
+**Independent 1918 directory-style source:** the Royal Agricultural Society of Victoria's *Report of Proceedings for the Year 1918*, in its alphabetical list of subscribers, records **“Griffiths, J. M.” — “86 Normanby-road, Kew.”** This is a primary organisational publication and establishes the address printed for that subscriber in 1918. It is not a land title, electoral roll or medical register and should not be treated as proof of ownership or occupation by itself.
+
+**Contextual identification:** Boroondara Planning Scheme Amendment C208 (2014) states that John Griffiths and his wife Margaret Wightman née Davidson moved into Goldthorns at 86 Normanby Road in 1891, and that John M. Griffiths became sole owner of separate properties at 29 and 31 Parkhill Road in September 1895. The 1918 RAS entry is consistent with the Goldthorns history and the J. M. Griffiths name, but the subscriber's full identity is not expanded in the RAS directory itself. Do not confuse the Parkhill Road title references with Goldthorns.
+
+**1934 medical-register entry revisited:** the *Victoria Government Gazette* register of medical practitioners, 31 January 1934, lists **Norman James Griffiths**, certificate 3952, registration date 7 May 1925, address **86 Normanby Road, East Kew, E.4**, qualifications M.B., B.S., Melbourne, 1925. This is a separate named person from the 1918 entry unless primary identity evidence demonstrates otherwise. It establishes a professional-register address, not that Norman practised from the Goldthorns building or that any hospital operated there.
+
+**Later death notice:** the *Victoria Government Gazette*, 15 November 1967, contains a creditor/estate notice for Norman James Griffiths, described as a medical practitioner, late of 94 Doncaster Road, North Balwyn, who died on 6 July 1967. The notice names Muriel Elizabeth Griffiths as widow and David Bruce Griffiths, also a medical practitioner, as an executor. This supports identity continuity for the Norman James Griffiths named in the 1934 register, but it does not establish his relationship to J. M. Griffiths or any connection to Goldthorns after the 1934 register entry. The estate notice is not a substitute for the probate file or a family record.
+
+**Why this is useful:** there is now a documentary sequence of address references: J. M. Griffiths at 86 Normanby Road in a 1918 subscriber list; Norman James Griffiths at 86 Normanby Road in the 1934 medical register; and Norman James Griffiths, medical practitioner, in a 1967 death/estate notice. The sequence gives a concrete lead for further property and identity research, but it does not yet establish kinship, consulting-room use, hospital operation or a Newhaven connection.
+
+**Evidentiary status:**
+- **FACT:** 1918 RAS subscriber directory prints J. M. Griffiths at 86 Normanby-road, Kew.
+- **STRONGLY SUPPORTED:** the 1918 J. M. Griffiths entry is consistent with the John M. Griffiths identified in Boroondara's Goldthorns history; the RAS directory itself does not provide his expanded name.
+- **FACT:** 1934 Gazette medical register prints Norman James Griffiths at 86 Normanby Road, East Kew, and records his 1925 registration.
+- **FACT:** 1967 Gazette estate notice identifies Norman James Griffiths as a medical practitioner, records his death on 6 July 1967, and gives his then-late address as 94 Doncaster Road, North Balwyn.
+- **NOT ESTABLISHED:** whether Norman James Griffiths was related to John M. Griffiths; whether the 1934 address was a residence, consulting address or correspondence address; whether he practised at Goldthorns; whether any medical or hospital activity occurred on the site; any Newhaven relationship.
+- **NOT YET INSPECTED:** original 1925 subdivision plan and 1931 auction flyer; contemporaneous Sands & McDougall entries; municipal rate/valuation records; Norman James Griffiths probate file and professional biographical records.
+
+**Next tests:**
+1. Search historical street directories for 86 Normanby Road across 1910–1940, recording the name and any occupation/business notation exactly as printed.
+2. Compare the 1918 J. M. Griffiths entry with the 1891 Goldthorns history and original title/rate records; do not treat the RAS subscriber list as proof of title.
+3. Identify the exact lot/plan and inspect the 1925 plan and 1931 auction flyer to determine whether the mansion, any separate dwelling and any consulting address were on the same parcel.
+4. If available, inspect the 1967 probate file only for public estate/property-chain evidence relevant to the historical parcel; avoid unrelated private family details.
+5. Require independent evidence before asserting kinship, medical practice at the site, hospital use or any Newhaven connection.
+
+**Sources:**
+- Royal Agricultural Society of Victoria, *Report of Proceedings for the Year 1918*, “Alphabetical List of Subscribers,” printed p.42: https://www.melbourneroyal.com.au/media/4095/annual-report-of-proceedings-1918-part-1.pdf#page=45 . Lists “Griffiths, J. M.” at 86 Normanby-road, Kew.
+- City of Boroondara, Amendment C208, Urban Planning Special Committee Agenda, 24 November 2014, Goldthorns history: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208-- . States John Griffiths and Margaret moved into Goldthorns in 1891; provides separate Parkhill Road title references.
+- *Victoria Government Gazette*, No. 13, 31 January 1934, “Register of Medical Practitioners for 1934,” printed p.268: https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Lists Norman James Griffiths at 86 Normanby Road, East Kew.
+- *Victoria Government Gazette*, No. 87, 15 November 1967, estate/creditor notice, printed p.3499: https://gazette.slv.vic.gov.au/images/1967/V/general/87.pdf . Identifies Norman James Griffiths as a medical practitioner, records death 6 July 1967, and names executors; not a probate file.
+
+### 14.41 J. M. Griffiths / Norman James Griffiths address cross-reference register
+
+- **Royal Agricultural Society of Victoria, 1918 annual report**, alphabetical subscriber list, printed p.42: https://www.melbourneroyal.com.au/media/4095/annual-report-of-proceedings-1918-part-1.pdf#page=45 . Lists “Griffiths, J. M.” at “86 Normanby-road, Kew.” Organisational subscriber address only; not title or proof of occupation.
+- **Boroondara Amendment C208 (2014):** https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208-- . States John Griffiths and Margaret Wightman née Davidson moved to Goldthorns in 1891; source context for interpreting the 1918 initials. Does not itself prove the RAS subscriber's full identity.
+- **Victoria Government Gazette, 31 January 1934**, medical practitioners register, printed p.268: https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Norman James Griffiths, certificate 3952, registered 7 May 1925, address 86 Normanby Road, East Kew.
+- **Victoria Government Gazette, 15 November 1967**, estate notice, printed p.3499: https://gazette.slv.vic.gov.au/images/1967/V/general/87.pdf . Norman James Griffiths, medical practitioner, late of 94 Doncaster Road, North Balwyn; died 6 July 1967. Notice names widow Muriel Elizabeth Griffiths and executor David Bruce Griffiths. Does not establish kinship with J. M. Griffiths.
+
+- 2026-12-03: Added §13.45 / §14.41 linking the 1918 RAS subscriber address, 1934 medical-register address and 1967 estate notice for Norman James Griffiths. Kept identity, kinship, professional practice at Goldthorns and Newhaven connection explicitly unresolved.
