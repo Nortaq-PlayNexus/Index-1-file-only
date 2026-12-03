@@ -2351,3 +2351,45 @@ The KHS newsletter remains a secondary local-history account and does not establ
 - **Kew Historical Society, “Goldthorns” subject file, item 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . The broader subject-file series is dated 1958–present, but the described enclosed executor's auction flyer is specifically dated 24 October 1931 and comprises four pages. Do not mistake the subject-file date range for the event/document date.
 
 - 2026-12-03: Added §13.35 / §14.31 with VPRS 8040 geographic browsing method, separate municipal rate-book cross-check, a structured extraction worksheet and clarification of the 1931 flyer date versus its broader KHS subject-file date range.
+
+
+### 13.36 City of Kew rate books (1862–1993), postal directories and municipal archive cross-check (3 December 2026)
+
+**New high-value local archival lead:** Kew Historical Society's current self-help research guide states that City of Kew rate books were published annually from **1862 to 1993**, list the names of property owners, and can be viewed at PROV (Victorian Archives Centre, North Melbourne). It specifically says the 1862–1900 books are available on microfilm at Kew Library. This is a KHS research guide, not a record-level inspection or a PROV catalogue confirmation of every year/unit; verify current holdings, date gaps, access conditions and exact archival citations with PROV/Kew Library before relying on a particular year.
+
+**Why this changes the research plan:** the previously noted Ancestry/SLV guide lists only City of Kew rate books 1862–1899 in that digitised collection. That does not mean City of Kew rate books cease in 1899. KHS's 1862–1993 guide indicates a much longer local series, potentially spanning the 1931 auction, reported late-1950s sale, the reported Wodonga Hospital/Newhaven era and the 1992/1993 transition. The gap between 1900 and 1993 is therefore a priority to verify, not a proven gap in surviving records.
+
+**Parallel occupancy source:** the same KHS guide says Sands & McDougall Melbourne postal directories were published annually 1863–1974, list Kew streets and the names (sometimes occupations) of occupants, and can be consulted in print at Kew Library or on a KHS computer by arrangement. Directories are an occupancy/occupant lead, not a legal title record; compare with rate books and titles. Use only as a public historical property-occupancy source, not to compile present-day personal information.
+
+**New local archive references:**
+- KHS subject-file item **2017.0447**, “Goldthorns” (four-page 1931 executor's auction flyer): catalogue confirms contents, but original pages remain uninspected.
+- KHS subject-file item **2017.0367**, “Kew, City of – Municipal Collection”: describes a file concerning the Civic Collection of the City of Boroondara and correspondence about the former City of Kew's municipal collection, including return of mayoral photographs to Kew Library. It is a municipal-collection provenance lead, not evidence that rate books are held in this file.
+- KHS archive listing also contains a separate “Buildings (Kew)” subject file dated 1964. Its contents have not been inspected; ask the archivist whether it contains a Goldthorns/86 Normanby Road clipping, permit, photograph, or cross-reference. Do not assume it does.
+
+**Cross-check and chronology method:**
+1. Ask PROV and Kew Library to confirm exact City of Kew rate-book holdings for 1930–1993, including VPRS/consignment/unit details, ward/assessor route, indexes, missing years and whether any volumes are digitised.
+2. Start with the earliest confirmed rate-book year after the 1925 Goldthorns subdivision and the 1931 executor auction. Search by street/route and adjacent properties if the house number is absent or differs.
+3. Trace annually or at the surviving interval through the late 1950s, late 1960s–1970s and 1992–1993. Record owner, ratepayer, occupier/tenant and property description as separate fields.
+4. Run Sands & McDougall directories as an independent occupant cross-check for years 1863–1974, particularly years immediately before and after any change in the rate-book entry.
+5. Compare the records with VPRS 8040 valuation registers and historical title/instrument records. Neither rate books nor directories alone establish registered legal title, beneficial ownership, hospital licence, operator identity or institutional control.
+6. Preserve exact original spelling and address; note renumbering, street-name changes, ward and route. Do not normalise name variants or infer that a listed occupier was a proprietor.
+
+**Evidentiary status:**
+- **FACT (source-guide claim):** KHS research guide states City of Kew rate books were annual 1862–1993, list property owners, and are viewable at PROV; 1862–1900 microfilm at Kew Library.
+- **FACT (source-guide claim):** KHS guide states Sands & McDougall directories annual 1863–1974 list Kew streets and occupants, sometimes occupations; Kew Library print copies and KHS computer access by arrangement.
+- **FACT:** SLV's Ancestry guide lists the City of Kew component in the 1855–1963 Ancestry database as 1862–1899 only. This defines that database's listed coverage, not the full surviving council series.
+- **FACT:** KHS Victorian Collections item 2017.0367 describes a municipal-collection subject file relating to the former City of Kew's civic collection; it does not describe rate books.
+- **NOT YET INSPECTED:** any City of Kew rate-book volume for 1900–1993; relevant postal-directory entries; KHS Buildings (Kew) subject file; original Goldthorns flyer; original 1925 plan.
+- **NOT ESTABLISHED:** ownership or occupancy chronology for Goldthorns/86 Normanby Road from rate books/directories; completion of the 1931 auction; purchaser; transfer date or legal mechanism by which the property became associated with a hospital.
+
+### 14.32 City of Kew rate-book and directory holdings; local archive catalogue leads (3 December 2026)
+
+- **Kew Historical Society, “Local History Research – Self-help”:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/researchself-help.pdf . States City of Kew rate books annual 1862–1993, listing property owners; 1862–1900 microfilm at Kew Library and rate books viewable at PROV. Also states Sands & McDougall Melbourne postal directories annual 1863–1974 list Kew street occupants and sometimes occupations, with Kew Library print copies and KHS computer access by arrangement. Guide-level statement; verify current availability and exact archival references.
+- **PROV, “Rate records,” updated 7 August 2025:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/rate-records . Explains search by council, year and address; some books are arranged by wards/assessor routes; rate records may show address, owner and/or tenant, tenant occupation, valuation and rates; numbering and street names may change.
+- **State Library Victoria, “Researching your Victorian ancestors: Rate books”:** https://guides.slv.vic.gov.au/victorianancestors/rates . Lists the City of Kew 1862–1899 component in the Ancestry 1855–1963 dataset. This is a digital-dataset coverage limit, not proof that later Kew rate books do not survive.
+- **State Library Victoria, “Researching your home”:** https://blogs.slv.vic.gov.au/family-matters/collections/researching-your-home/ . Summarises rate-book fields such as owner/occupier names and occupations, address, property description and rates; notes holdings differ by council.
+- **KHS Victorian Collections, “Kew, City of – Municipal Collection,” item 2017.0367:** https://victoriancollections.net.au/items/5bd6af9821ea670cf866d98b . Subject file concerning civic collection material and correspondence about the former City of Kew municipal collection; not a rate-book catalogue.
+- **KHS Victorian Collections, “Goldthorns” subject file, item 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Four-page flyer for the executor's auction dated 24 October 1931; original not inspected.
+- **KHS Victorian Collections, full archive listing:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Listing includes a “Buildings (Kew)” subject file dated 1964; contents not inspected.
+
+- 2026-12-03: Added §13.36 / §14.32 documenting KHS-reported City of Kew rate books 1862–1993, Sands & McDougall directories 1863–1974, Ancestry coverage limitation, and additional KHS municipal/buildings archive leads.
