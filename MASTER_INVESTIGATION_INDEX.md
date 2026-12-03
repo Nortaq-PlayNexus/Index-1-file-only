@@ -1728,7 +1728,106 @@ The following source references were present in prior working conversation conte
 - **PROV, *Historic Homes: Researching your historic home*, “Locating your property on old plans”:** https://prov.vic.gov.au/sites/default/files/2016-07/Historic%20Home%20no%20bleed%20flipbook%20V1.0%20AJ%2020150504compressed.pdf . Explains MMBW base-plan and surveyor field-book route and the kinds of property/building details these may contain.
 - **SLV, “Maps for local and family history — Suburban Melbourne”, street-directory section:** same guide above. Lists Moulton's 1911–1916, Morgan's 1917–1971, Collins' 1922–1952, UBD 1955 onward, Melway 1966 onward, and online/requestable access options. These are potential occupant/address chronology sources, not title or licensing records.
 
+### 13.55 Coordinated six-lane sweep — 4 December 2026
+
+**Run scope:** Six lanes were re-queried across property/title history, institutional regulation, Villimek identity/probate, Whitaker professional chronology, newspapers/inquests and government/court records. This is a web-indexed discovery pass, not a completed archival catalogue search or a claim that records were inspected in person. Search-engine non-results are recorded as “not located in this pass,” never as proof of non-existence.
+
+#### Lane 1 — Property, titles, subdivision and site chronology
+
+- The Victorian Heritage Database continues to identify **Goldthorns**, 86 Normanby Road, Kew, as HO102 and attributes the original mansion to J. M. Griffiths. This is a strong official heritage/site identification, not a current or historical certificate of title. Source: https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- The reproduced Boroondara C208 assessment identifies **MMBW Detail Plan 2406** in relation to Goldthorns and says John Griffiths and Margaret Wightman nee Davidson moved into the house in 1891. This remains a secondary reproduction; the original Council agenda/report and plan image are not yet inspected in this run. Source: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
+- Commercial property pages surfaced recent sale/listing information and an estimated Lot 1 LP015655 reference, but these are not certified title records and were not used to establish parcel identity, transfer history or historical ownership. No new title instrument, plan of subdivision, rate-book entry or valuation-register page was obtained in this pass.
+- **Status:** FACT / CONFIRMED — heritage database identifies the address as Goldthorns HO102. PROPERTY HYPOTHESIS / NOT ESTABLISHED — exact historical parcel boundaries, 1940 versus late-1950s sale sequence, hospital parcel identity and title transfers. Continue with VPRS 8040, municipal rate books, certified title/transfer instruments, 1940 plan 2015.0433.2 and MMBW 2406.
+
+#### Lane 2 — Newhaven institutional records and regulation
+
+- Reconfirmed PROV's official public-building guide: VPRS 7882, 8044 and 8050 include publicly accessible non-government buildings, explicitly including privately owned hospitals. The files are box-organised and require browsing a box containing references to multiple buildings. Source: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- PROV's related guide describes Health Department building-safety records and possible contents including applications, inspection reports, registration notifications, plans, working drawings, specifications and renewal notices. It explains that VPRS 7882 usually holds the Public Building File and VPRS 8044 may hold oversized plans separated from it. Source: https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records
+- PROV's Rex Theatre example confirms the practical method: a VPRS 7882 file was located by building name/type, while the absence of a matching VPRS 8044 plan did not prove no file existed. Source: https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre
+- No Newhaven-specific VPRS item, registration-book entry, plan number, inspection report, deregistration record, trust instrument or licence was located in this web-indexed pass. This is not a completed catalogue search; the existing VPRS 14844/14837/14831, PROS 12/05 and VPRS 7882/8044 workstreams remain open.
+- **Status:** FACT / CONFIRMED — official series scope and search method. INVESTIGATIVE LEAD / STRONGLY SUPPORTED — public-building files are a suitable government safety-record route for a private hospital. NOT ESTABLISHED — any Newhaven-specific government record or legal operator.
+
+#### Lane 3 — Villimek identity, probate and governance
+
+- The Parliament-hosted R. J. Stove submission reports that Marion Villimek owned and managed Newhaven in the late 1960s and 1970s, while Anne Hamilton-Byrne was an administrator. The passage is part of a source chain that reproduces Broken Rites material; the two pages are not independent corroboration. Parliament copy: https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf ; source page: https://www.brokenrites.org.au/drupal/node/136
+- Exact-name web searches for Marion, Joy and Joan Villimek/Vilimek did not surface a primary probate, death, electoral, company, trust or title record in this pass. No identities are merged. No inference is made from spelling similarity.
+- **Status:** REPORTED / UNVERIFIED — Marion Villimek ownership/management claim. NOT ESTABLISHED — legal identity, date of death, probate, executor, trust role, registered proprietorship, hospital proprietor or relationship among Joy/Marion/Joan variants. Priority remains probate index and original grant/file, death registration, title instruments and company/trust records.
+
+#### Lane 4 — Whitaker professional chronology and claimed network links
+
+- A fresh scholarly publication surfaced in the search results concerning Howard Whitaker's Mayday Hills career and former-staff oral-history material. It is not a primary appointment record and does not independently establish the alleged Newhaven-to-Mayday Hills professional bridge. The result was not used to reproduce or pursue restricted substance-related material.
+- Previously identified university-calendar evidence places Raynor Carey Johnson at Queen's College and Lance Howard Whitaker in a University of Melbourne academic listing in 1963. Co-presence is not evidence of collaboration. The search pass did not locate a primary appointment, personnel, hospital credential, correspondence or referral record proving an institutional bridge.
+- No new primary record was located connecting Whitaker's Newhaven role to his Mayday Hills appointment, or proving a professional relationship with Johnson beyond the already recorded secondary claims.
+- **Status:** FACT / CONFIRMED only for the previously indexed contemporaneous institutional listings. INVESTIGATIVE LEAD / REPORTED for the claimed introduction and professional network. NOT ESTABLISHED — collaboration, shared governance, or a Newhaven-to-Mayday Hills transfer of institutional authority. Keep the investigation to professional appointments, governance and archival provenance; do not pursue operational substance details.
+
+#### Lane 5 — Newspapers, broadcasts, memoir provenance and inquests
+
+- The Coroners Court of Victoria's official findings page states that published findings generally include identity, date/location and evidence summary where possible; findings are published where an inquest was held, recommendations made or a coroner orders publication. It directs researchers to AustLII for older findings. Source: https://coronerscourt.vic.gov.au/inquests-findings/findings
+- The Court's official access guide says coronial documents may be requested by **any person**, but each application is considered by a coroner and release may carry conditions. For investigations completed after 1 June 1986, the coroner decides access. Form 45 is the application route. Sources: https://www.coronerscourt.vic.gov.au/sites/default/files/2019-08/Access%20To%20Documents.pdf and https://coronerscourt.vic.gov.au/sites/default/files/2022-11/Form%2045.pdf
+- This creates a concrete path for the reported 1992 Newhaven inquest: search the public findings index and AustLII by known case/person/place terms, then seek the case identifier and use Form 45 for the finding, brief or transcript where appropriate. No Newhaven-specific 1992 finding or case ID was identified in this search pass. Do not identify any deceased person by matching only a name or a secondary report.
+- No original newspaper page, broadcast recording, NFSA item or memoir manuscript was acquired in this pass. Existing 1992 newspaper references remain retrieval leads, not substitutes for the coronial file.
+- **Status:** FACT / CONFIRMED — official access rules and form. INVESTIGATIVE LEAD / STRONGLY SUPPORTED — Form 45 is the correct route to request an identified 1992 coronial file. NOT ESTABLISHED — case number, deceased identity, inquest finding, transcript or exact hearing date.
+
+#### Lane 6 — Government, archives, courts, FOI and cross-cutting submissions
+
+- PROV's official building-file guidance and its Rex Theatre worked example sharpen the Newhaven public-building search method (see Lane 2). The indexed search did not retrieve a Newhaven-specific catalogue item.
+- Coroners Court access documentation provides a direct, lawful records-request route for the 1992 inquest (Lane 5).
+- The previously filed AFP FOI reference **FOI-00071607** remains a tracked pending lead from the existing project record; no new acknowledgement, decision or released material was located in this pass. The previously reported AGD destruction of 1992–93 extradition files remains a claim requiring disposal-authority evidence and duplicate-copy searches.
+- **Sensitive DOJ submission lead:** a third-party searchable mirror surfaced a community handwriting-transcription result for **EFTA00129247, page 4**. This is a discovery pointer only. The original DOJ-hosted PDF, the complete six-page document, its duplicate submission EFTA00129253–258, provenance, authorship, intake metadata and any corroboration were not inspected or authenticated in this run. Do not reproduce sensitive allegations, treat a transcription as the original, or infer that a submitted allegation is true. The two six-page submissions must be compared page-by-page against the official originals and treated as one source family if duplication is confirmed.
+- **Status:** FACT / CONFIRMED — a third-party search index displays a transcription pointer to EFTA00129247 p.4. NOT ESTABLISHED — original document authenticity, authorship, completeness, duplication, allegation truth or any connection between named people. AFP/AGD status remains pending/unverified from the current web pass.
+
+#### Cross-lane synthesis
+
+1. The heritage identification of 86 Normanby Road as Goldthorns (Lane 1) and the reported Newhaven address in the Parliament submission (Lane 3/4 source chain) are compatible as a location lead, but do not prove a title transfer, hospital licence or management relationship.
+2. The 1988 heritage study's Wondong-to-Newhaven sequence, the 2017 KHS newsletter's different “Wodonga” spelling and late-1950s sale account, and the Parliament/Broken Rites 1992 cessation statement remain distinct secondary-source claims. They must be reconciled against title, rate, directory and regulatory records rather than merged.
+3. The 1992 cessation claim can be tested against private-hospital registration/renewal/deregistration records and the coronial/council chronology; “hospital ceased” and “nursing-home use” may describe different legal classifications or a transition, but neither is established.
+4. The Villimek ownership claim, Hamilton-Byrne administrator claim and sessional-room claims are separate roles. Do not collapse owner, ratepayer, lessee, licensee, operator, trustee, executor, administrator and clinician into one identity.
+5. Keep Kew Asylum/Willsmere (HO109 and its own institutional history), Kew Cottages and Newhaven at 86 Normanby Road separate. The Kew “Wodonga Hospital” name is not the Wodonga District Hospital in regional Wodonga.
+
+#### Live unresolved-leads register — status at end of this run
+
+| ID | Unresolved lead | Next proof required | Status |
+|---|---|---|---|
+| U-01 | Goldthorns title chain and exact historic parcel | Certified title/transfer chain; subdivision instruments; reconcile LP and MMBW plan | NOT ESTABLISHED |
+| U-02 | 1940 vs late-1950s sale chronology | Inspect 1940 plan/advertisement, 1931 flyer, rate books, valuation register and title | REPORTED / CONFLICTING |
+| U-03 | MMBW Detail Plan 2406 | Obtain and inspect actual plan image and index entry | UNVERIFIED |
+| U-04 | Newhaven private-hospital registration and deregistration | VPRS 14844/14837/14831, register books, PROS retention and Department search | NOT ESTABLISHED |
+| U-05 | Newhaven public-building safety file | Search VPRS 7882 box indexes and VPRS 8044 plan index by name/address/type | NOT ESTABLISHED |
+| U-06 | Marion/Joy/Joan Villimek identity separation | Probate, death, electoral, company, trust and title primary records | NOT ESTABLISHED |
+| U-07 | Foundation/trust governance and executors | Trust deeds, company records, probate and title instruments | NOT ESTABLISHED |
+| U-08 | Hamilton-Byrne's Newhaven administrative capacity | Appointment, employment, licence, board/minute or regulatory record | REPORTED |
+| U-09 | Whitaker–Johnson introduction and Newhaven professional links | Contemporaneous correspondence, appointments, credentials or institutional records | REPORTED / NOT ESTABLISHED |
+| U-10 | Whitaker departure and Mayday Hills appointment | Official appointment/personnel record and date | NOT ESTABLISHED |
+| U-11 | 1992 Newhaven inquest | Coroners Court case ID, published finding or Form 45 access decision | NOT ESTABLISHED |
+| U-12 | 1975 Storey death / Newhaven link | Original coronial record and identity matching; no inference from name alone | NOT ESTABLISHED |
+| U-13 | 1992 newspaper and broadcast reports | Original newspaper pages, broadcast catalogues/recordings and source comparison | UNVERIFIED |
+| U-14 | AFP FOI-00071607 | Acknowledgement, scope, decision, release and review correspondence | PENDING |
+| U-15 | AGD extradition-file destruction claim | Disposal authority, transfer/destruction schedule and duplicate-holder search | REPORTED |
+| U-16 | EFTA00129247–252 / EFTA00129253–258 | Official originals, page-by-page duplicate comparison, intake metadata and independent corroboration | UNVERIFIED |
+
+**Research negative/access-barrier log:** Web-indexed searches using Newhaven/Kew/86 Normanby, Villimek spelling variants, Whitaker/Johnson, Kevin Joseph Storey, PROV series identifiers and coronial terminology did not return a primary Newhaven licence, title, probate, inquest file or finding in this pass. These are search-engine non-results only; they do not establish that the records do not exist. PROV box-level browsing, unindexed transfer records, offline rate books, restricted coronial files and unindexed newspaper/broadcast holdings remain outside this search pass.
+
+**Next-run execution order:** (1) request/identify the Coroners Court case ID and Form 45 pathway for the 1992 Newhaven inquest; (2) obtain exact PROV VPRS 7882 box and VPRS 8044 plan indexes for 86 Normanby Road/Newhaven/Wondong; (3) inspect VPRS 8040 and municipal rate-book entries for the mansion parcel; (4) inspect Dorothy Rogers p.177 and the original 1940 subdivision plan; (5) obtain primary probate/death/title records for each Villimek name variant separately; (6) pursue official Whitaker/Mayday Hills appointment and University of Melbourne personnel records; (7) reconcile AFP FOI and AGD disposal evidence; (8) authenticate the two DOJ submission originals without treating their allegations as fact.
+
+### 14.51 Coordinated six-lane sweep sources and access routes — 4 December 2026
+
+- **Victorian Heritage Database:** Goldthorns, 86 Normanby Road, Kew, HO102, Place ID 22301. https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- **Boroondara Amendment C208 heritage assessment reproduction:** identifies Goldthorns, 86 Normanby Road, the 1891 Griffiths occupancy claim and MMBW Detail Plan 2406; third-party reproduction, not the original Council file. https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
+- **PROV:** Public building files and plans, VPRS 7882/8044/8050; expressly includes privately owned hospitals and explains box-level searching. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- **PROV:** Non-government school building records, VPRS 8044/7882/10300; details Health Department building-safety records and possible file contents. https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records
+- **PROV:** Charlton's Rex Theatre, official example of VPRS 7882 file discovery and VPRS 8044 oversized-plan limitations. https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre
+- **Parliament of Victoria:** R. J. Stove submission, p.7, reports Newhaven at 86 Normanby Road and claims about Marion Villimek and Anne Hamilton-Byrne; underlying passage belongs to a Broken Rites source chain. https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+- **Broken Rites Australia:** Ronald Conway/Newhaven report, the source material reproduced in the parliamentary submission; not an independent second confirmation. https://www.brokenrites.org.au/drupal/node/136
+- **Coroners Court of Victoria:** Findings page; publication criteria and referral to AustLII for older findings. https://coronerscourt.vic.gov.au/inquests-findings/findings
+- **Coroners Court of Victoria:** Access to coronial documents policy; applications considered by coroner and release conditions may apply. https://www.coronerscourt.vic.gov.au/sites/default/files/2019-08/Access%20To%20Documents.pdf
+- **Coroners Court of Victoria:** Form 45, Application for Access to Coronial Documents or Inquest Transcript. https://coronerscourt.vic.gov.au/sites/default/files/2022-11/Form%2045.pdf
+- **Third-party DOJ document search mirror:** discovery-only transcription pointer for EFTA00129247 p.4; not the official source PDF and not authentication. Do not cite as proof of allegations. Original DOJ file and duplicate comparison remain outstanding.
+
 ## 15. Change log
+
+- **4 December 2026 — coordinated six-lane sweep:** Added section 13.55 and source register 14.51. Reconfirmed the official Goldthorns HO102 identity and MMBW 2406 retrieval lead; revalidated PROV VPRS 7882/8044/8050 public-building scope and box-level search method; retained Villimek ownership and Hamilton-Byrne administrator claims as source-dependent reports; recorded no primary probate/title/licensing hit in this web-indexed pass; kept Whitaker–Johnson/Mayday Hills links as unverified pending personnel and correspondence records; added the official Coroners Court findings search, Form 45 access policy and case-identification route for the reported 1992 Newhaven inquest; recorded AFP FOI and AGD disposal leads as pending; added a carefully qualified discovery-only transcription pointer for EFTA00129247 p.4 and the duplicate-authentication requirement for EFTA00129247–252 / EFTA00129253–258. Added a 16-item live unresolved-leads register and explicit negative-search/access-barrier log. No allegations were treated as fact, no deceased identity was inferred, and no restricted substance-use details were pursued.
+
+
 
 - **3 December 2026 — consolidated execution dashboard and stronger PROV private-hospital building-file route:** Added a front-of-index current dashboard and ready-to-send requests for Kew Historical Society, PROV and the Department of Health records custodian. Added sections 13.31 and 14.27. Verified PROV's official guidance explicitly includes privately owned hospitals in VPRS 7882/8044/8050 and describes box-based records that can contain addresses, plans, inspections and compliance correspondence. Rechecked KHS catalogue descriptions for the physical 1925 plan and 1931 auction flyer; originals remain uninspected and no requests have yet been sent.
 
