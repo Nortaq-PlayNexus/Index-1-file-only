@@ -1318,6 +1318,29 @@ These accounts are not fully aligned on sale date, spelling, start of hospital u
 - State Library Victoria, research guide to MMBW detail plans: https://guides.slv.vic.gov.au/mapsforlocalhistory/suburban
 - Boroondara Amendment C208 heritage assessment reproduction identifying MMBW Detail Plan 2406: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
 
+
+
+### 13.13 National Trust heritage file for 86 Normanby Road — additional property-archive lead (3 December 2026)
+
+**New catalogue lead:** The Victorian Heritage Database contains a separate National Trust record for **B6460, 86 Normanby Road, Kew**, Place ID 64996 / Hermes Number 64996. It is classified as “File only” and the database states that the information on the page is maintained by the National Trust. This is distinct from Boroondara's Goldthorns record, Place ID 22301 / HO102. The separate record establishes that a National Trust property file is catalogued for the same street address; it does not establish that the file contains hospital-era material, a Newhaven reference, or a complete ownership history.
+
+**Action:** Request the National Trust's B6460 file description and, if accessible, inspect its contents for dated photographs, property-history notes, correspondence, title references, architectural descriptions, changes of use, and any citations to the 1988 Kew Urban Conservation Study or Newhaven/Wondong. Ask whether the file has a date range, accession number, former property name, or related research file. Preserve the distinction between the National Trust's heritage file and the Council/PROV regulatory record series.
+
+**Additional source-dependency correction:** The current web search again returned the Broken Rites Newhaven passage and the Parliament-hosted R. J. Stove submission, but the passage in the submission reproduces the Broken Rites account. These must remain one dependent source family for the specific claims about 86 Normanby Road, Marion Villimek, Hamilton-Byrne's administrative role, sessional consulting-room use, and the reported 1992 closure. Repetition across those pages is not independent corroboration. The 1988 Council heritage study supplies a separate secondary source for the Goldthorns → Wondong → Newhaven name sequence, but does not independently establish the legal proprietor, operator or licence holder.
+
+**Catalogue-search limitation:** Searches of the publicly indexed web did not locate an item-level PROV result for Newhaven, Wondong, 86 Normanby Road or MMBW Detail Plan 2406. This is not a verified no-hit in PROV's catalogue. The catalogue and whole-box ordering process still need direct checking; no Newhaven-specific VPRS 7882/8044 record is claimed as located.
+
+**Evidentiary status:**
+- **FACT:** Victorian Heritage Database record B6460 / Place ID 64996 exists, is “File only,” and identifies 86 Normanby Road, Kew; the National Trust maintains the record.
+- **INVESTIGATIVE LEAD:** The underlying National Trust file may contain property-history or image material relevant to the building's former uses.
+- **NOT ESTABLISHED:** That the National Trust file mentions Goldthorns, Wondong, Newhaven, hospital operations, any individual, or any ownership/lease relationship.
+- **SEARCH STATUS:** No item-level PROV catalogue hit has been verified in this pass; web-index absence must not be recorded as a PROV catalogue no-hit.
+
+**Sources:**
+- Victorian Heritage Database, National Trust record B6460, Place ID 64996 / Hermes Number 64996, 86 Normanby Road, Kew: https://vhdstaging.heritagecouncil.vic.gov.au/places/64996
+- Victorian Heritage Database, Goldthorns, Place ID 22301 / HO102, 86 Normanby Road, Kew: https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- PROV, “Public building files and plans,” VPRS 7882, 8044 and 8050: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1392,7 +1415,17 @@ The following source references were present in prior working conversation conte
 - **Kew Historical Society:** *Goldthorns House Estate* subdivision plan, 1940, identifier 2015.0433.2. https://victoriancollections.net.au/items/5907f3c6d0ce0f14e8846249
 - **Kew Historical Society:** *Goldthorns Hill Estate* subdivision plan, 1925, identifier 2016.0347.1. https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
 
+
+### 14.9 National Trust property file and source-dependency audit — 3 December 2026
+
+- **Victorian Heritage Database / National Trust:** B6460, 86 Normanby Road, Kew; Place ID 64996 / Hermes Number 64996; “File only”; record information maintained by National Trust. Underlying file not inspected. https://vhdstaging.heritagecouncil.vic.gov.au/places/64996
+- **Victorian Heritage Database / Boroondara:** Goldthorns, Place ID 22301 / HO102, 86 Normanby Road, Kew. Separate Council heritage record. https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- **PROV:** “Public building files and plans,” VPRS 7882, 8044 and 8050; privately operated hospitals are within scope, but no Newhaven-specific catalogue item has been verified in this research pass. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- **Broken Rites / Parliament submission:** Newhaven passage repeated in R. J. Stove's Parliament submission; treat as one dependent source family for repeated claims, not independent corroboration. https://www.brokenrites.org.au/drupal/node/136 ; https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+
 ## 15. Change log
+
+- **3 December 2026:** Added the separate National Trust heritage-file lead B6460 / VHD Place ID 64996 for 86 Normanby Road, explicitly distinguished it from Boroondara's Goldthorns record, and recorded that the underlying National Trust file remains uninspected. Reiterated that the Broken Rites page and Parliament submission are a dependent source family for the repeated Newhaven claims. Recorded that public web-index searches did not establish a PROV catalogue no-hit and that no Newhaven-specific VPRS 7882/8044 item has yet been verified.
 
 - **3 December 2026:** Added the Kew Historical Society's precise rate-book (1862–1993) and Sands & McDougall directory (1863–1974) access routes; clarified the catalogue description of the 1940 Goldthorns House Estate plan and distinguished an offer of subdivision lots from proof of completed sale or sale of the mansion. Added a chronology discrepancy register reconciling the 1988 Council study, 1940 plan catalogue and 2017 KHS newsletter's late-1950s sale / “Wodonga Hospital” / 1992 nursing-home account. Added grounded SLV/PROV MMBW Plan 2406 retrieval instructions and the KHS catalogue reference for Rogers' 1973 book, while marking page 177 uninspected.
 
