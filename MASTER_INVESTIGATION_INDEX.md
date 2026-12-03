@@ -1169,6 +1169,49 @@ This provides a council-endorsed, multi-archive research plan for reconstructing
 - Kew Historical Society catalogue, “Subdivision Plan, Goldthorns Hill Estate,” 2016.0347.1: https://victoriacollections.net.au/items/59183d7ed0ce8b0d30a8c574
 - Kew Historical Society catalogue, “Goldthorns” subject file, 2017.0447: https://victoriacollections.net.au/items/5bfe611421ea6b03b41c4bc5
 
+### 13.10 Parliamentary submission provenance — Newhaven address, Villimek, administration and sessional consulting rooms (3 December 2026)
+
+**Official Parliament-held source located:** R. J. Stove, *Sex Abuse in Victorian Catholicism: The Ronald Conway Connection*, a submission to the Victorian Parliament's inquiry into child abuse by religious and other organisations. The Parliament-hosted PDF is 15 pages. The relevant passage appears on PDF pp. 6–7 (document pagination labels the Newhaven passage as submission page 7).
+
+The submission states that:
+- Newhaven psychiatric hospital was at **86 Normanby Road, Kew**.
+- In the late 1960s and during the 1970s, it was owned and managed by **Marion Villimek**.
+- **Anne Hamilton-Byrne** was an administrator at Newhaven.
+- **Ronald Conway, Eric Seal and other therapists** hired consulting rooms there on a sessional basis.
+- The author explicitly states that Conway, Seal and the other therapists were **not involved with the Santiniketan Park Association / The Family**.
+- Newhaven ceased being a hospital in **1992**.
+
+**Critical provenance limitation:** The submission itself states that its discussion draws largely on a Broken Rites webpage and a US Catholic magazine. On pp. 4–7 it reproduces the Broken Rites Conway report, including the Newhaven passage. The same passage appears on the Broken Rites page. Therefore the Parliament-hosted submission is a formal, dated record that these claims were put to the inquiry, but it is **not independent corroboration** of the underlying claims. Do not count the Parliament PDF and the Broken Rites page as two independent sources. No title, registration, employment, trust or licensing document is supplied in this passage.
+
+**Research significance:** This is a consolidated lead tying together the reported Newhaven street address, the Villimek name, Hamilton-Byrne's reported administrative role, sessional consulting-room use by Conway and Seal, and the 1992 cessation date. It also contains an important limiting statement: it does not support an inference that Conway or Seal were members of, or acting for, The Family. The shared premises alone do not establish collaboration, knowledge, endorsement or organisational affiliation.
+
+**Identity and legal-capacity controls:**
+- Preserve the spelling **Marion Villimek** as used in this submission, but do not treat it as proof that Marion, Joy and Joan Villimek/Vilimek are one person.
+- “Owned and managed” is a reported claim, not a substitute for a certificate of title, company/trust instrument, licence or probate file. Separate freehold owner, registered proprietor, lessee, hospital proprietor, manager and trustee.
+- “Administrator” is not a defined legal capacity in this passage. Do not equate it with director, trustee, licensee or owner.
+- “Consulting rooms on a sessional basis” indicates reported use of rooms, not employment by Newhaven, governance, Family membership or involvement in alleged conduct.
+- “Ceased being a hospital in 1992” does not establish the precise closure date, deregistration date, successor use or whether the premises immediately became a nursing home.
+
+**Next verification steps:**
+1. Locate the original source material cited by Stove and compare its exact wording, date and source notes with the Parliament-hosted reproduction. Treat this as one source family until independent evidence is found.
+2. Seek Newhaven's private-hospital registration/renewal/transfer records and any deregistration or reclassification record to test the claimed 1992 end date.
+3. Seek title, probate, trust, company and lease records to test the claim about Marion Villimek's ownership/management and identify the relevant legal capacity.
+4. Seek employment, appointment, room-hire, tenancy or business records only where lawfully available and relevant, to test the reported sessional consulting-room arrangement; do not infer a relationship from mere shared premises.
+5. Seek a primary institutional record identifying Hamilton-Byrne's role and the exact capacity meant by “administrator.”
+6. Cross-check the address against VPRS 7882 public-building files and VPRS 8044 plans, and the 86 Normanby Road title/parcel history. Keep the 2013 submission claim distinct from the heritage identification of Goldthorns.
+7. Record whether each new source is genuinely independent of the Broken Rites/Stove chain.
+
+**Separate VPRS 8044 clarification:** The detailed VPRS 8044 series description says this series comprises oversized plans originally part of VPRS 7882/P1 Public Building Files, kept separately because of size. Its stated period is **1962–1988**. It expressly includes “hospitals or benevolent or other asylums (including ones not wholly supported by the State)” and says plans record the building name, location/site, suburb/city, plan number and Public Building file number. Plans and specifications were examined for health/safety approval before construction; completed buildings were inspected before approval to open. This makes VPRS 8044 a particularly direct plan target for a private psychiatric hospital, if the premises were included in the regulatory system and a plan survives. The plan series may contain no match even where a file survives in VPRS 7882, because only plans too large to attach to the file were separated. Search both series and their box/file indexes.
+
+**Evidentiary status:** **FACT** — the Parliament-hosted submission exists and contains the claims above; its own text identifies its source dependencies. **REPORTED** — 86 Normanby Road address, Marion Villimek ownership/management, Hamilton-Byrne administrative role, sessional rooms used by Conway/Seal and cessation as a hospital in 1992. **NOT ESTABLISHED** — the underlying legal ownership, registration, management, administrator capacity, room-hire terms, and exact cessation/deregistration date. **FACT** — the VPRS 8044 description identifies the series' hospital/asylum scope, 1962–1988 period, separated-plan relationship to VPRS 7882/P1 and identifying particulars.
+
+**Durable sources:**
+- R. J. Stove, *Sex Abuse in Victorian Catholicism: The Ronald Conway Connection*, submission to the Victorian Parliament inquiry, especially pp. 4–7; Parliament-hosted PDF: https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+- Broken Rites Australia, “Ronald Conway — the hands-on psychologist who helped the Catholic Church's trainee priests,” including the Newhaven passage reproduced in the Parliament submission: https://www.brokenrites.org.au/drupal/node/136
+- PROV / ARDC, VPRS 8044 *Public Building Plans*, series description and date coverage 1962–1988: https://researchdata.edu.au/vprs-8044-public-building-plans/149698
+- PROV, “Public building files and plans,” VPRS 7882, 8044 and 8050, private hospitals and box-level search method: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- PROV, “Charlton's Rex Theatre,” example showing how a VPRS 7882 Public Building File and a VPRS 8044 oversized plan are searched and linked: https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1228,7 +1271,18 @@ The following source references were present in prior working conversation conte
 - **Victorian Heritage Database:** “Goldthorns,” 86 Normanby Road, Kew, Place ID 22301, HO102; identifies the house as originally named Goldthorns and cites the 1988 Kew Urban Conservation Study. https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
 - **City of Boroondara, Amendment C208, Urban Planning Special Committee agenda/report, 24 November 2014:** searchable third-party reproduction; reports 1891 Griffiths occupancy at Goldthorns, cites MMBW Detail Plan No. 2406 and 1895 alterations by Wilkinson & Permewan. Original Council-hosted copy and cited primary materials remain to be obtained. https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
 
+### 14.6 Parliament submission and detailed VPRS 8044 source additions — 3 December 2026
+
+- **Parliament of Victoria:** R. J. Stove, *Sex Abuse in Victorian Catholicism: The Ronald Conway Connection*, submission to the Betrayal of Trust inquiry, pp. 4–7. Contains the Newhaven address/role/room-use/1992 claims; explicitly reproduces material from Broken Rites, so is not independent corroboration. https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+- **Broken Rites Australia:** “Ronald Conway — the hands-on psychologist who helped the Catholic Church's trainee priests.” Underlying online source substantially reproduced in the Parliament submission; treat as the same source family. https://www.brokenrites.org.au/drupal/node/136
+- **PROV / ARDC:** VPRS 8044 *Public Building Plans*. Detailed description says plans were separated from VPRS 7882/P1 due to size; scope includes hospitals and benevolent/other asylums, and date period 1962–1988. https://researchdata.edu.au/vprs-8044-public-building-plans/149698
+- **PROV:** “Charlton's Rex Theatre,” an official worked example of locating a Public Building File in VPRS 7882 and a related oversized plan in VPRS 8044. https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre
+
 ## 15. Change log
+
+- **3 December 2026:** Added the Parliament-hosted R. J. Stove submission and a source-dependency audit showing that its Newhaven passage reproduces Broken Rites material; recorded the 86 Normanby Road, Marion Villimek, Hamilton-Byrne administrator, sessional consulting-room and 1992 claims as reported rather than proven. Preserved the submission's express statement that Conway and Seal were not involved with The Family. Added detailed VPRS 8044 metadata: oversized plans separated from VPRS 7882/P1, hospital/asylum scope, 1962–1988 coverage and identifying particulars. No Newhaven-specific government plan or registration record has yet been located.
+
+
 
 - **3 December 2026:** Added Boroondara's official local-history research pathways and online three-volume 1988 Kew Urban Conservation Study. Added the Amendment C208 reproduced report's specific Goldthorns chronology (Griffiths occupancy from 1891, MMBW Detail Plan 2406, 1895 alterations), clearly marked as a third-party copy awaiting authentication. Added targeted retrieval actions across Kew Library, PROV MMBW/rate records, SLV auction plans and the original Council report.
 
