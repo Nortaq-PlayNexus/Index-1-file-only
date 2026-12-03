@@ -2670,3 +2670,46 @@ It also summarises the institutional model, including the later development of t
 - **Health Services (Private Hospitals and Day Procedure Centres) Regulations 1991:** https://classic.austlii.edu.au/au/legis/vic/reprint_reg/hshadpcr1991680/hshadpcr1991a5d2000764.pdf . Regulations 401–416 prescribed institutional registers and record-retention rules; legal context only, not proof of actual Newhaven records.
 
 - 2026-12-03: Added §13.42 / §14.38 identifying VPRS 14844 as the separate private-hospital file series, distinguishing government regulatory records from private institutions' own records, and adding permanent registration-summary/application records under PROS 12/05 as a high-priority search route. Newhaven match remains unverified.
+
+
+### 13.43 Goldthorns title-chain research method and 1891–1895 occupation baseline (3 December 2026)
+
+**New dated property baseline:** a Boroondara Planning Scheme amendment document (Amendment C208, Urban Planning Special Committee agenda, 24 November 2014) states that John Griffiths and his wife Margaret Wightman née Davidson moved into Goldthorns at 86 Normanby Road in 1891. It states that the original designer is unknown and that the house was altered in 1895 by architects Wilkinson & Permewan. The planning report cites D. Rogers, *A History of Kew* (1973), p.177; the Melbourne Mansions Database; and an architectural notice reference. This is a strong secondary/official-planning-history lead, not a substitute for the underlying contemporary evidence.
+
+**Title-reference caution:** the same amendment document gives Land Victoria references V2292/F227 and V2239/F796 for the separate Griffiths properties at 29 and 31 Parkhill Road. These are not identified as Goldthorns title references and must not be assigned to 86 Normanby Road. They are retained only as an explicit example of why nearby or same-owner title references must not be transferred between properties.
+
+**Current Victorian title-history route:** LANDATA states that a Title History Search Statement can trace a Victorian title from its original creation and show previous land descriptions, ownership and encumbrances. Where a history ends at a parent title, the parent volume/folio can be used to continue backwards; where multiple titles are returned, each relevant title history must be examined. LANDATA also warns that street address is an acceptable search identifier but parcel subdivisions/consolidations may create multiple title histories. The address-only result should therefore be reconciled to the 1925 subdivision plan, the 1931 auction flyer and municipal lot/plan references before treating any title as the complete Goldthorns/Newhaven chain. This is a documented search method; no title search has been purchased or conducted in this update.
+
+**Heritage schedule cross-check:** the current Boroondara Planning Scheme continues to list HO102 as “Formerly Goldthorns, 86 Normanby Road, Kew” and HO109 separately as “Former Willsmere Hospital” at Wiltshire Drive/Vaughan Crescent. This remains a planning-place distinction only, not proof of the absence of any individual or institutional relationship.
+
+**Evidentiary status:**
+- **STRONGLY SUPPORTED:** John and Margaret Griffiths occupied Goldthorns by 1891; the planning amendment records 1895 alterations. Underlying contemporary source verification remains outstanding.
+- **FACT:** V2292/F227 and V2239/F796 are cited in the planning document for 29 and 31 Parkhill Road, not established as Goldthorns references.
+- **FACT (method):** LANDATA's documented title-history process permits tracing predecessor titles via parent volume/folio references.
+- **NOT YET INSPECTED:** original 1891–1895 contemporary evidence; Goldthorns title chain; the 1925 plan and 1931 flyer originals.
+- **NOT ESTABLISHED:** exact Goldthorns parcel/title number through the hospital-use period; any conveyance or lease to a Newhaven operator; whether a later hospital address covered the mansion, another building on the parcel or a different parcel.
+
+**Next tests:**
+1. Inspect the full Amendment C208 passage and its cited bibliography/footnotes; locate the underlying 1895 architectural notice and Rogers page.
+2. Obtain the KHS 1925 plan, both sides, and 1931 four-page auction flyer; transcribe all lot/plan/legal-description details.
+3. Use those parcel identifiers to request LANDATA title histories, including predecessor titles and relevant instruments. Do not rely on a current street-address search alone.
+4. Match the resulting title dates and parties to City of Kew rate books/valuation records, Sands & McDougall directories, and council planning/building files.
+5. Only after the parcel/date chain is bounded, compare it with the private-hospital administrative records track (VPRS 14844 / PROS 12/05). Keep landowner, lessee, registered hospital proprietor, operator and superintendent separate.
+
+**Sources:**
+- City of Boroondara, Amendment C208, Urban Planning Special Committee Agenda, 24 November 2014, heritage-history discussion of Goldthorns and Griffiths properties: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
+- LANDATA, “How do I trace my property's title history?”: https://www.landata.online/how-do-i-trace-my-propertys-title-history/
+- LANDATA, Title History Victoria: https://int.landata.online/title-history/
+- LANDATA, FAQs, historical/cancelled title search: https://www.landata.online/frequently-asked-questions/
+- Boroondara Planning Scheme, Heritage Overlay schedule, HO102 and HO109: https://planning-schemes.app.planning.vic.gov.au/Boroondara/histories/VC308/ordinance/19368191
+
+### 14.39 Goldthorns 1891–1895 baseline and Victorian title-history methodology register (3 December 2026)
+
+- **Boroondara Planning Scheme Amendment C208**, Urban Planning Special Committee Agenda, 24 November 2014: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208-- . States John Griffiths and Margaret Wightman née Davidson moved into Goldthorns, 86 Normanby Road, in 1891; records 1895 alterations by Wilkinson & Permewan; cites Rogers (1973), p.177, Melbourne Mansions Database and an architectural notice. Underlying cited sources remain to be checked.
+- **Land Victoria references V2292/F227 and V2239/F796:** cited in the same planning document for 29 and 31 Parkhill Road. Not Goldthorns title references; do not use for 86 Normanby Road.
+- **LANDATA, title-history method:** https://www.landata.online/how-do-i-trace-my-propertys-title-history/ . A Title History Search Statement traces previous land descriptions, ownership and encumbrances from title creation.
+- **LANDATA, Title History Victoria:** https://int.landata.online/title-history/ . Explains continuation through parent volume/folio references and the possibility of multiple titles following subdivisions/consolidations.
+- **LANDATA FAQ:** https://www.landata.online/frequently-asked-questions/ . Confirms past/cancelled title searches can be pursued through Title History Search Statements and parent-title references.
+- **Boroondara Planning Scheme, HO schedule:** https://planning-schemes.app.planning.vic.gov.au/Boroondara/histories/VC308/ordinance/19368191 . HO102 identifies Formerly Goldthorns, 86 Normanby Road; HO109 separately identifies Former Willsmere Hospital.
+
+- 2026-12-03: Added §13.43 / §14.39 with the 1891 Griffiths occupancy and 1895 alteration baseline, explicitly quarantined Parkhill Road title references from the Goldthorns parcel, and documented LANDATA's predecessor-title research method. No title search was purchased or represented as completed.
