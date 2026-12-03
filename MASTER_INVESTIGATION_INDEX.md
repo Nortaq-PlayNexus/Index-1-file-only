@@ -896,6 +896,38 @@ This is a useful source map, but the article mixes witness testimony, academic w
 - State Library Victoria / Trove source trail: Commonwealth of Australia Gazette, “Bankruptcy District of the State of Victoria: Sequestration Orders,” 29 May 1969, NLA newspaper-article identifier 241051587. https://nla.gov.au/nla.news-article241051587
 
 
+
+### 13.3 New property-history evidence — Goldthorns / Wodonga Hospital / Newhaven site chain (3 December 2026)
+
+**Significant local-history finding:** The Kew Historical Society's *Newsletter*, No. 120 (September 2017), in Suzanne McWha's article “The Griffiths of Kew,” states that the Normanby Road house known as Goldthorns was sold in the late 1950s and that the house subsequently became Wodonga Hospital, then Newhaven, described as a private psychiatric hospital in the late 1960s–1970s, and a private nursing home in 1992. The same article identifies Goldthorns as the mansion associated with the Griffiths family on the corner of Argyle Road and Normanby Road. This is a significant local-history source linking the historic Goldthorns house to the later Wodonga Hospital / Newhaven use. It materially strengthens the **building/site continuity** hypothesis. It does not, by itself, establish the modern street number, title boundaries, legal owner, operator, hospital licence holder, or whether all buildings on the subdivided estate shared the same use.
+
+**Important update to the previous address hypothesis:** The 86 Normanby Road issue should no longer be framed as a simple contradiction between “Goldthorns” and “Newhaven.” The Kew Historical Society's account indicates that the Goldthorns mansion itself was reused as Wodonga Hospital and later Newhaven. The remaining unresolved question is the exact street-number and parcel mapping after subdivision, not whether the mansion and hospital histories may relate to the same building. The exact number “86” still requires primary parcel/title and municipal records; do not promote it to CONFIRMED solely from the Broken Rites / parliamentary submission repetition.
+
+**Two independently catalogued Kew Historical Society collection records now identify physical archival material for the property:**
+- **2017.0447 — Kew Historical Society, Subject File “Goldthorns” (Houses, Kew), 1958–2020.** Victorian Collections describes the file as containing a four-page flyer for the Executor's Auction of “Goldthorns,” Normanby Road, corner of Argyle Road, Kew, Sunday 24 October 1931. The flyer includes a front-of-house photograph, room list, site plan showing possible subdivisions, and rear-garden photograph. The online catalogue proves the archival item exists and describes its contents; the underlying paper flyer has not yet been inspected.
+  https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5
+- **2016.0347.1 — Kew Historical Society, “Subdivision Plan, Goldthorns Hill Estate,” 1925, attributed to Jas R Mathers, Son & McMillan.** The catalogue describes Goldthorns mansion as shown between Normanby Road and Lady Loch's Drive, and records the estate subdivision context. The actual plan image and lot geometry must be inspected before identifying the precise Newhaven parcel.
+  https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
+
+**What this establishes / does not establish:**
+- **Strongly supported:** Local historical research explicitly links the Goldthorns mansion / Normanby Road house to successive Wodonga Hospital and Newhaven uses.
+- **Not yet established:** Exact current or historical street number, cadastral lot/plan, title transfers after the 1950s sale, the identity of the purchaser, and whether the hospital's later footprint included additional subdivided lots.
+- **Not established:** Any inference that the earlier Griffiths family, the mansion's original occupants, or the estate's philanthropic history had a connection to Newhaven's later management or The Family. Chronological succession of property use is not evidence of continuity of people, purpose, or responsibility.
+
+**Priority property tests opened:**
+1. Obtain and inspect the 1931 Goldthorns executor's auction flyer in Kew Historical Society item 2017.0447; transcribe the plan, sale description, legal description and any lot/plan references.
+2. Obtain and inspect the 1925 Goldthorns Hill Estate subdivision plan, item 2016.0347.1; map the mansion footprint against Normanby Road, Argyle Road, Lady Loch's Drive and the later road layout.
+3. Obtain the later subdivision / sale documentation from the late 1950s, including title instruments and council rate/valuation entries, to identify the purchaser and exact parcel.
+4. Search Boroondara Council building, planning, health and rate records for Wodonga Hospital and Newhaven at the identified parcel; compare the building footprint and site plans.
+5. Use PROV Public Building Files and Plans (VPRS 7882, 8044 and 8050) and relevant private-hospital regulatory series as government-created record leads, keeping them distinct from the private hospital's own institutional records.
+6. Reconcile all street-number variants only after the parcel has been identified from the plan and title chain.
+
+**New durable source records:**
+- Suzanne McWha, “The Griffiths of Kew,” Kew Historical Society, *Newsletter* No. 120, September 2017, pp. 4–5. PDF: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf (relevant property chronology at PDF page 5 / printed page 5).
+- Kew Historical Society, Subject File “Goldthorns” (Houses, Kew), identifier 2017.0447, Victorian Collections. https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5
+- Kew Historical Society, “Subdivision Plan, Goldthorns Hill Estate,” 1925, identifier 2016.0347.1, Victorian Collections. https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
+
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -930,7 +962,7 @@ The following source references were present in prior working conversation conte
 
 ## 15. Change log
 
-- **3 December 2026:** Added a source-dependency audit for the 2026 *Journal of Australian Studies* article and the Entheogenesis Australis synthesis; separated the competing post-1969 foundation descriptions (joint trustee/executor versus sole executor) into distinct legal questions; added the 1992 Newhaven inquest newspaper leads while prohibiting an unsupported identification of the deceased as Kevin Joseph Storey; reiterated that 86 Normanby Road remains unverified; added primary-record tests for the foundation, premises, inquest and Whitaker bankruptcy chronology.\n\n- **3 December 2026:** Added a new scholarly Whitaker/Mayday Hills source, flagged a likely but unverified reconciliation between the 1969 Gazette bankruptcy notice and the 1974 Gazette proceeding 181/69, and added a high-priority PROV archival route covering VPRS 14844, VPRS 14845, VPRS 14846 and Public Building Files. Clarified the difference between private institutional archives and government-created regulatory records concerning private institutions. Refined the building-record route: PROV identifies Public Building Files and Plans (VPRS 7882, 8044 and 8050) as including privately operated hospitals; qualified VPRS 5344 and PWD plans as conditional rather than direct Newhaven evidence.
+- **3 December 2026:** Added Kew Historical Society's 2017 property chronology linking the Goldthorns mansion to successive Wodonga Hospital and Newhaven uses; added two catalogued Kew Historical Society archival items (1931 Goldthorns executor's auction flyer, identifier 2017.0447; 1925 Goldthorns Hill Estate subdivision plan, identifier 2016.0347.1). Reframed the 86 Normanby Road issue as an unresolved parcel/street-number mapping question rather than a presumed building-identity contradiction; opened title, subdivision, municipal and building-plan tests.\n\n- **3 December 2026:** Added a source-dependency audit for the 2026 *Journal of Australian Studies* article and the Entheogenesis Australis synthesis; separated the competing post-1969 foundation descriptions (joint trustee/executor versus sole executor) into distinct legal questions; added the 1992 Newhaven inquest newspaper leads while prohibiting an unsupported identification of the deceased as Kevin Joseph Storey; reiterated that 86 Normanby Road remains unverified; added primary-record tests for the foundation, premises, inquest and Whitaker bankruptcy chronology.\n\n- **3 December 2026:** Added a new scholarly Whitaker/Mayday Hills source, flagged a likely but unverified reconciliation between the 1969 Gazette bankruptcy notice and the 1974 Gazette proceeding 181/69, and added a high-priority PROV archival route covering VPRS 14844, VPRS 14845, VPRS 14846 and Public Building Files. Clarified the difference between private institutional archives and government-created regulatory records concerning private institutions. Refined the building-record route: PROV identifies Public Building Files and Plans (VPRS 7882, 8044 and 8050) as including privately operated hospitals; qualified VPRS 5344 and PWD plans as conditional rather than direct Newhaven evidence.
 
 
 
