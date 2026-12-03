@@ -1,0 +1,805 @@
+# MASTER INVESTIGATION INDEX
+**Project:** Newhaven / The Family / Hamilton-Byrne / Kew institutional and professional networks  
+**Repository:** Nortaq-PlayNexus/Index-1-file-only  
+**Canonical file:** `MASTER_INVESTIGATION_INDEX.md`  
+**Status:** Living master index — initial repository population  
+**Last updated:** 3 December 2026  
+**Handling:** Research index; preserve source provenance, privacy, and evidentiary distinctions.
+
+> **Scope and integrity note:** This file consolidates the research facts, leads, archive references, and source notes available in the working conversation at the time of initial publication. It is not represented as a byte-for-byte recovery of any earlier index or as a complete inventory of the user's local archive. Earlier provisional IDs are retained where supplied, but must not be treated as canonical until reconciled against the original index. No source, document, archive file, relationship, or allegation is upgraded merely because it appears in this index.
+
+---
+
+## 1. Operating rules
+
+### 1.1 Evidence classifications
+
+Use these labels consistently:
+
+- **FACT** — directly established by a reliable primary record or independently corroborated evidence. State precisely what the record proves, not what it might imply.
+- **HYPOTHESIS** — a testable explanation or proposed relationship not yet established.
+- **PROPERTY HYPOTHESIS** — a proposed connection involving a parcel, building, address, title, or site history.
+- **INVESTIGATIVE LEAD** — a source, person, institution, record series, or question requiring follow-up.
+- **UNSUPPORTED SPECULATION** — claim lacking adequate evidence; do not present as fact.
+- **EXCLUDED / CONTAMINATED MATERIAL** — irrelevant, unreliable, anonymous, or highly speculative material retained only to explain why it was not relied upon.
+
+For source-specific confidence, use:
+
+- **CONFIRMED**
+- **STRONGLY SUPPORTED**
+- **REPORTED**
+- **UNVERIFIED**
+- **NOT ESTABLISHED**
+
+### 1.2 Network and identity rules
+
+1. A shared workplace, profession, institution, address, social circle, or calendar entry establishes only that specific overlap. It does not by itself establish collaboration, knowledge, complicity, or wrongdoing.
+2. Keep distinct institutions distinct unless primary evidence establishes identity, succession, shared governance, shared premises, or operational control.
+3. Disaggregate every proposed network edge into: person A, person B/institution, nature of connection, date range, source, what is proved, what is not proved, and next test.
+4. Do not merge people with similar names. Resolve full names, spelling variants, dates, roles, and addresses before linking records.
+5. Treat survivor accounts and witness statements as important evidence of what the person reports or remembers. Attribute them accurately and seek independent corroboration for externally testable claims.
+6. Separate original testimony from later editorial framing, reposts, anonymous comments, and internet speculation.
+7. Protect victims and private individuals. Do not publish sensitive identity details or unverified personal allegations.
+8. Do not infer the contents of an archival file from a catalogue number alone. Verify series, item, date, title, access status, and actual contents.
+9. Preserve original files, hashes, manifests, acquisition logs, and source URLs in the user's evidence archive. This index is not a substitute for those records.
+10. No silent renumbering. Reconcile all legacy IDs against the original master index before declaring an ID canonical.
+
+### 1.3 Network-edge record template
+
+For every proposed connection, record:
+
+| Field | Required content |
+|---|---|
+| Edge ID | Stable ID only after reconciliation |
+| Entity A / Entity B | Exact resolved identities |
+| Relationship | Employment, treatment, ownership, referral, meeting, correspondence, family, property, governance, etc. |
+| Date range | Exact or bounded; mark unknown where unknown |
+| Evidence | Primary source, archive reference, citation, page/folio |
+| Classification | FACT / HYPOTHESIS / INVESTIGATIVE LEAD / etc. |
+| Proves | Narrow statement supported by the source |
+| Does not prove | Important limits and alternative explanations |
+| Next test | Specific record or independent source to seek |
+
+---
+
+## 2. Core investigation questions
+
+1. What was the exact institutional identity, location, ownership, governance, staffing, and operating period of Newhaven Private Hospital / Newhaven Private Psychiatric Hospital?
+2. What was the relationship, if any, between Newhaven and Anne Hamilton-Byrne, The Family, Raynor Carey Johnson, Marion/Joan Villimek, George Ellis, and other named people?
+3. Which Kew institutions occupied which sites, in which periods, and under which names? In particular, distinguish Kew Asylum / Willsmere from Kew Cottages / Kew Residential Services and from Newhaven.
+4. What is independently established about Dr Lance Howard Whitaker's professional appointments, institutional affiliations, property interests, and contacts?
+5. What can be established about Raynor Johnson's role, property, meetings, correspondence, and relationship with Anne Hamilton-Byrne?
+6. What do original survivor accounts, contemporaneous journalism, court records, official inquiries, and institutional archives independently establish?
+7. Are there documented links between the Family/Newhaven network and other medical, psychiatric, religious, educational, legal, property, or government institutions? Each proposed link must be tested separately.
+8. Which apparent connections are merely simultaneous institutional presence, shared professional circles, address ambiguity, name collision, or later retelling?
+9. What records were destroyed, withheld, transferred, misdescribed, or remain unlocated, and what formal access routes remain available?
+10. Which claims can be disproved, narrowed, or positively excluded by reliable records?
+
+---
+
+## 3. Principal entities and institutions
+
+### 3.1 The Family / Hamilton-Byrne group
+
+**Entity:** The Family (also referred to in sources by other descriptions; resolve each source's terminology).  
+**Principal person:** Anne Hamilton-Byrne.  
+**Classification:** Established historical subject of the investigation; individual allegations and sub-claims require source-by-source treatment.
+
+Research tracks:
+- Membership, recruitment, governance, household arrangements, and the roles of adult members.
+- Children's identities, guardianship, schooling, welfare, and contact with state authorities.
+- Property and residence chronology, including Lake Eildon / Uptop and Ferny Creek leads.
+- Medical, psychiatric, legal, social-work, and hospital contacts.
+- Estate, financial, corporate, and property records.
+- Original survivor testimony and contemporaneous press accounts.
+
+Do not treat all members, professionals, or institutions mentioned in an account as participants in every alleged act.
+
+### 3.2 Newhaven Private Hospital
+
+**Entity name variants to search:** Newhaven Private Hospital; Newhaven Private Psychiatric Hospital; Newhaven psychiatric hospital; Newhaven Hospital.  
+**Location description in supplied research:** East Kew / Kew, Victoria. Exact street address and site boundaries require documentary resolution.  
+**Classification:** Core institution; ownership, management, staffing, and links to The Family remain claim-specific and require primary records.
+
+Questions:
+- Exact legal and trading names, registration status, operating dates, licence holder, proprietor, directors, medical superintendent, matron, and staff.
+- Whether the facility occupied one building or multiple buildings / parcels over time.
+- Whether historical street-number changes or parcel subdivisions explain conflicting addresses.
+- Whether Joan Villimek and Marion Villimek are the same person, different people, or a transcription/retelling error.
+- Whether any person associated with The Family held a formal employment, ownership, management, financial, referral, or patient-care role.
+- Whether George Ellis was a patient and, if so, what contemporaneous records establish about dates and circumstances.
+- Whether Anne Hamilton-Byrne visited or met Ellis there; seek the original account and independent corroboration.
+- Whether the institution's records survive in public or private archives.
+
+**Do not assume:** a survivor's reported claim that a member owned or staffed Newhaven is not, by itself, proof of legal ownership or employment. Seek company, title, licensing, hospital, employment, and estate records.
+
+### 3.3 Kew Asylum / Willsmere
+
+**Historical name variants:** Kew Asylum; Kew Lunatic Asylum; Metropolitan Asylum; Kew Hospital for the Insane; Kew Mental Hospital; Willsmere Hospital; Willsmere Unit.  
+**Classification:** Distinct institution/site history. Do not merge with Kew Cottages or Newhaven.
+
+Research:
+- Site plans, building chronology, institutional name changes, departments, patient and staff records, land transfers, and redevelopment.
+- Determine whether any named person worked, trained, practised, visited, or held an appointment there, with dates and source references.
+- Map exact buildings and parcels before inferring physical or administrative connections.
+
+### 3.4 Kew Cottages / Kew Residential Services
+
+**Historical name variants:** Kew Cottages; Kew Idiot Ward; Kew Idiot Asylum; Cottages for Idiots; Kew Children's Cottages; Kew Cottages Training Centre; Kew Residential Services.  
+**Classification:** Separate from Kew Asylum / Willsmere and separate from Newhaven unless a specific documented relationship is established.
+
+**2001 redevelopment:** Steve Bracks announced a $100 million Kew Residential Services redevelopment on 4 May 2001. This concerns Kew Residential Services / Kew Cottages, not proof of a Newhaven or Hamilton-Byrne connection.
+
+**2010 oversight:** A Victorian Ombudsman investigation examined procurement, lobbying, donations, and the Walker/Mirvac transaction. The existence of that inquiry does not establish any connection to The Family.
+
+People appearing in the redevelopment/governance research lead set: Steve Bracks, Sherryl Garbutt, Theo Theophanous, Graham Richardson, George Brouwer, Sean Sweeney, Lang Walker, and Greg Paramour. Record each person's precise documented role; do not imply a connection to the Family without evidence.
+
+### 3.5 Santiniketan Lodge
+
+**Classification:** Property / location investigative lead.  
+**Questions:** Exact address and parcel; ownership and occupancy chronology; Raynor Johnson's relationship to the property; meeting use and dates; correspondence, visitor records, photographs, planning records, and contemporaneous directories.  
+Do not infer that every gathering described in a retrospective account occurred at this property without date-specific corroboration.
+
+### 3.6 Uptop / Lake Eildon properties
+
+**Classification:** Core property research track.  
+Existing research workspace includes Lake Eildon / The Family site investigation and Phase 38 property work concerning Belgrave–Ferny Creek Road, TP827991 Lots 1–2, and the LFAC bridge. Preserve separate parcel-level records and do not assume every site or structure had the same ownership or use.
+
+### 3.7 Goldthorns — 86 Normanby Road, Kew
+
+**Property:** 86 Normanby Road, Kew; heritage-listed residence known as Goldthorns.  
+**Current working finding:** Victorian Heritage Database and Boroondara Planning Amendment C208 describe Goldthorns as a historic private residence associated with merchant J. M. Griffiths; the planning material states John and Margaret Griffiths moved into the mansion in 1891.  
+**Classification:** FACT as to the limited historical property description only, subject to direct source verification in the working archive.
+
+**Unresolved address question:** Some Newhaven-related material has been associated with 86 Normanby Road. The Goldthorns history creates a property-identity question; it does not disprove a Newhaven address claim. Test:
+- Whether the hospital was at 86 Normanby Road, another building on the same parcel, an adjoining parcel, or a different address.
+- Whether street numbering changed.
+- Whether the address was a mailing, administrative, residential, or clinical address.
+- Whether the claim arose from a later source's mistaken attribution.
+
+**Next records:** title chain, historical rate books, Sands & McDougall directories, council permits, heritage reports, valuation records, historical maps, hospital directories, and contemporaneous advertisements. Do not expose personal information about current private owners.
+
+### 3.8 Mayday Hills / Beechworth
+
+**Institution/site:** Beechworth Lunatic Asylum, later Mayday Hills Hospital; La Trobe University campus subsequently operated on the site.  
+**Working chronology:** Mayday Hills Hospital closed in 1995; La Trobe University used the site as a campus until 2011.  
+**Classification:** Historical institutional chronology is a research anchor; any Whitaker or Family connection remains unproven.
+
+**Archive leads:** University of Melbourne Archives and La Trobe University Archives. Search personnel, appointment, committee, medical administration, and institutional correspondence records. Do not infer a Whitaker appointment from a name match alone.
+
+---
+
+## 4. People register
+
+> The names below are research entities, not a statement that each person was involved in wrongdoing. Record exact identity and role from reliable sources before connecting people.
+
+### 4.1 Core Family / Newhaven names
+
+| Name / variant | Current status | Research questions |
+|---|---|---|
+| Anne Hamilton-Byrne | Core subject | Identity, chronology, marriages, aliases, property, governance, correspondence, court and official records |
+| William / Bill Byrne | Reported connection in survivor narrative | Verify identity, marriage/relationship chronology, employment and public records |
+| Michael Byrne | Reported as Bill Byrne's son | Identity and relationship require corroboration; protect private-person information |
+| Raynor Carey Johnson | Core subject | Queen's College role, property, meetings, correspondence, relationship with Anne and The Family |
+| Marion Villimek / Villimek | Name variant unresolved | Confirm spelling, identity, Newhaven role, property/company/estate records |
+| Joan Villimek | Name appears in supplied survivor narrative | Determine whether distinct from Marion or a name/transcription discrepancy |
+| George Ellis | Reported former Newhaven patient / later group member | Locate original interview, contemporaneous reporting, hospital and employment records |
+| Christobel Wallace | Name as transcribed in supplied narrative | Verify spelling, identity, professional registration, and role; do not guess |
+| David Elias | Reported journalist at The Age | Locate 1979 and 1983 articles; verify reporting and any legal threat through original records |
+| Dr John Mackay | Named in supplied narrative | Resolve identity and verify any relevant connection from primary sources |
+| Helen Mackay | Named in supplied narrative | Keep private-person details minimal; establish only relevant, documented facts |
+| Lord Casey / Richard Casey | Former Governor-General named in narrative | Test care arrangements, correspondence, visitors, and donations using public archival records; rumours remain unverified |
+
+### 4.2 Whitaker and university / medical personnel
+
+| Name | Working status | Research focus |
+|---|---|---|
+| Lance Howard Whitaker | Medical practitioner; multiple official-record leads | Registration, appointments, institutional roles, addresses, property and chronology |
+| Elizabeth Jean Whitaker | Name in 1950 Victorian Gazette at same Ivanhoe address | Relationship to Lance not established |
+| Raynor Carey Johnson | Queen's College Master and university committee role in 1963 calendar | Institutional chronology; no inference of misconduct from concurrent appointment |
+| Oscar Adolph Oeser | Professor of Psychology in 1963 University of Melbourne Calendar | Exact institutional role and period |
+| Stanley William Johnston | Senior Lecturer-in-Charge of Criminology in 1963 Calendar | Exact institutional role and period |
+| Dedre Ngaio Greg | Criminology Lecturer in 1963 Calendar | Exact identity and institutional role |
+| Dr Howard Whitaker | Common shorthand in research notes | Use full name Lance Howard Whitaker where supported; avoid treating shorthand as separate person |
+
+### 4.3 Catholic professional / governance network — separate research stream
+
+These people and institutions appear in Royal Commission and parliamentary material about Catholic institutional handling of allegations. This is a separate network. No Family/Newhaven link is established merely by professional overlap.
+
+| Name | Working role / context |
+|---|---|
+| Eric Seal | Psychiatrist; professional referrals and church advisory work discussed in inquiry material |
+| Ronald Conway | Psychologist / adviser; archdiocesan and seminary screening roles discussed in inquiry material |
+| Hilton Deakin | Vicar-General; chaired confidential subcommittee described in 2013 parliamentary evidence |
+| Father Torpey | Priest and psychologist, as described in parliamentary evidence; full name unresolved |
+| Frank Little | Archbishop; named in parliamentary evidence about committee formation |
+| Peter O'Callaghan | Lawyer / inquiry witness describing 1988 subcommittee approach |
+| Daniel Hourigan | Priest referred for treatment in 1987, as described in inquiry/court material |
+| Gerald Ridsdale | Priest; referral to Seal discussed in inquiry material |
+| Richard Ball | Professor; practitioner in the Catholic referral context |
+| Peter Evans | Doctor; practitioner in the Catholic referral context |
+| Augustine Watson | Priest / practitioner named in inquiry material |
+| Oscar Oeser | University psychologist; distinct institutional context |
+| Eric D'Arcy | Bishop; recipient of correspondence in 1987 exhibit |
+| Kevin Mogg | Priest named in previous working additions; role and source require reconciliation |
+
+### 4.4 Other names in previous working additions
+
+These entries were previously proposed as working IDs and must be reconciled with the original master index before use as canonical IDs:
+
+- Eric Seal
+- Ronald Conway
+- Hilton Deakin
+- Father Torpey (full name unresolved)
+- Archbishop Frank Little
+- Peter O'Callaghan
+- Father Daniel Hourigan
+- Gerald Ridsdale
+- Professor Richard Ball
+- Dr Peter Evans
+- Father Augustine Watson
+- Oscar Oeser
+- Stanley William Johnston
+- Dedre Ngaio Greg
+- Bishop Eric D'Arcy
+- Father Kevin Mogg
+
+---
+
+## 5. Institutional and professional network findings
+
+### 5.1 University of Melbourne — 1963 Calendar
+
+**Working source:** University of Melbourne Calendar 1963.  
+**Prior research references:** `turn391274view0`, `turn487851view0` (legacy conversation references; re-open and attach durable URLs/pages before formal citation).
+
+The calendar records concurrent institutional presence:
+- Lance Howard Whitaker — part-time Lecturer in Criminology; MB BS, DPM.
+- Raynor Carey Johnson — Master of Queen's College and co-opted member of the University Standing Committee of Convocation.
+- Oscar Adolph Oeser — Professor of Psychology.
+- Stanley William Johnston — Senior Lecturer-in-Charge of Criminology.
+- Dedre Ngaio Greg — Criminology Lecturer.
+
+**What this establishes:** these individuals held the stated university roles in the calendar's period.  
+**What it does not establish:** personal collaboration, shared clinical work, Family membership, knowledge of abuse, or misconduct.  
+**Next tests:** annual calendars across adjacent years, appointment files, committee minutes, faculty records, correspondence, and university archives.
+
+### 5.2 Lance Howard Whitaker — official-record leads
+
+1. **Victorian Government Gazette, 1951:** lists Lance Howard Whitaker, medical registration no. 6176, registered 7 October 1947, MB BS Melbourne 1947, address 12 The Ridgeway, Ivanhoe. Legacy refs: `turn192658search38`, `turn550672search54`, `turn596344search17`.
+2. **Victorian Gazette, 1950:** lists Elizabeth Jean Whitaker at 12 The Ridgeway, Ivanhoe. Relationship to Lance is not established. Legacy ref: `turn550672search58`.
+3. **Commonwealth Gazette, 14 May 1974:** bankruptcy proceeding 181/69 against Lance Howard Whitaker, medical practitioner, at 34 Rowland Street, Kew. Legacy refs: `turn192658search42`, `turn274166search47`.
+4. **National Archives released-record index:** lists Lance Howard Whitaker, service number 258040, date of birth 15 October 1923; enlistment place/date and next of kin not supplied in the index. Military rank or service claims remain unverified. Legacy refs: `turn975665search23`, `turn975665search0`.
+
+**Other location/institution leads:** Mayday Hills, Royal Women's Hospital, Repatriation General Hospital, East Melbourne clinic, Dandenong Hills property, and Albury. These are leads only pending records.
+
+**Next tests:** Medical Board registration history; hospital annual reports and staff lists; appointment records; professional directories; electoral rolls where lawfully accessible; company and title records; university calendars; probate and bankruptcy files; archive catalogue searches. Resolve every date and address independently.
+
+### 5.3 Catholic referral / governance network
+
+**Primary inquiry source:** Royal Commission Final Report, Volume 16, Book 2.  
+**Prior research references:** `turn692991view0`, `turn692991view1`, `turn881351view0` through `turn881351view3`.
+
+Working findings from the inquiry material:
+- Some Catholic authorities in the 1960s referred alleged perpetrators to Dr Eric Seal and Dr Ronald Conway.
+- From 1969, Conway advised the Melbourne Archdiocese on priestly vocations and screened Corpus Christi Seminary candidates.
+- Inquiry evidence considered a referral of Gerald Ridsdale to Seal in the mid-1960s.
+- In 1987, Father Daniel Hourigan was referred for treatment with Seal and Conway.
+- Other practitioners named in the wider referral context included Professor Richard Ball, Dr Peter Evans, and Father Augustine Watson.
+
+**Important boundary:** This is evidence about a Catholic institutional professional network. It is not evidence of a Newhaven or Hamilton-Byrne network unless a separate source establishes a specific link.
+
+**Archival exhibit identifiers:**
+- `CCI.0001.00697.0185_R` and `CCI.0001.00697.0184_R`: letter from Dr Seal to Bishop D'Arcy, 22 April 1987.
+- `CCI.0001.00697.0176_R` and `CCI.0001.00697.0180_R`: letter from Ronald Conway to Dr Seal, 14 April 1987.
+
+### 5.4 Victorian Parliament — 30 April 2013
+
+**Source:** Victorian Parliament transcript, 30 April 2013.  
+**Legacy reference:** `turn325187view0`.
+
+Working account:
+- Peter O'Callaghan said Archbishop Frank Little approached him in 1988 to join a confidential subcommittee chaired by Vicar-General Hilton Deakin.
+- Other members included Dr Eric Seal and Father Torpey, described as a priest and psychologist.
+- The committee discussed a protocol that did not progress; a later Special Issues Committee was appointed around 1992.
+
+**Next tests:** obtain the full transcript and pinpoint pages; identify the committee's terms, minutes, membership, correspondence, and later successor body. Do not assume the committee's existence proves the implementation of a protocol.
+
+### 5.5 Ronald Conway career leads
+
+Working career links include:
+- De La Salle College, Malvern (teacher, 1955–1961).
+- St Vincent's Hospital, Melbourne (consultant psychologist from 1961; Eric Seal's role at the hospital is separately described in historical material).
+- RMIT (lecturer in applied psychology; verify exact dates and title).
+- Melbourne Archdiocesan welfare agency.
+- Corpus Christi Seminary.
+
+Sources previously identified:
+- Obituaries Australia, Conway profile: `turn354679search0`.
+- Xavier College article concerning Eric Seal: `turn456940search3`.
+- RANZCP abstract: `turn456940search0`.
+- St Vincent's Archives catalogue: `turn456940search5`.
+
+**Boundary:** These career links do not establish a Newhaven or Family connection. Sacred Heart Hospital, Moreland appears in some parliamentary material; investigate only through safe, relevant institutional records and do not reproduce operational details concerning restricted substances.
+
+### 5.6 Court decision — Diocese of Sale v WCB
+
+**Case:** *Roman Catholic Trusts Corporation for the Diocese of Sale v WCB* [2020] VSCA 328.  
+**Legacy reference:** `turn512676view1` and `turn456940search47`.
+
+The decision refers to Daniel Hourigan being seen by Eric Seal and later Ronald Conway. Use the judgment for the narrow propositions it records; do not generalise it into unrelated institutional connections.
+
+---
+
+## 6. Survivor account and 2010 repost — source and claim register
+
+### 6.1 Source record
+
+**Repost title:** “Wikifreaks, Pt. 1 ‘Eat.Pray.Leak’”  
+**Publisher / blog name supplied:** psychedelicdungeon  
+**Date supplied:** 2 September 2010  
+**URL:** Not supplied in the working conversation; retrieve the exact URL before citation.  
+**Embedded text:** An excerpt attributed in the post to a survivor narrative / work by an author referred to as “Moore”. Full bibliographic identity, title, edition, publisher, publication date, page numbers, and exact boundaries of the quoted excerpt remain unresolved.
+
+**Classification:** The existence of the supplied excerpt and its repost context is a source lead. It is not yet a fully authenticated bibliographic record.
+
+**Source hierarchy to preserve:**
+1. Original published work / original recording or interview, once located.
+2. Contemporary newspaper or official records independently corroborating specific claims.
+3. 2010 blog repost, as a secondary reproduction of the excerpt.
+4. Blogger's own editorial commentary.
+5. Anonymous comment-section claims — exclude from factual findings unless independently sourced.
+
+Do not reproduce the excerpt verbatim in this index. Summarise in original wording and record exact page references once the original work is found.
+
+### 6.2 Reported child welfare and household-control claims
+
+The supplied survivor narrative reports restrictive household rules, regimented routines, harsh discipline, food-related controls, surveillance, and restrictions on ordinary childhood activities.
+
+**Classification:** REPORTED testimony, pending authentication of the original work and corroboration.  
+**Do not:** repeat graphic details, treat all reported incidents as independently established, or convert a single witness account into a universal description of every child or every period.  
+**Next tests:** original publication; other independent survivor accounts; contemporaneous child-welfare, school, medical, court, police, and official inquiry records; dates and locations for each specific claim.
+
+### 6.3 Rule books and internal governance
+
+The account refers to written household rule books attributed to Anne Hamilton-Byrne and describes their use in regulating children's behaviour.
+
+**Classification:** REPORTED.  
+**Questions:** Do original copies survive? Who authored, copied, held, or distributed them? Are there photographs, court exhibits, police seizure records, or independent witnesses? What date range do they cover?  
+**Next tests:** original publication citations; court and police exhibits; archive catalogues; corroborating witness accounts.
+
+### 6.4 Identity and documentation claims
+
+The account alleges that a child's name and birth details were changed and that multiple identity documents existed under different names or in different jurisdictions.
+
+**Classification:** REPORTED allegation; NOT ESTABLISHED by the repost alone.  
+**Next tests:** original account and exact individual/time period; relevant court records; lawful archival access; contemporaneous administrative records.  
+**Privacy rule:** do not reproduce victims' sensitive identifying information, document numbers, current identities, or other details that could expose them.
+
+### 6.5 Professional network allegations
+
+The narrative alleges that a network of doctors, lawyers, social workers, nurses, psychiatrists, and other professionals supported or facilitated access to children, medical oversight, hospital arrangements, documentation, or estates.
+
+**Classification:** Author's reported allegation; each named person's role must be disaggregated and independently tested.  
+**Do not infer:** that every professional who treated, assessed, employed, or encountered a member of The Family knew of or supported alleged wrongdoing.  
+**Next tests:** professional registration and appointment records; hospital staff directories; company and title records; court exhibits; correspondence; invoices and financial records where lawfully accessible; official inquiry evidence.
+
+### 6.6 Joan / Marion Villimek and Newhaven
+
+The narrative names “Joan Villimek” as a prominent group member and alleges that she owned Newhaven Private Psychiatric Hospital and supplied funds for household needs.
+
+**Classification:** REPORTED; ownership and identity NOT ESTABLISHED.  
+**Identity issue:** Earlier research separately tracks “Marion Villimek” / “Marion Villimek” spelling variants. Do not assume Joan and Marion are the same person.  
+**Next tests:**
+- Locate the original passage and check spelling against the printed source.
+- Search company registers, historical company files, land titles, probate, hospital licensing, professional directories, and contemporary advertisements.
+- Establish whether “owner” refers to legal proprietor, shareholder, director, manager, financier, or informal influence.
+- Verify the exact hospital entity and address for the relevant period.
+
+### 6.7 George Ellis and Newhaven
+
+The narrative attributes to George Ellis an account of being a Newhaven patient, meeting Anne Hamilton-Byrne during a stay reported as 1966, later joining the group, and undertaking work at an outlying property.
+
+**Classification:** REPORTED.  
+**Next tests:**
+- Locate the original interview and exact *The Age* article / publication date.
+- Obtain the complete article, not a later paraphrase.
+- Seek hospital admission or administrative records where available.
+- Verify employment and property chronology independently.
+- Separate Ellis's direct first-person recollection from a journalist's summary and later retellings.
+
+### 6.8 David Elias and *The Age* reporting
+
+The narrative identifies David Elias as a journalist who investigated the group, describes an alleged legal threat by Raynor Johnson in 1979, and refers to further reporting in 1983.
+
+**Classification:** REPORTED lead.  
+**Next tests:**
+- Search *The Age* archive / Trove / State Library holdings for 1979 and 1983 articles by David Elias.
+- Locate the original article(s), dates, page numbers, headlines, corrections, and any follow-up.
+- Search court records and contemporary correspondence for any legal threat or proceedings.
+- Compare the original journalism with the survivor account and later blog repost.
+
+### 6.9 Raynor Johnson and meetings
+
+The narrative alleges that Raynor Johnson co-founded The Family with Anne Hamilton-Byrne and that group meetings occurred at his home on recurring days.
+
+**Classification:** REPORTED; precise role, dates, meeting frequency, and property are not established by the repost.  
+**Next tests:** contemporaneous correspondence, diaries, visitor records, property records, university and Queen's College archives, press reports, and independent witness accounts. Verify the exact property and dates before mapping gatherings.
+
+### 6.10 Bill Byrne / Michael Byrne
+
+The narrative reports that Bill Byrne, described as an earth-moving contractor and councillor from Traralgon, was introduced to Newhaven in 1968, and refers to a later relationship or marriage with Anne.
+
+**Classification:** REPORTED.  
+**Next tests:** verify the identity of Bill / William Byrne; council minutes and election records; business and company records; marriage records; contemporaneous reporting; and the identity/relationship of Michael Byrne. Avoid disclosing irrelevant personal details about family members.
+
+### 6.11 Christobel Wallace
+
+The name appears in the supplied narrative in connection with medical care.
+
+**Classification:** INVESTIGATIVE LEAD; spelling and identity unresolved.  
+**Next tests:** check original printed spelling; search historical medical registers and professional directories only after confirming spelling; compare dates and location. Do not guess a modern identity from a similar name.
+
+### 6.12 Lord Casey / Richard Casey care claims
+
+The narrative contains claims about care arrangements after a serious accident, assistance from members of The Family, and rumours of donations.
+
+**Classification:** REPORTED / UNVERIFIED.  
+**Next tests:** public archival correspondence, diaries, official biographies, contemporary press, hospital histories, and public financial records where available. Establish the actual care setting and date before attributing roles. Rumours about donations remain unverified unless supported by documentary evidence.
+
+### 6.13 Anne Hamilton-Byrne biographical claims
+
+The narrative and repost commentary refer to claims about Anne's childhood, aliases, marriages, education, qualifications, opera career, and asserted lineage.
+
+**Classification:** Mixed reported claims; NOT ESTABLISHED unless independently supported.  
+**Next tests:** civil registration and court records where lawfully accessible; contemporaneous biographies and press; school and professional records; immigration and naturalisation records where publicly available; and original source citations. Treat sensational biographical claims and blogger commentary with particular caution.
+
+### 6.14 Blog commentary and anonymous comments — excluded material
+
+The repost includes commentary and comments containing unrelated, extreme, or conspiratorial allegations about other people and intelligence agencies.
+
+**Classification:** EXCLUDED / UNSUPPORTED SPECULATION.  
+Do not import these claims into the factual people register, network map, or conclusions. Retain only a note that the repost is contaminated by unrelated comment-section material and that the original survivor text must be isolated from it.
+
+---
+
+## 7. Property and address register
+
+| Property / place | Current classification | Main unresolved issue |
+|---|---|---|
+| 86 Normanby Road, Kew (Goldthorns) | Historic property fact; Newhaven association unresolved | Exact building/parcel/address chronology |
+| 34 Rowland Street, Kew | Address in 1974 bankruptcy notice for Lance Howard Whitaker | Nature and dates of occupancy or practice |
+| 12 The Ridgeway, Ivanhoe | Address in 1950/1951 Gazette entries for Whitaker names | Identity and relationship; duration of residence |
+| Santiniketan Lodge | INVESTIGATIVE LEAD | Exact address, ownership, occupancy, meeting use |
+| Uptop / Lake Eildon | Core property research site | Parcel-by-parcel ownership, use, buildings, access |
+| Belgrave–Ferny Creek Road / TP827991 Lots 1–2 | Existing Phase 38 property track | Title chain, site relationships, LFAC bridge evidence |
+| Dandenong Hills property lead | INVESTIGATIVE LEAD | Exact parcel and Whitaker link |
+| Albury location lead | INVESTIGATIVE LEAD | Exact address, date, and nature of connection |
+| Newhaven hospital site, East Kew / Kew | Core unresolved property | Legal address, title, boundaries, building identity, dates |
+| Mayday Hills, Beechworth | Institutional site history | Any specific Whitaker appointment or Family connection |
+
+**Address-resolution protocol:** Record historical street number, current street number (if verified), lot/plan, title volume/folio, parcel geometry, source date, and whether the address is residential, postal, institutional, or clinical. Do not map a person to a property from an address-only coincidence.
+
+---
+
+## 8. Courts, inquiries, and official records
+
+### 8.1 Hamilton-Byrne / Family-related case anchors
+
+- *Re Anne Hamilton-Byrne* [1995] 1 VR 129.
+- *Creese* [2022] VSC 153.
+- *Kibby* [1998] VSC 148.
+- *Powell v Monash Health* [2025] VSC 210.
+
+**Use:** obtain and read full judgments, identify the precise facts found, procedural context, evidence relied upon, and limits of the decision. Do not cite a case name alone as proof of an unrelated allegation.
+
+### 8.2 Catholic institutional abuse inquiry / litigation anchors
+
+- Royal Commission Final Report, Volume 16, Book 2.
+- Victorian Parliament transcript, 30 April 2013.
+- *Roman Catholic Trusts Corporation for the Diocese of Sale v WCB* [2020] VSCA 328.
+
+Keep this research stream separate from Newhaven / The Family unless a specific, independently documented bridge is found.
+
+### 8.3 Extradition records
+
+**AGD response:** The 1992–93 Anne and William Hamilton-Byrne extradition files were reported as destroyed; the user was advised to contact Victoria Police / Victoria Office of Public Prosecutions.
+
+**Classification:** Reported official response; preserve the actual response letter/email and its provenance in the archive.  
+**Next tests:** verify retention/destruction authority, disposal schedule, file registration metadata, transfer history, and whether duplicate records exist in other agencies or court registries.
+
+### 8.4 AFP FOI
+
+**Reference:** FOI-00071607.  
+**User-reported status:** lodged 18 November; estimated approximately 400 pages.  
+**Classification:** User-reported administrative status; update only from the actual acknowledgement, decision, or release.  
+**Next tests:** preserve acknowledgement, scope, search terms, decision notices, redaction schedule, released pages, and any review rights.
+
+### 8.5 Other legal / administrative references
+
+- `PROV148202`
+- `VPRS 17369`
+- `VPRS 267`
+- `VIC Health F12/0316`
+- `F26-3943`
+- `File 562 LSD`
+- `VPRS 28/P0003, 329/554`
+- `VPRS 28/P0005, 735/213`
+- `VPRS 7591/P0004, 787/...` — incomplete reference; do not silently complete it.
+
+All above are **archive leads pending catalogue and item-level validation**. Confirm repository, series, unit/item number, date range, title, access conditions, and actual content before attributing evidence.
+
+---
+
+## 9. Archives, media, and source leads
+
+### 9.1 National Film and Sound Archive
+
+- NFSA record: 1993.06.08, Media ID 546923_0004.
+- Verify item title, content, date, participants, rights, and whether the record is audio, video, or another media format before using it as evidence.
+
+### 9.2 Probate lead
+
+- Probate notes dated 17 December 2019 reportedly mention Anne also as Fiona McDonald.
+- **Classification:** INVESTIGATIVE LEAD until the original probate record and exact context are inspected.
+- Do not assume that an alias mention proves identity without context and corroboration.
+
+### 9.3 University archives
+
+- University of Melbourne Archives.
+- La Trobe University Archives.
+- Search for appointment files, committee minutes, correspondence, staff registers, hospital/clinical links, and property/administrative records. Preserve negative search results with the query, date, repository, and scope.
+
+### 9.4 Newspaper and media leads
+
+- David Elias / *The Age* — reported 1979 and 1983 coverage; original articles required.
+- George Ellis interview — exact article and date required.
+- NFSA 1993 item above.
+- Alison Watts dossier leads:
+  - Johnston & Jones, *The Family*.
+  - Three-part *Cult of the Family*.
+  - Entheogenesis, “Melbourne's Forgotten Era”.
+  - Megan Lomax thesis.
+- Verify bibliographic details and exact claims in each item before citing.
+
+### 9.5 Royal Commission Case Study 35 corpus
+
+**User's local folder:** `Downloads\RoyalCommission_CaseStudy35_PDFs`  
+**Ingestion script:** `scripts/ingest_case_study_35.py`  
+**Audit reported 23 November 2026:**
+- Official page listed 1,051 PDF links.
+- Initial state: 940 valid, 111 missing, 0 invalid.
+- The 111 missing items were subsequently resumed successfully.
+- Phase 10 note reported 1,051/1,051 matched to manifest.
+- A damaged local file, `VPOL.3037.004.0077_R.pdf`, was replaced by a fresh four-page official temporary download for validation.
+- Ingestion results reported: 0 errors; 18 duplicates; 176 Newhaven cross-references; 3,713 document-register entries.
+
+**Classification:** User-reported audit results; verify against original logs, manifest, hashes, and local files before treating as independently audited facts. Preserve the official source URL and acquisition timestamp for every PDF.
+
+### 9.6 Phase 14 research corpus
+
+**Folder:** `research/phase14_newhaven_age_cross_reference`  
+Working notes:
+- 76-file SHA manifest.
+- Protected baseline mismatch list includes Phase 13 reports, `PHASE14_NCI022...`, and James provenance CSV.
+- Acquired research items include Felitti 1998 ACE, van der Kolk 1991, and Barragan 2006.
+- DocHunter upgrade reported 4,244 live sources, 91 connectors, 2,441,902 offline documents, and 7,557 domains.
+- One DocHunter run reported 79 connectors, 53 relevant, 1,248 false positives, and 9 verified full-text results.
+
+**Classification:** User-reported workflow metrics; do not treat them as counts of relevant Newhaven evidence. Retain run logs, query definitions, connector versions, retrieval timestamps, and verification status.
+
+---
+
+## 10. Existing investigation archive and project controls
+
+### 10.1 Main workspace
+
+`C:\Users\PlayNexus\investigations\lake-eildon-the-family`
+
+Existing work includes Phases 34–40. Phase 38 concerns Belgrave–Ferny Creek Road / TP827991 Lots 1–2 / LFAC bridge. Phase 40 manifest was reported as containing 64 items.
+
+### 10.2 Separate missing-archive workstream
+
+`NEWHAVEN_MISSING_ARCHIVE`
+
+Existing notes report:
+- Charter established.
+- 18 tests completed successfully.
+- Disambiguation result: PASS WITH LIMITATIONS.
+
+Do not collapse this archive-recovery stream into the substantive findings register.
+
+### 10.3 Evidence handling
+
+- Preserve source originals and immutable acquisition copies.
+- Hash all files and maintain SHA manifests.
+- Record URL, access date/time, source organisation, item identifier, retrieval method, file name, size, hash, and any transformation.
+- Never overwrite originals.
+- Store OCR, extracted text, and working copies separately from source originals.
+- Keep logs truthful; do not report a download, test, or validation as successful unless the log and artifact confirm it.
+- Record missing, inaccessible, destroyed, withheld, and not-yet-searched separately.
+- Maintain a change log for the index itself.
+
+### 10.4 Other named research systems
+
+The user has described DocHunter and related retrieval workflows. Treat tool metrics as system telemetry, not evidentiary findings. Any result marked “relevant” must be reviewed against the actual source. A search hit is not proof.
+
+---
+
+## 11. Open connection hypotheses and tests
+
+The following are active questions, not established conclusions.
+
+| Hypothesis / question | Present status | Minimum test needed |
+|---|---|---|
+| Whitaker had a material connection to Newhaven | INVESTIGATIVE LEAD | Exact appointment, ownership, referral, clinical, or correspondence record |
+| Whitaker had a role at Mayday Hills | INVESTIGATIVE LEAD | Staff/appointment/medical superintendent records with dates |
+| Raynor Johnson and Anne Hamilton-Byrne co-founded or jointly led The Family | REPORTED / HYPOTHESIS | Original correspondence, diaries, contemporary reporting, independent testimony |
+| Santiniketan Lodge was used for Family meetings | PROPERTY HYPOTHESIS | Title/occupancy records plus dated meeting evidence |
+| Joan Villimek and Marion Villimek are the same person | UNRESOLVED IDENTITY | Original source spelling plus independent identity records |
+| Villimek owned or controlled Newhaven | REPORTED / UNVERIFIED | Company, title, licensing, probate, financial records |
+| George Ellis was a Newhaven patient in 1966 | REPORTED | Original interview/article plus hospital record or independent corroboration |
+| Anne met George Ellis at Newhaven | REPORTED | Original first-person source and corroboration |
+| Newhaven employed Family members | REPORTED / HYPOTHESIS | Staff rosters, payroll, licensing, professional registers, independent witness evidence |
+| Professionals collectively facilitated Family activity | Broad allegation; unproven as a general proposition | Separate person-by-person, act-by-act evidence; no guilt by association |
+| Newhaven was located at 86 Normanby Road | PROPERTY HYPOTHESIS | Historical title, directories, permits, hospital records, address chronology |
+| Newhaven and Kew Asylum / Willsmere were connected | NOT ESTABLISHED | Exact personnel, governance, referral, property, or correspondence evidence |
+| Newhaven and Kew Cottages / Kew Residential Services were connected | NOT ESTABLISHED | Exact institutional record; do not rely on shared suburb |
+| Catholic referral network overlapped with Family/Newhaven network | NOT ESTABLISHED | A named individual, dated act, and primary source proving the specific bridge |
+| Lord Casey received care from Family members or made donations | REPORTED / UNVERIFIED | Public archival correspondence, diaries, hospital records, financial evidence |
+| Bill Byrne was introduced to Newhaven in 1968 | REPORTED | Original account plus independent records |
+| Identity documents were altered or issued under multiple identities | REPORTED / UNVERIFIED | Exact source, lawful records, court exhibits; protect victim identities |
+
+---
+
+## 12. Prior provisional IDs — reconciliation required
+
+The following identifiers were generated in earlier working drafts and are **not canonical** until compared with the original first index. Preserve them as legacy references during reconciliation; do not reuse them for new entities or renumber records silently.
+
+### 12.1 Institutions (legacy provisional)
+
+- INS-021 — St Vincent's Hospital
+- INS-022 — Sacred Heart Hospital, Moreland
+- INS-023 — Corpus Christi Seminary
+- INS-024 — RMIT
+- INS-025 — De La Salle College, Malvern
+- INS-026 — University of Melbourne Criminology
+- INS-027 — Queen's College
+- INS-028 — Royal Women's Hospital
+- INS-029 — Melbourne Archdiocese
+- INS-030 — Diocese of Sale
+- INS-031 — Diocese of Ballarat
+- INS-032 — Beechworth Lunatic Asylum
+- INS-033 — La Trobe University campus at Mayday Hills
+
+### 12.2 People (legacy provisional)
+
+- PER-026 — Eric Seal
+- PER-027 — Ronald Conway
+- PER-028 — Hilton Deakin
+- PER-029 — Father Torpey (full name unresolved)
+- PER-030 — Archbishop Frank Little
+- PER-031 — Peter O'Callaghan
+- PER-032 — Father Daniel Hourigan
+- PER-033 — Gerald Ridsdale
+- PER-034 — Professor Richard Ball
+- PER-035 — Dr Peter Evans
+- PER-036 — Father Augustine Watson
+- PER-037 — Oscar Oeser
+- PER-038 — Stanley William Johnston
+- PER-039 — Dedre Ngaio Greg
+- PER-040 — Bishop Eric D'Arcy
+- PER-041 — Father Kevin Mogg
+- PER-042 — Lance Howard Whitaker
+- PER-043 — Elizabeth Jean Whitaker
+
+### 12.3 Organisations / archives (legacy provisional)
+
+- ORG-016 — University of Melbourne Archives
+- ORG-017 — La Trobe University Archives
+
+### 12.4 Other legacy provisional ranges
+
+- ARC-021 to ARC-024 — archive leads; descriptions must be recovered from the earlier working index before reuse.
+- CON-031 to CON-038 — connection leads; descriptions must be recovered before reuse.
+- EVT-016 and EVT-017 — event entries; descriptions must be recovered before reuse.
+- TASK-031 to TASK-038 — task entries; descriptions must be recovered before reuse.
+
+**Reconciliation action:** retrieve the exact original master index and compare every entity, claim, source, relationship, task, event, and archive record. Until then, the descriptive headings in this file are the working navigation system; the provisional IDs above are historical labels only.
+
+---
+
+## 13. Prioritised next actions
+
+### Priority 1 — authenticate the survivor source and extract verifiable leads
+1. Recover the exact 2010 blog URL and capture the complete page with timestamp and source metadata.
+2. Identify the original “Moore” work: full author name, title, publisher, edition, publication date, ISBN/catalogue record, and relevant page numbers.
+3. Isolate original testimony from blogger commentary and anonymous comments.
+4. Search original *The Age* reporting by David Elias (1979 and 1983) and the George Ellis interview.
+5. Create separate claim records for every externally testable statement; record exact wording only in the protected source archive, not by reproducing long passages here.
+
+### Priority 2 — establish Newhaven's legal and physical identity
+1. Resolve legal entity and trading-name history.
+2. Establish exact street address, parcels, building(s), licence, operating dates, proprietor, directors, medical superintendent, matron, and staff.
+3. Test Joan/Marion Villimek identity without assuming equivalence.
+4. Resolve the 86 Normanby Road / Goldthorns question through title and municipal records.
+5. Seek surviving hospital, health department, professional registration, company, probate, and court records.
+
+### Priority 3 — test Whitaker connections
+1. Build a dated appointment chronology from official medical and university records.
+2. Verify each hospital and institutional lead independently.
+3. Resolve 12 The Ridgeway and 34 Rowland Street address histories.
+4. Search Mayday Hills and relevant hospital archives for exact appointment evidence.
+5. Only then test a specific Newhaven / Family bridge.
+
+### Priority 4 — test Johnson, properties, and meetings
+1. Locate primary records for Raynor Johnson's role and relationship with Anne.
+2. Establish Santiniketan Lodge's exact address, title history, occupancy, and meeting chronology.
+3. Compare contemporary sources with retrospective accounts.
+4. Keep Queen's College / University roles separate from group activity unless evidence bridges them.
+
+### Priority 5 — institutional distinctions and network mapping
+1. Map Kew Asylum / Willsmere, Kew Cottages / Kew Residential Services, Newhaven, and Goldthorns as separate entities and parcels.
+2. Build a date-bounded institutional chronology for each.
+3. Record every proposed cross-institution connection as a separate edge with a primary source.
+4. Audit the Catholic referral network separately; do not merge it into the Family/Newhaven network based on professional overlap.
+
+### Priority 6 — archive recovery and legal records
+1. Validate every VPRS, PROV, Health Department, and court file reference against official catalogues.
+2. Complete the truncated VPRS 7591 reference only from an authoritative catalogue.
+3. Preserve AGD destruction correspondence and test retention/disposal records and duplicate holdings.
+4. Track AFP FOI-00071607 through acknowledgement, decision, and release.
+5. Reconcile Case Study 35 and Phase 14 reported counts against manifests and logs.
+
+---
+
+## 14. Source register — legacy references requiring durable citation
+
+The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
+
+| Legacy reference | Working description |
+|---|---|
+| `turn391274view0`, `turn487851view0` | University of Melbourne Calendar 1963 |
+| `turn192658search38`, `turn550672search54`, `turn596344search17` | 1951 Victorian Gazette / Lance Howard Whitaker registration |
+| `turn550672search58` | 1950 Victorian Gazette / Elizabeth Jean Whitaker |
+| `turn192658search42`, `turn274166search47` | 1974 Commonwealth Gazette bankruptcy notice |
+| `turn975665search23`, `turn975665search0` | National Archives released-record index / Whitaker service entry |
+| `turn550672search0`, `turn550672search1`, `turn550672search57` | Goldthorns / 86 Normanby Road / Boroondara planning material |
+| `turn692991view0`, `turn692991view1`, `turn881351view0`–`turn881351view3` | Royal Commission Final Report and 1987 correspondence exhibits |
+| `turn325187view0` | Victorian Parliament transcript, 30 April 2013 |
+| `turn354679search0` | Obituaries Australia / Ronald Conway |
+| `turn456940search3` | Xavier College article / Eric Seal |
+| `turn456940search0` | RANZCP abstract |
+| `turn456940search5` | St Vincent's Archives catalogue |
+| `turn512676view1`, `turn456940search47` | *Roman Catholic Trusts Corporation for the Diocese of Sale v WCB* [2020] VSCA 328 |
+| `turn465512search12`, `turn465512search13` | Mayday Hills / Beechworth institutional chronology |
+| `turn465512search1`, `turn465512search4`, `turn465512search7`, `turn465512search8` | University of Melbourne Archives leads |
+| `turn456940search0` | RANZCP source lead; confirm exact title and scope |
+
+---
+
+## 15. Change log
+
+### 3 December 2026 — initial repository population
+- Created this single-file master index from the research context available in the active conversation.
+- Consolidated core institutions, people, property questions, official-record leads, Catholic referral-network findings, survivor-account leads, archive references, and workflow controls.
+- Preserved earlier provisional IDs as legacy labels only; no claim that they are reconciled with the original first index.
+- Added explicit evidentiary boundaries for the 2010 repost and excluded anonymous comment-section speculation.
+- Recorded open tests and prioritised follow-up actions.
+- No independent archival acquisition or external source verification is claimed by this commit.
+
+---
+
+## 16. Ongoing maintenance protocol
+
+For each update:
+1. Read the current file before editing.
+2. Add new evidence to the correct register; do not replace the full index with an additions-only list.
+3. Preserve existing entries and IDs unless a documented reconciliation requires a change.
+4. Add source provenance and exact pinpoint references.
+5. State what a source proves and what it does not prove.
+6. Update the hypothesis table only when evidence changes the status.
+7. Add a dated change-log entry.
+8. Commit changes to this file only.
+9. Verify the repository still contains exactly one tracked file: `MASTER_INVESTIGATION_INDEX.md`.
+10. Never claim a search, source review, archive retrieval, validation, or commit that has not actually occurred.
