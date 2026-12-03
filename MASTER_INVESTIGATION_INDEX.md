@@ -1740,6 +1740,41 @@ The following source references were present in prior working conversation conte
 
 ---
 
+
+### 13.23 Griffiths family chronology: 1916 household address and 1934 medical-register entry (3 December 2026)
+
+**A further contemporary address association:** The AIF Project record for Sergeant John Pargiter / Pargeter Griffiths (service no. 2596) records his parents as John and Margaret Griffiths of **86 Normanby Road, Kew**. The record gives his enlistment in 1915 and death in 1916. The Commonwealth War Graves information reproduced in the related record identifies his parents more fully as John Moon(e) Griffiths and Margaret Wightman Griffiths at the same address. Kew Historical Society's 2017 family-history article independently identifies John [Jack] Parqueter Griffiths (1893–1916) as the eldest child of John Moore Griffiths and Margaret Wightman Davidson, and describes his wartime service and death. Variant spellings (Pargiter, Pargeter, Parqueter) must be preserved as source-specific forms, not silently normalised. Taken together, these records strongly support the Griffiths family household association with 86 Normanby Road during the 1915–1916 period; they do not establish title ownership.
+
+**1934 medical-register lead:** The *Victoria Government Gazette* of 31 January 1934 lists a medical practitioner, **Norman James Griffiths**, registration no. 3952 (registered 7 May 1925), at **86 Normanby Road, East Kew**. Kew Historical Society's 2017 family-history article identifies a Norman James Griffiths (c.1901–1967) as a son of John Moore Griffiths and Margaret Wightman Davidson, describes him as a missionary medical doctor, and says he later settled in Balwyn and worked as a medical practitioner. A 1967 *Victoria Government Gazette* probate notice names Norman James Griffiths, medical practitioner, late of 94 Doncaster Road, North Balwyn, and states that he died on 6 July 1967. These details form a strong cross-source candidate identity match, but the 1934 register entry and 1967 probate notice have not yet been linked through a primary biographical identifier such as a birth/death registration or medical register continuation. Keep the identity match **STRONGLY SUPPORTED / NOT YET FULLY RECONCILED**, not conclusively proven.
+
+**Critical interpretation boundary:** The 1934 entry documents a registered medical practitioner using the address. It does **not** establish that Goldthorns was a hospital, that a hospital operated there in 1934, or that Norman James Griffiths practised medicine from the house. The entry may simply be a residential/contact address for a member of the Griffiths family. Do not conflate this family member with Dr Howard Whitaker or any later Newhaven personnel.
+
+**Research value:** This provides an additional dated checkpoint between the 1918 Royal Agricultural Society subscriber-list entry for “Griffiths, J.M.” and the later reported institutional history. It strengthens the household chronology but leaves the sale, subdivision, and institutional-use chronology unresolved. It also demonstrates why a medical practitioner's address alone cannot be treated as evidence of a hospital.
+
+**Next actions:**
+1. Retrieve the original 1934 Gazette page and record the full entry, registration number, qualification and address exactly; check adjacent Gazette issues for amendments or address changes.
+2. Reconcile Norman James Griffiths (registration 3952) against the KHS family article, the 1967 probate notice, birth/death registration indexes and any medical-register updates; avoid collecting unnecessary personal information about living relatives.
+3. Retrieve the AIF service dossier for John Pargiter / Pargeter Griffiths and compare its next-of-kin/address fields with the AIF Project and Commonwealth War Graves entries; the dossier may provide an original contemporary address statement.
+4. Use 1916, 1918 and 1934 as separate address checkpoints in the Kew rate-book and directory chronology. Distinguish owner, occupier, family member, subscriber and professional registration address.
+5. Continue the independent title and institutional-registration tests; do not use the 1934 medical entry as a proxy for hospital licensing or operation.
+
+**Evidentiary status:**
+- **FACT:** The AIF Project record associates John Pargiter / Pargeter Griffiths' parents with 86 Normanby Road; the KHS family article identifies John [Jack] as a son of John Moore Griffiths and Margaret Wightman Davidson.
+- **FACT:** The 1934 Gazette lists Norman James Griffiths, medical practitioner, registration no. 3952, at 86 Normanby Road, East Kew.
+- **FACT:** The 1967 Gazette probate notice records a Norman James Griffiths, medical practitioner, late of North Balwyn, deceased 6 July 1967.
+- **STRONGLY SUPPORTED IDENTITY MATCH:** The 1934 medical registrant and the KHS family-history subject / 1967 deceased appear likely to be the same Norman James Griffiths, but a primary identifier-level reconciliation remains outstanding.
+- **NOT ESTABLISHED:** That the 1934 address was a medical consulting address; that Goldthorns was a hospital in 1934; that the entry relates to Newhaven or any later institution; or that these address associations prove title ownership.
+- **NOT YET INSPECTED:** Original Gazette page image in full context; John Pargiter Griffiths' original service dossier; birth/death registration or other primary identity linkage.
+
+### 14.19 Griffiths household and medical-register address evidence (3 December 2026)
+
+- **Victoria Government Gazette, No. 13, 31 January 1934, medical practitioners list:** https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Search-indexed entry: “3952 / May 7, 1925 / Griffiths, Norman James / 86 Normanby road, East Kew, E.4 / M.B., B.S., Melb. 1925.” Contemporary official medical-registration/address evidence. It does not prove a hospital operated at the address or that the registrant practised there.
+- **Victoria Government Gazette, No. 87, 15 November 1967, probate notices:** https://gazette.slv.vic.gov.au/images/1967/V/general/87.pdf . Search-indexed notice for Norman James Griffiths, medical practitioner, late of 94 Doncaster Road, North Balwyn; states death on 6 July 1967 and names executors. Supports a candidate identity match with the KHS family-history subject; linkage still requires primary reconciliation.
+- **Kew Historical Society Newsletter, 2017, “The Griffiths of Kew,” pp.4–5:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Identifies John Moore Griffiths and Margaret Wightman Davidson's children, including John [Jack] and Norman; reports John [Jack]'s 1916 death and Norman James (c.1901–1967) as a missionary medical doctor who later practised in Balwyn. Secondary family-history account; use as an identity lead, not as a substitute for civil or official records.
+- **The AIF Project, University of New South Wales, John Pargiter Griffiths, service no. 2596:** https://aif.adfa.edu.au/showPerson?pid=120135 . Records parents John and Margaret Griffiths at Normanby Road, Kew, and military service/death details. Contemporary service-record-derived biographical entry; the full original dossier remains to be inspected.
+- **Virtual War Memorial Australia, John Pargiter (Jack) Griffiths:** https://vwma.org.au/explore/people/297136 . Gives parents as John Moore Griffiths and Margaret Wightman Davidson; includes further links to service and memorial records. Secondary memorial aggregation, useful for cross-checking spelling and identity.
+- **Royal Agricultural Society of Victoria, *Report of Proceedings for the Year 1918*, printed p.42:** https://www.melbourneroyal.com.au/media/4095/annual-report-of-proceedings-1918-part-1.pdf . Subscriber list entry “Griffiths, J.M. | 86 Normanby-road, Kew”; address association only, not proof of residence or title.
+
 ## 16. Ongoing maintenance protocol
 
 For each update:
