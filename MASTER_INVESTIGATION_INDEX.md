@@ -1133,6 +1133,42 @@ That guide describes possible contents including applications for approvals, ins
 - PROV, “Non-government school building records,” VPRS 8044, 7882 and 10300; identifies health-agency creators VA 695, VA 652 and VA 2695 and possible file contents: https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records
 - PROV, “Researching land and property,” overview of public-building and PWD plan series: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property
 
+### 13.9 Boroondara local-history and MMBW plan trail — Goldthorns chronology and parcel reconstruction (3 December 2026)
+
+**New council research route:** The City of Boroondara's official “Research your local history” page specifically directs researchers to:
+- Kew Library's local-history collection for Kew and Kew East;
+- PROV holdings including Council rate books, MMBW field books, land records, and wills/probate of property occupants;
+- Department of Transport and Planning for titles, property data, valuations, land surveying and place names;
+- State Library of Victoria for parish maps, architectural plans, auction plans/notices, early newspapers and photographs.
+
+This provides a council-endorsed, multi-archive research plan for reconstructing the Goldthorns parcel and testing the reported later institutional use. It is a catalogue/access guide, not evidence of any particular Newhaven record.
+
+**Heritage-study holdings:** Boroondara's official “Completed heritage studies” page makes the *City of Kew Urban Conservation Study* (1988) available in three volumes (Volume 1; Volume 2 Parts 1–4; Volume 3), alongside later Kew studies. The Victorian Heritage Database identifies Goldthorns at 86 Normanby Road as HO102 and references the 1988 Kew Urban Conservation Study. Obtain and inspect the full relevant citation and its source notes, rather than relying only on the summary heritage-database entry.
+
+**Specific historic plan lead:** A searchable copy of the City of Boroondara's 24 November 2014 Urban Planning Special Committee agenda/report for Amendment C208, reproduced on a third-party document-hosting site, states that John Griffiths and Margaret Wightman nee Davidson moved into Goldthorns at 86 Normanby Road in **1891** and cites **MMBW Detail Plan No. 2406**. It also states that Goldthorns was altered in **1895** by architects Wilkinson & Permewan, citing *Australian Building and Construction News*, 26 January 1895, p. ii, as cited in the Melbourne Mansions Database. The report cites Dorothy Rogers, *A History of Kew* (1973), p.177, and Pru Sanderson's 1988 Kew Urban Conservation Study. The accessible copy is a third-party reproduction, not the Council's original hosted file; treat its transcription and bibliographic trail as a strong retrieval lead pending comparison with the official Council agenda/minutes and the cited primary materials.
+
+**Why this matters:** MMBW Detail Plan No. 2406 is a precise map identifier that can be requested from PROV/MMBW map holdings and compared with the Kew Historical Society's 1925 Goldthorns Hill Estate subdivision plan (2016.0347.1), the 1931 executor's auction flyer (2017.0447), historic parish/cadastral plans and modern title boundaries. This may establish the original mansion footprint, adjoining land, access/road boundaries and the lots created by subdivision. It does not by itself prove the later hospital occupied the current 86 Normanby Road parcel.
+
+**Priority retrieval tasks:**
+1. Download and inspect Boroondara's *City of Kew Urban Conservation Study* (1988), all three volumes, particularly the Goldthorns/86 Normanby Road citation, references, maps, grading and any building chronology.
+2. Request from Kew Library the full local-history subject files for Goldthorns, Griffiths, Normanby Road and the surrounding estate; ask specifically for any copies of MMBW Detail Plan 2406, parish plans, valuation extracts, directories and historic photographs.
+3. Ask PROV to identify and provide MMBW Detail Plan No. 2406 and any related field-book references. Confirm the exact map title, date, scale, plan sheet boundaries and whether it shows the original Goldthorns allotment or a wider area.
+4. Search relevant PROV council rate books, valuation records and MMBW field books using historic owner/occupier names and the parcel description, not just the modern street number.
+5. Search the SLV catalogue for the 1925 Goldthorns Hill Estate subdivision plan, the 1931 executor's auction flyer and any related auction notices, and obtain full-resolution images including annotations, reverse sides and enclosures.
+6. Obtain the official City of Boroondara Amendment C208 agenda/report and compare it with the third-party reproduction. Verify the exact wording and cited page references for the 1891 move, MMBW plan 2406 and 1895 alterations.
+7. Trace the 1895 architectural alteration reference to the original *Australian Building and Construction News* issue (26 January 1895, p. ii) and independently verify the architect attribution; do not infer that the named architects designed the original mansion.
+8. Only after parcel reconstruction, overlay the 1950s subdivision and later title transfers to test whether the premises identified in Newhaven sources are the same parcel, part of the former estate, or an adjoining property.
+
+**Evidentiary status:** **FACT** — Boroondara's current research guide identifies the local collections and record classes above; its completed-studies page lists the three-volume 1988 Kew study; the Victorian Heritage Database identifies Goldthorns at 86 Normanby Road as HO102. **STRONGLY SUPPORTED / REPORTED** — the 2014 C208 agenda/report reproduction states the 1891 Griffiths occupancy and cites MMBW Detail Plan 2406 and an 1895 alteration. **INVESTIGATIVE LEAD** — retrieve and authenticate the original MMBW plan, official C208 report, Kew study and underlying 1895 newspaper notice. **UNVERIFIED** — the original plan's exact contents and whether the later Newhaven facility footprint coincides with the present 86 Normanby Road title parcel.
+
+**Durable sources:**
+- City of Boroondara, “Research your local history”: https://www.boroondara.vic.gov.au/your-council/history-and-demographics/local-history/research-your-local-history
+- City of Boroondara, “Completed heritage studies,” including *City of Kew Urban Conservation Study* (1988), Volumes 1–3: https://www.boroondara.vic.gov.au/services/planning-and-building/heritage/heritage-studies-and-assessments/completed-heritage-studies
+- Victorian Heritage Database, “Goldthorns,” 86 Normanby Road, Kew, HO102, Place ID 22301: https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- City of Boroondara, Amendment C208, Urban Planning Special Committee agenda/report, 24 November 2014 — accessible reproduction, third-party host, pp. 47 and references: https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
+- Kew Historical Society catalogue, “Subdivision Plan, Goldthorns Hill Estate,” 2016.0347.1: https://victoriacollections.net.au/items/59183d7ed0ce8b0d30a8c574
+- Kew Historical Society catalogue, “Goldthorns” subject file, 2017.0447: https://victoriacollections.net.au/items/5bfe611421ea6b03b41c4bc5
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1185,7 +1221,18 @@ The following source references were present in prior working conversation conte
 - **Public Record Office Victoria:** “Public building files and plans,” VPRS 7882, 8044 and 8050. Explicitly includes privately-owned hospitals, describes Department of Health and predecessor-agency records from the 1920s to 1988, typical contents and box-level search method. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
 - **Public Record Office Victoria:** “Non-government school building records,” VPRS 8044, 7882 and 10300. Identifies the health-agency creators VA 695, VA 652 and VA 2695 and possible records including approvals, inspections, plans, specifications and renewal notices. Used here for agency provenance and record-type context; the public-building guide is the direct private-hospital source. https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records
 
+### 14.5 Boroondara local-history and MMBW source additions — 3 December 2026
+
+- **City of Boroondara:** “Research your local history.” Identifies Kew Library local-history holdings and points researchers to PROV Council rate books, MMBW field books, land records and probate; DTP title/valuation/survey records; and SLV maps, auction plans, newspapers and photographs. https://www.boroondara.vic.gov.au/your-council/history-and-demographics/local-history/research-your-local-history
+- **City of Boroondara:** “Completed heritage studies.” Lists the *City of Kew Urban Conservation Study* (1988), Volumes 1–3, available online. https://www.boroondara.vic.gov.au/services/planning-and-building/heritage/heritage-studies-and-assessments/completed-heritage-studies
+- **Victorian Heritage Database:** “Goldthorns,” 86 Normanby Road, Kew, Place ID 22301, HO102; identifies the house as originally named Goldthorns and cites the 1988 Kew Urban Conservation Study. https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
+- **City of Boroondara, Amendment C208, Urban Planning Special Committee agenda/report, 24 November 2014:** searchable third-party reproduction; reports 1891 Griffiths occupancy at Goldthorns, cites MMBW Detail Plan No. 2406 and 1895 alterations by Wilkinson & Permewan. Original Council-hosted copy and cited primary materials remain to be obtained. https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208--
+
 ## 15. Change log
+
+- **3 December 2026:** Added Boroondara's official local-history research pathways and online three-volume 1988 Kew Urban Conservation Study. Added the Amendment C208 reproduced report's specific Goldthorns chronology (Griffiths occupancy from 1891, MMBW Detail Plan 2406, 1895 alterations), clearly marked as a third-party copy awaiting authentication. Added targeted retrieval actions across Kew Library, PROV MMBW/rate records, SLV auction plans and the original Council report.
+
+
 
 - **3 December 2026:** Added a direct PROV public-building file route for privately-owned hospitals: VPRS 7882, 8044 and 8050. Recorded the 1920s–1988 coverage, likely file contents, box-level search method and health-agency provenance (VA 695, VA 652, VA 2695). Distinguished this series from VPRS 5344 public-hospital plans and the conditional PWD/BSA plan series. No Newhaven file has yet been located.
 
