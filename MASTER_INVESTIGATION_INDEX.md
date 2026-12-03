@@ -2870,3 +2870,51 @@ It also summarises the institutional model, including the later development of t
 - **Victoria Government Gazette, 15 November 1967**, estate notice, printed p.3499: https://gazette.slv.vic.gov.au/images/1967/V/general/87.pdf . Norman James Griffiths, medical practitioner, died 6 July 1967; late address 94 Doncaster Road, North Balwyn.
 
 - 2026-12-03: Added §13.47 / §14.43. Upgraded Norman James Griffiths' parentage from unresolved to strongly supported on the basis of an explicit ADEB child list and corroborating KHS family history. Flagged the Bolivia/Egypt versus Bolivia/Iran missionary-location discrepancy and retained the strict limit on what the 1934 Goldthorns address proves.
+
+
+### 13.48 Contemporary missionary report (1926): Norman Griffiths assisted at Belbeis, Egypt, before departure for Bolivia; family clues corroborate Griffiths identity
+
+**Contemporary source located:** *Blessed Be Egypt: A Challenge to Faith for the Mohammedan World*, Vol. XXVI, No.104, January 1926, quarterly paper of the Nile Mission Press, contains a report under the section “Blessed be Egypt” (printed p.58–59; digitised PDF page containing the passage). It states that during the previous year Dr Norman Griffiths had helped the mission during a period of need caused by Dr Stanley's enforced absence, and that he was then “on his way to Bolivia as a medical missionary.” The same passage says the Belbeis dispensary building had been given in memory of Dr Griffiths' brother, killed in France, and describes his father and mother as old and valued friends of the mission in Victoria, Australia.
+
+**What the source establishes:** a contemporary missionary publication records a doctor named Norman Griffiths providing medical assistance in the Nile Mission Press's Egyptian mission context in 1925, and records his intended departure for Bolivia by the time the January 1926 issue was prepared. It also independently links the doctor to Australian parents known to the mission and to a brother killed in France. This is substantially stronger than the later biographical summaries for the Egypt-to-Bolivia sequence.
+
+**Family cross-check:** Kew Historical Society Newsletter No.120 (September 2017) identifies John Moore Griffiths and Margaret Wightman Davidson's son Norman James (c.1901–1967) as a missionary medical doctor, and separately identifies the eldest son John [Jack] Parqueter Griffiths (1893–1916) as killed in France during the First World War. The 1926 report's combination of “Dr Norman Griffiths”, Australian parents known to the mission, and a brother killed in France is strongly consistent with this family. ADEB explicitly lists Norman among John Moore and Margaret's seven children and independently describes Dr Norman as missionary in Bolivia and Egypt. Taken together, the contemporary report plus ADEB and KHS provide strong independent triangulation that the 1926 Dr Norman Griffiths is Norman James Griffiths of the Goldthorns family. The report does not name his parents or deceased brother, so it is not a stand-alone parentage certificate.
+
+**Mission geography chronology — revised:**
+- **Egypt / Belbeis (reported contemporaneously):** during 1925, Dr Norman Griffiths assisted at the Belbeis dispensary during Dr Stanley's absence.
+- **Bolivia (reported contemporaneously):** by January 1926, Dr Griffiths was on his way to Bolivia as a medical missionary.
+- **Bolivia departure (later local-history detail):** KHS says Norman James and Muriel Lizzie Nelson were farewelled by St Hilary's (Kew) Missionary Service League on 8 March 1927 before leaving for Bolivia. The apparent date difference requires checking: the 1926 publication may describe his planned/initial departure or another stage; the exact 1927 farewell may concern a later formal departure, a different travel leg, or a discrepancy in one source. Do not force these into a single departure date.
+- **Iran (later secondary report):** KHS says the couple were later relocated to Iran and Norman worked there. This is compatible with the earlier Egypt/Bolivia evidence but still needs a contemporary Iran posting record.
+- **Egypt in ADEB:** ADEB's short biography says Dr Norman Griffiths was a missionary in Bolivia and Egypt. The 1926 source provides specific contemporary support for the Egypt and Bolivia elements, though its wording describes temporary help in Egypt and onward travel to Bolivia rather than a complete service chronology.
+
+**Caution on source identity:** the 1926 publication calls him “Dr Norman Griffiths” without the middle name James. Identification with Norman James Griffiths is **STRONGLY SUPPORTED**, not absolute on that source alone. The matching family clues, profession, mission route and later records support the match.
+
+**Revised evidentiary status:**
+- **FACT (contemporary publication content):** January 1926 *Blessed Be Egypt* reports that Dr Norman Griffiths helped the mission at Belbeis during Dr Stanley's absence in the preceding year and was on his way to Bolivia as a medical missionary.
+- **FACT (contemporary publication content):** the same report says the Belbeis dispensary building was given in memory of Dr Griffiths' brother, killed in France, and that his parents were long-standing friends of the mission in Victoria, Australia.
+- **STRONGLY SUPPORTED:** this Dr Norman Griffiths is Norman James Griffiths, son of John Moore and Margaret Griffiths, when the contemporary report is cross-read with ADEB and KHS family history; the 1926 source itself does not supply the full name or parentage.
+- **STRONGLY SUPPORTED:** Norman's missionary career included service/help in Egypt before a planned Bolivia posting by early 1926.
+- **REPORTED (secondary):** a later move to Iran, as stated by KHS; primary confirmation not yet located.
+- **NOT ESTABLISHED:** the exact chronology behind the January 1926 “on his way to Bolivia” statement and KHS's 8 March 1927 farewell/departure account; exact arrival/departure dates; length and precise duties of his Belbeis service; whether he was formally employed by Nile Mission Press, another society, or was temporarily seconded; Iran posting dates.
+- **NOT ESTABLISHED:** any relationship between Norman's missionary/medical career and medical activity at Goldthorns. The 1934 medical-register address remains only a registered address.
+
+**Next tests:**
+1. Search 1925–1928 missionary periodicals and annual reports for “Norman Griffiths”, “Dr Norman Griffiths”, “Muriel Griffiths” and Belbeis/Bolivia; determine whether the 1926 report was describing temporary relief service or a formal posting.
+2. Search 1927 St Hilary's parish notices/minutes or Missionary Service League records for the 8 March farewell, and identify the exact departure/travel date it commemorated.
+3. Search 1928–1940 mission annual reports for Norman and Muriel Griffiths in Bolivia and Iran; distinguish mission society, station and role.
+4. Compare the 1926 report's brother-killed-in-France clue with KHS's identification of Jack Parqueter Griffiths (1893–1916), but seek a contemporary memorial or mission donation record naming the brother before treating that identification as conclusively proved.
+5. Keep the missionary evidence separate from the question of why Norman's 1934 medical register gave 86 Normanby Road.
+
+**Sources:**
+- *Blessed Be Egypt: A Challenge to Faith for the Mohammedan World*, Vol. XXVI, No.104, January 1926, Nile Mission Press, printed p.58–59: https://cafis.org/files/BBE-26-combined%201926.pdf#page=60 . Contemporary report of Dr Norman Griffiths' help at Belbeis, the brother killed in France, parents' Victoria connection, and planned Bolivia medical-mission posting.
+- Darrell Paproth, “GRIFFITHS, John Moore (1855–1943),” *Australian Dictionary of Evangelical Biography*: https://sites.google.com/view/australian-dictionary-of-evang/g/griffiths-john-moore-1855-1943 . Explicitly lists Norman among the seven children of John Moore and Margaret and describes Dr Norman as missionary in Bolivia and Egypt.
+- Suzanne McWha, “The Griffiths of Kew: tea retailers and philanthropists,” *Kew Historical Society Newsletter*, No.120, September 2017, pp.4–5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Identifies Norman James (c.1901–1967), his missionary work in Bolivia and Iran, the 8 March 1927 St Hilary's farewell, and eldest son Jack's death in France in 1916.
+- *Victoria Government Gazette*, 31 January 1934, “Register of Medical Practitioners for 1934,” printed p.268: https://gazette.slv.vic.gov.au/images/1934/V/general/13.pdf . Norman James Griffiths, certificate 3952, registered 7 May 1925, address 86 Normanby Road, East Kew.
+
+### 14.44 Contemporary missionary source: Dr Norman Griffiths, Belbeis/Egypt and Bolivia, 1925–1926
+
+- **Blessed Be Egypt**, Vol. XXVI, No.104, January 1926, Nile Mission Press, printed pp.58–59: https://cafis.org/files/BBE-26-combined%201926.pdf#page=60 . Reports Dr Norman Griffiths' medical help at Belbeis during Dr Stanley's absence in 1925, says he was on his way to Bolivia as a medical missionary, refers to a brother killed in France and to parents who were valued friends of the mission in Victoria. Contemporary primary publication; does not give his middle name or parents' names.
+- **Kew Historical Society Newsletter No.120**, Suzanne McWha, September 2017, pp.4–5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Identifies Norman James as missionary doctor and reports Bolivia/Iran work; separately identifies Jack Parqueter Griffiths as killed in France in 1916. Secondary source used for cross-check only.
+- **Australian Dictionary of Evangelical Biography**, Darrell Paproth, “John Moore Griffiths”: https://sites.google.com/view/australian-dictionary-of-evang/g/griffiths-john-moore-1855-1943 . Explicit parentage and Bolivia/Egypt summary; secondary biographical source.
+
+- 2026-12-03: Added §13.48 / §14.44 for the January 1926 contemporary missionary report. Strengthened the Egypt-to-Bolivia chronology and family cross-check; retained uncertainty over the 1926 versus 1927 Bolivia departure dates and the later Iran posting.
