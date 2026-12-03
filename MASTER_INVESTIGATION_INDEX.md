@@ -1096,6 +1096,43 @@ These agency identifiers are direct search targets for the register books and pr
 - PROV, “Public Works Department plans,” VPRS 3686, 3687, 3821, 11519 and 5344: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-works-department-plans
 - PROV, “Researching land and property,” including public building files/plans and PWD plans: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property
 
+### 13.8 Public-building files — direct non-government hospital records route (3 December 2026)
+
+**High-priority direct archive route:** PROV's dedicated “Public building files and plans” guide explicitly identifies **privately-owned hospitals** as a class of public building and lists **VPRS 7882, VPRS 8044 and VPRS 8050**. This is distinct from VPRS 5344, which is a public-hospital building-plan series.
+
+PROV explains that the Department of Health and predecessor agencies created and maintained files/plans on publicly accessible non-government buildings. The records were kept from the 1920s to 1988 and primarily document compliance with health and safety requirements, including approvals for construction and major changes. PROV says the records may contain:
+- building name and address;
+- building plans;
+- correspondence about inspections and compliance approvals.
+
+The guide says these records are arranged in boxes containing references to multiple buildings, so a catalogue search may not expose a distinct item for each facility. It instructs researchers to search by building name, location and type, then order the relevant box and browse for the file. Therefore, a no-hit search for “Newhaven” is not enough to rule out a file in a box indexed under another building, street or suburb.
+
+**Agency provenance:** PROV's companion “Non-government school building records” guide identifies the health agencies that created the broader building-safety records:
+- VA 695 — Department of Health I (1944–1978);
+- VA 652 — Health Commission of Victoria (1978–1985);
+- VA 2695 — Department of Health II / Health Department Victoria (1985–1988).
+
+That guide describes possible contents including applications for approvals, inspection reports, registration notifications, plans, working drawings, computations, specifications and renewal notices. Although the guide's landing page is framed around non-government schools, it identifies the same health-agency creators and record classes; for Newhaven, the more directly applicable source is PROV's dedicated public-building guide, which expressly includes privately-owned hospitals.
+
+**Why this matters for Newhaven:** If the Kew premises operated as a privately-owned hospital during the period covered, these files may provide an official building name/address, approved works, inspection correspondence and regulatory chronology. This could independently test the Goldthorns → reported Wodonga Hospital → Newhaven sequence and may identify the proprietor or operator in correspondence. It does not establish that a Newhaven file exists or that the building was included in the series.
+
+**Search plan:**
+1. Search the PROV catalogue and index using **Newhaven**, **Newhaven Private Hospital**, **Newhaven Private Psychiatric Hospital**, **Wodonga Hospital**, **Goldthorns**, **86 Normanby Road**, **Normanby Road**, **Kew**, and any historic parcel/lot description established by title research.
+2. Ask PROV to search VPRS 7882, 8044 and 8050 across VA 695, VA 652 and VA 2695, including box-level references and alternate building/address descriptions.
+3. Request relevant boxes where the catalogue identifies a multi-building container, then inspect the complete box index and all Newhaven/Normanby Road/Kew entries rather than relying on the online item title alone.
+4. Capture the record creator, file title, box/unit, item number, dates, document count, plan references and all linked correspondence. Distinguish an inspection/approval file from a private-hospital registration register or clinical file.
+5. Cross-check any building plan or inspection reference against Kew/Boroondara municipal files and the Health Act 1958 ss 182/388 route for approved plans and municipal copies.
+6. Record exact search terms and negative results. Do not treat a catalogue search miss as evidence that no file exists.
+
+**Correction / refinement:** This series is more directly relevant to a privately-owned Newhaven hospital than VPRS 5344. VPRS 5344 is described as a public-hospital building-plan series; its own description lists private hospitals under the Health Act among institutions exempt from the Hospitals and Charities Acts. Keep VPRS 5344 as a separate, qualified public-hospital lead, not the default Newhaven plan series. VPRS 3686/3821 remain conditional PWD/BSA plan leads only if the building was designed or works undertaken by those agencies.
+
+**Current evidentiary status:** **FACT** — PROV's current guide lists privately-owned hospitals as public buildings and identifies VPRS 7882, 8044 and 8050 as the relevant series; it describes the likely file contents and date coverage. **INVESTIGATIVE LEAD** — one or more files may document Newhaven or the Kew premises. **UNVERIFIED** — whether any box/file contains Newhaven, Goldthorns or 86 Normanby Road. No matching file has yet been located in this research pass.
+
+**Durable sources:**
+- PROV, “Public building files and plans,” VPRS 7882, 8044 and 8050; explicitly includes privately-owned hospitals and describes record contents, period and box-level search method: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- PROV, “Non-government school building records,” VPRS 8044, 7882 and 10300; identifies health-agency creators VA 695, VA 652 and VA 2695 and possible file contents: https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records
+- PROV, “Researching land and property,” overview of public-building and PWD plan series: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1143,7 +1180,16 @@ The following source references were present in prior working conversation conte
 - **PROV:** “Public building files and plans,” identifying privately-operated hospitals among the building types represented. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
 - **PROV:** “Public Works Department plans,” record series VPRS 3686, 3687, 3821, 11519 and 5344. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-works-department-plans
 
+### 14.4 Public-building file source added 3 December 2026
+
+- **Public Record Office Victoria:** “Public building files and plans,” VPRS 7882, 8044 and 8050. Explicitly includes privately-owned hospitals, describes Department of Health and predecessor-agency records from the 1920s to 1988, typical contents and box-level search method. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- **Public Record Office Victoria:** “Non-government school building records,” VPRS 8044, 7882 and 10300. Identifies the health-agency creators VA 695, VA 652 and VA 2695 and possible records including approvals, inspections, plans, specifications and renewal notices. Used here for agency provenance and record-type context; the public-building guide is the direct private-hospital source. https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records
+
 ## 15. Change log
+
+- **3 December 2026:** Added a direct PROV public-building file route for privately-owned hospitals: VPRS 7882, 8044 and 8050. Recorded the 1920s–1988 coverage, likely file contents, box-level search method and health-agency provenance (VA 695, VA 652, VA 2695). Distinguished this series from VPRS 5344 public-hospital plans and the conditional PWD/BSA plan series. No Newhaven file has yet been located.
+
+
 
 - **3 December 2026:** Added a pre-1989 private-hospital statutory and archive pathway. Verified Health Act 1958 ss 179, 182, 368, 371 and 388: private-hospital registration, annual renewal, Commission register books, building-plan approvals and municipal copies. Added Health Services Act 1988 s 160 transitional registration for qualifying legacy hospitals/nursing homes. Refined VPRS 5344: its description is for public-hospital building plans and explicitly treats private hospitals under the Health Act as exempt; retained VPRS 3686/3821 only as conditional PWD/BSA leads. Added VA 695, VA 652 and VA 2695 as health-regulator agency search targets. No Newhaven register entry or building plan has been located.
 
