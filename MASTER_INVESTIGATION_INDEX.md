@@ -2435,3 +2435,51 @@ Ask KHS to inspect the “Kew, City of – Management, 1958” subject file for 
 - **PROV, “Valuation registers (1930–1979),” VPRS 8040:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers . Separate state valuation series; address and locality required; browse street groupings. Not a substitute for municipal rate records.
 
 - 2026-12-03: Added §13.37 / §14.33 correcting the assumption of a continuous City of Kew rate-book series, documenting the book-to-card-to-automated format transition, Boroondara's former-Kew research guidance, and KHS municipal archive provenance.
+
+
+### 13.38 KHS Buildings (Kew) file, Willsmere/Kew Mental Hospital identity chronology, Kewriosity and municipal directory leads (3 December 2026)
+
+**Directly relevant KHS building-history file located:** Victorian Collections item 2017.0346, “Buildings (Kew), 1964–”, is a Kew Historical Society subject file containing correspondence, newspaper clippings, research and correspondence with/from the Society. Its catalogue description explicitly lists “Kew Mental Hospital” among the subjects covered by brief undated research notes, alongside other Kew buildings. The file's earliest item is a 1964 letter concerning Ellesmore, 80 Princess Street; that date does not date every note in the file. The catalogue does not mention Newhaven or 86 Normanby Road. Inspect the Kew Mental Hospital notes and any cross-references only at an institutional/history level; do not seek or reproduce identifiable patient information.
+
+**Institution-name clarification:** KHS catalogue entries for the former Willsmere/Kew Mental Hospital state the former Kew Lunatic Asylum began in 1856 and opened in 1872, with successive names: Kew Lunatic Asylum (1872–1956), Kew Mental Hospital (1956–1960s), Willsmere Mental Hospital (c.1960s–1982), and Willsmere Unit (1982–1989). This is the large former asylum institution at Willsmere. It is distinct from the separate Goldthorns/Newhaven property and must not be conflated with it merely because both are described as psychiatric institutions in Kew. The chronology is a KHS catalogue summary; verify precise administrative transition dates against official departmental records before treating them as legally exact.
+
+**KHS municipal periodical collection:** The Kewriosity Sheet (1979–1983) and successor City of Kew publication Kewriosity (1983–1994) are described as council/community publications intended to communicate local deliberations, decisions and community information. Individual issue catalogue records include searchable contents summaries. This creates a public, non-clinical route to check council planning, local heritage, community facility, property and municipal decisions. Search results for Normanby Road can produce unrelated references (for example, a Uniting Church preschool group); a street-name hit alone is not a Goldthorns/Newhaven connection.
+
+**KHS City of Kew community directories:** Item 2017.518 is a City of Kew subject file with provenance City of Kew, dated 1958–1994. Its catalogue has no content description. It is a lead to inspect for public community-directory editions and municipal context, not evidence of any named institution or person.
+
+**KHS City of Kew electoral rolls:** Item 2017.0409, dated 1971–1993, describes original City of Kew ward electoral rolls and Victorian electoral rolls for Kew/Kew North subdivisions. This is an archival lead about ward boundaries and municipal electoral administration. Do not use this project to extract, publish or infer private details about individual electors or residents; use published aggregate/ward-level context only if relevant.
+
+**Correction to prior catalogue reference:** The KHS “Kew, City of – Management, 1958” file is item 2017.0519 (Victorian Collections URL ending 5c1649c521eb020ab485f108). It is not item 2017.0367. Item 2017.0367 is a different “Kew, City of – Municipal Collection” subject file. Preserve this distinction in future citations.
+
+**Privacy and scope boundary:** KHS describes other collections relating to the former Kew Mental Hospital and Children's Cottages, including personal papers and registers involving staff/patients. These are not required to test the Goldthorns/Newhaven property chronology. Do not pursue, expose, index, or reproduce identifiable patient/medical information. Keep the research on public institutional history, governance, building/property records and published council material.
+
+**Next verification steps:**
+1. Request KHS inspection of item 2017.0346 for the exact Kew Mental Hospital note references and source citations; report only institutional-level facts.
+2. Browse Kewriosity Sheet/Kewriosity issues 1979–1994 using content summaries and full issue text for public council/property/heritage references to Goldthorns, 86 Normanby Road, Normanby Road, Argyle Road, former hospital properties and municipal planning. Manually reject unrelated Normanby Road references.
+3. Inspect item 2017.518 for community-directory publication titles/years and municipal context; do not extract personal contact details.
+4. Confirm the Willsmere naming chronology from official records and maintain a separate institution identity table for Willsmere/Kew Mental Hospital versus Newhaven.
+5. Correct all future references to the City of Kew Management file to item 2017.0519; retain 2017.0367 only for the separate Municipal Collection file.
+
+**Evidentiary status:**
+- **FACT (KHS catalogue):** item 2017.0346 Buildings (Kew) lists Kew Mental Hospital among its research-note subjects; content not inspected.
+- **FACT (KHS catalogue summary):** former Kew Asylum/Willsmere naming chronology is given as 1872–1989 across four names; official administrative dates still require confirmation.
+- **FACT (KHS catalogue):** Kewriosity Sheet/Kewriosity are council/community publications covering 1979–1994; individual issues have content summaries.
+- **FACT (KHS catalogue):** item 2017.518 is a City of Kew community-directories subject file dated 1958–1994, with no content description.
+- **FACT (KHS catalogue):** item 2017.0409 describes City of Kew electoral rolls for selected wards/years 1971–1993; no individual elector data used.
+- **CORRECTION:** “Kew, City of – Management, 1958” is item 2017.0519; item 2017.0367 is a different municipal collection file.
+- **NOT YET INSPECTED:** Buildings (Kew) file, relevant Kewriosity issues, Community Directories file and official records verifying exact Willsmere naming dates.
+- **NOT ESTABLISHED:** any link between the former Willsmere/Kew Mental Hospital and Goldthorns/Newhaven; any Newhaven reference within the Buildings file or council periodicals.
+
+### 14.34 KHS Buildings (Kew), Willsmere identity chronology, Kewriosity and municipal directories (3 December 2026)
+
+- **Kew Historical Society, “Buildings (Kew), 1964,” Victorian Collections item 2017.0346:** https://victoriancollections.net.au/items/5bd572fa21eb3706745dcd18 . Catalogue lists Kew Mental Hospital among subjects in undated research notes; file contents not inspected.
+- **Kew Historical Society, “Former Willsmere (Kew) Mental Hospital,” Victorian Collections:** https://victoriancollections.net.au/items/6057eb9e19438d304c0fbfef . Catalogue gives historical naming chronology: Kew Lunatic Asylum (1872–1956), Kew Mental Hospital (1956–1960s), Willsmere Mental Hospital (c.1960s–1982), Willsmere Unit (1982–1989); KHS summary, to be checked against official records.
+- **Kew Historical Society, “Kew Council Minute Books 1–29, 1861–1946,” Victorian Collections item 1988.0023:** https://victoriancollections.net.au/items/5be181e621ea6b0424bf99c5 . Microfiche copies donated by City of Kew in 1988.
+- **Kew Historical Society, “Kew, City of – Community Directories, 1958,” item 2017.518:** https://victoriancollections.net.au/items/5c16494221eb020ab48586b8 . City of Kew provenance, 1958–1994; catalogue content N/A.
+- **Kew Historical Society, “Electoral Rolls (Kew), 1958,” item 2017.0409:** https://victoriancollections.net.au/items/5be8e74021ea6a167425348c . Describes selected City of Kew ward and Kew/Kew North electoral rolls from 1971–1993. Do not extract or publish individual elector details.
+- **Kew Historical Society, “Kew, City of – Management, 1958,” item 2017.0519:** https://victoriancollections.net.au/items/5c1649c521eb020ab485f108 . Catalogue describes council documents from 1913–1992; corrected identifier.
+- **Kew Historical Society, “Kew, City of – Municipal Collection,” item 2017.0367:** https://victoriancollections.net.au/items/5bd6af9821ea670cf866d98b . Separate subject file; do not conflate with item 2017.0519.
+- **Kew Historical Society, “Kewriosity Sheet,” 1979–1983, Victorian Collections:** https://victoriancollections.net.au/items/641e90980261555b3c6607cb . Describes predecessor publication and successor Kewriosity (1983–1994); issue summaries can be searched for municipal decisions.
+- **Kew Historical Society, December 2019 newsletter, “A Place of Deposit”:** https://victoriancollections.net.au/media/collectors/550653872162f11fb04854aa/items/5fd2f83efe1cda0ec8428683/item-media/5fd2f88efe1cda0ec842885b/original.pdf#page=2 . Describes former City of Kew council records and separate collections associated with Kew Mental Hospital and Children's Cottages. This index does not pursue personal medical records.
+
+- 2026-12-03: Added §13.38 / §14.34 documenting KHS Buildings (Kew) item 2017.0346, separate Willsmere naming chronology, Kewriosity and community-directory leads, electoral-roll privacy boundary, and correction of City of Kew Management file identifier to 2017.0519.
