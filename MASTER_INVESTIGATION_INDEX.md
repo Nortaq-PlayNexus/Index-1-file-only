@@ -2185,3 +2185,54 @@ For each update:
 8. Commit changes to this file only.
 9. Verify the repository still contains exactly one tracked file: `MASTER_INVESTIGATION_INDEX.md`.
 10. Never claim a search, source review, archive retrieval, validation, or commit that has not actually occurred.
+
+
+### 13.32 Newhaven ownership-transition claims: Vilimek name variants and reported foundation control (3 December 2026)
+
+**Purpose:** separate the published claims about Newhaven's ownership, management and post-1969 control from the legal facts still requiring primary records. This section does not establish that any individual or organisation committed wrongdoing.
+
+**Published name variants and roles:**
+- A 2026 *Journal of Australian Studies* article by Alison Watts, Eileen Clark and Jennifer Munday describes Newhaven as a small privately run psychiatric hospital owned by **Marion Vilimek**, who worked as head matron. The article's discussion of the Newhaven period cites Megan Lomax's 2017 thesis and Johnston and Jones, *The Family*; it is a scholarly secondary account, not a title or registration record.
+- Carole M. Cusack's 2020 *Nova Religio* article identifies Newhaven's owner as **“Joy (or Marion) Vilimek”**, states that Vilimek died in 1969, and reports that the clinic then passed into the control of a “tax exempt, nonprofit making foundation” with Anne Hamilton-Byrne as joint trustee and executor. Cusack's note attributes this particular statement to Johnston (2015). The foundation's exact legal name, legal form, date of establishment, powers and relationship to the freehold/lease are not supplied in the surfaced passage.
+- Broken Rites' 2019 article uses **Marion Villimek**, gives Newhaven's address as 86 Normanby Road, Kew, describes her as owner and manager, and says Newhaven ceased operating as a hospital in 1992. This is a secondary account and its precise underlying documentary source for each property/management claim needs to be traced.
+- A 2017 Entheogenesis Australia article also uses Marion Vilimek and reports a change in ownership arrangements involving Hamilton-Byrne. It is an interpretive secondary account; its statements about how control changed are investigative leads, not proof of a transfer or trust arrangement.
+
+**Identity resolution:** “Joy”, “Marion”, “Vilimek” and “Villimek” must remain recorded as variants pending primary identity evidence. Do not silently normalise the name or assume that every reference concerns one person. The 2026 article's “Marion Vilimek” and the 2019 Broken Rites “Marion Villimek” are consistent in given name but differ in surname spelling; Cusack explicitly gives Joy/Marion as alternatives. Resolve through probate, marriage/death records where lawfully accessible, electoral rolls, title instruments and contemporaneous hospital records. Do not rely on unsourced genealogy aggregators.
+
+**Ownership/control distinctions:** published statements that a person “owned” or “managed” Newhaven, or that a clinic passed to a foundation's “control”, do not establish:
+1. registered freehold proprietor;
+2. beneficial owner;
+3. lessee or landlord;
+4. holder of a private-hospital registration/licence;
+5. corporate or incorporated association operator;
+6. trustee, executor or administrator;
+7. hospital manager or matron.
+
+These roles must be tested separately. In particular, “clinic passed into the control of a foundation” must not be rewritten as “the foundation acquired the land” unless a title transfer or equivalent instrument proves it.
+
+**High-value primary-record tests:**
+1. Identify the exact probate file and grant for the reported 1969 death, including the deceased's full legal name and any alias/variant. Obtain the will, grant, inventory and estate accounts where accessible.
+2. Establish whether “Joy” and “Marion” are two names for one person, two separate people, or an error introduced by later sources.
+3. Search Victorian land-title instruments for the Goldthorns/86 Normanby Road parcel before and after the reported 1969 transition. Record proprietor, instrument number, date, consideration (if available), mortgage/lease caveats and legal description. A title transfer is not proof of hospital management.
+4. Identify the alleged foundation by exact legal name and form. Search probate references, trust instruments, company/incorporation records, charitable/tax records where public, and contemporaneous notices. Do not infer the foundation's name from the descriptive phrase “tax exempt, nonprofit making foundation”.
+5. Search VPRS 14844 and its related records for private-hospital registration/licence and change-of-control evidence; search VPRS 14836/14837 for correspondence and successor file numbers; search VPRS 7882/8044/8050 for building compliance and plans.
+6. Search council rate books, valuation records, planning/building permits and directories to distinguish owner, occupier and institutional operator.
+7. Verify the claimed 1992 cessation/transition independently through registration cancellation, council use records, business/association records and contemporary reporting.
+
+**Evidentiary status:**
+- **FACT:** the cited secondary publications use the spellings/names and describe the roles as summarised above.
+- **REPORTED:** Newhaven was owned/managed by a person identified variously as Joy or Marion Vilimek/Villimek; the 2020 article reports a 1969 death and subsequent foundation control with Hamilton-Byrne as joint trustee and executor; Broken Rites reports the 86 Normanby Road address and 1992 cessation.
+- **INVESTIGATIVE LEAD:** a foundation may have held or exercised some form of control after the reported 1969 death.
+- **NOT ESTABLISHED:** the person's full legal identity; whether Joy and Marion are the same person; exact spelling; date and cause of any death; the foundation's legal identity; whether it owned land, held a lease, operated the hospital or merely administered an entity; the identity of any co-trustee; title transfer; registration transfer; and the exact 1992 closure/cancellation date.
+- **Caution:** these sources are not three independent primary confirmations. The 2026 article and Cusack draw on earlier published work; Broken Rites is another secondary account. Trace their citations back to the original legal and administrative records before treating the claims as independently corroborated.
+
+### 14.28 Newhaven ownership, Vilimek name variants and reported foundation-control sources (3 December 2026)
+
+- **Alison Watts, Eileen Clark and Jennifer Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* 50, no. 2 (2026), pp. 202–217, DOI: https://doi.org/10.1080/14443058.2026.2655773 .** Published online 13 April 2026. Secondary scholarly account describes Newhaven as a privately run psychiatric hospital owned by Marion Vilimek, who worked as head matron. The Newhaven discussion cites earlier works including Megan Lomax's 2017 thesis and Johnston and Jones. Use for a published identity/role lead, not as proof of registered title or licence.
+- **Carole M. Cusack, “Anne Hamilton-Byrne and the Family: Charisma, Criminality, and Media in the Construction of an Australian ‘Cult’ Leader,” *Nova Religio* 24 (2020), pp. 31–54, DOI: https://doi.org/10.1525/nr.2020.24.1.31 .** Secondary scholarly account refers to Newhaven's owner as “Joy (or Marion) Vilimek”; reports her death in 1969 and says the clinic passed into control of a tax-exempt, nonprofit foundation with Anne Hamilton-Byrne as joint trustee and executor. The cited note attributes the statement to Johnston (2015). Exact foundation name and legal meaning of “control” not supplied in surfaced passage.
+- **Broken Rites Australia, “Broken Rites has researched Ronald Conway, the church's ‘hands-on’ psychologist,” updated 4 December 2019:** https://www.brokenrites.org.au/drupal/node/136 . Secondary account uses Marion Villimek, identifies Newhaven at 86 Normanby Road, Kew, describes her as owner/manager, and reports that Newhaven ceased operating as a hospital in 1992. Underlying primary records for the property, operator and closure claims remain to be located.
+- **Carole M. Cusack, “Anne Hamilton-Byrne and the Family,” *The Journal of CESNUR* 9, no. 1 (2025), pp. 3–15, DOI: https://doi.org/10.26338/TJOC.2025.9.1.1 .** Later discussion repeats the reported foundation-control claim and attributes it to Johnston (2015). It is a further publication by the same scholar, not independent corroboration.
+- **Entheogenesis Australia, “Melbourne’s Forgotten Era: The Dawn of Psychedelic-Assisted Therapy, Research and Hallucinogenic Experimentation,”** https://www.entheogenesis.org/articles-1/melbournes-forgotten-era-the-dawn-of-psychedelic-assisted-therapy-research-and-hallucinogenic-experimentation . Secondary interpretive account uses Marion Vilimek and reports a restructuring of Newhaven ownership to include Hamilton-Byrne and a later foundation/executor arrangement. Treat as a lead only; obtain the original instruments and check the author's cited sources.
+- **Megan Kristine Lomax, “Beyond the aetiology debate: the ‘great LSD scandal’ at Newhaven Private Hospital & the social foundations of mental health legislation in Victoria, Australia” (PhD thesis, 2017).** Referenced by later scholarship as a major source for Newhaven. Its relevant legal/administrative citations should be traced to original files; do not treat later summaries as substitutes for the thesis or underlying records.
+
+- 2026-12-03: Added §13.32 / §14.28 to separate Newhaven's published Vilimek/Villimek identity and reported foundation-control claims from unproven legal ownership, lease, registration and management facts; recorded primary-record tests and source-dependency cautions.
