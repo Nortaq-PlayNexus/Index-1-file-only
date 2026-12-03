@@ -1016,6 +1016,44 @@ The Kew Historical Society's subject-file catalogue also lists “Early Landowne
 - Kew Historical Society, *Newsletter* No. 120, September 2017, “The Griffiths of Kew: tea retailers and philanthropists,” printed p. 5 / PDF p. 5. https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf#page=5
 
 
+### 13.6 Private-hospital regulatory records — permanent register and deregistration route (3 December 2026)
+
+**New primary archival pathway:** Public Record Office Victoria's current retention and disposal authority for statewide health services, **PROS 12/05 VAR 3**, expressly covers the Department's regulation of private hospitals under the *Health Services Act 1988*. It was issued 13 December 2021 and PROV's document-library entry states that it remains current until varied or revoked. This is a government-record pathway, distinct from the private hospital's own clinical or business archive.
+
+**Key record classes:**
+- **Class 4.1.1 — summary register:** The summary record of registered private hospitals under the *Health Services Act 1988* is **permanent** and is to be retained as State Archives. The specified fields include facility number, facility name, address/contact information, registered bed count, responsible Department region and local government authority.
+- **Class 4.1.2 — successful registration applications:** Includes applications and supporting information, assessment notes, registration conditions/variations, notifications of new directors and voluntary cancellation. This class is temporary and is to be destroyed seven years after the registration period concluded. Do not assume the original application survives.
+- **Class 4.1.4 — revocation:** Records of revocation of registration, including investigation, reasons and notification, are permanent State Archives.
+- **Class 4.3.1 — significant complaints:** Complaints that set precedents, cause major policy changes or involve major media attention/public notoriety are permanent.
+- **Class 4.4.1 — significant investigations:** Investigations identifying systemic poor management or non-compliance, leading to policy change or formal intervention, are permanent.
+- **Class 4.4.2 — other investigations:** Investigations not leading to formal intervention are temporary and are to be destroyed seven years after conclusion.
+- **Class 4.1.6 — registration changes:** Notifications of changes such as address or company name/number are temporary and, under this authority, are destroyed six months after verification. The permanent summary register may therefore be more useful for historic name/address snapshots than individual change notices.
+
+**Important scope limitation:** These registration classes relate to the *Health Services Act 1988*. They do not establish that Newhaven was registered under that Act, that it appears in the register, or that any particular record was actually transferred to PROV. They are most directly relevant to testing Newhaven's legal status and registered address during the period the Act applied, potentially including the late period before the reported 1992 nursing-home use. They do not by themselves resolve the facility's earlier late-1960s/1970s regulatory status under predecessor legislation. The reported 1992 change of use and the end date of any private-hospital registration must be treated as separate questions.
+
+**Cross-check with PROV's public guidance:** PROV says it generally does not hold records of non-government/private institutions. That does not rule out Department-created records documenting the State's regulation of private providers. The distinction is between the private institution's own records and the public agency's regulatory records.
+
+**Child-abuse response recordkeeping distinction:** PROS 12/05 VAR 3 carries an express exclusion for records about child sexual abuse incidents/allegations and an agency's prevention, identification or response. PROV directs agencies to use **PROS 19/08** for those organisational-response records, including relevant records created through regulatory or oversight relationships with other agencies. PROS 19/08 has specific exceptions: patient information records are governed by PROS 11/06; Victoria Police criminal investigation records by the Victoria Police RDA; and OPP/court/tribunal records by their respective RDAs. PROS 19/08 also says contextual material such as staff rosters is not automatically covered unless required as part of an investigation or report. This is a recordkeeping route for government-held agency-response records, not evidence that any such Newhaven record exists.
+
+**Next actions — highest priority:**
+1. Ask PROV whether the permanent Class 4.1.1 summary register for private hospitals under the *Health Services Act 1988* has been transferred, its series/agency identifier, date coverage, searchable name/address fields and access conditions.
+2. Ask PROV to search the register for **Newhaven**, **Newhaven Private Hospital**, **Newhaven Private Psychiatric Hospital**, **Wodonga Hospital** (as a distinct Kew lead, not the Wodonga District Hospital), and any candidate address/parcels established by title research.
+3. Ask for any Class 4.1.4 permanent revocation record for a matching facility and any Class 4.3.1 / 4.4.1 permanent complaint/investigation records; request the relevant transfer identifiers and item numbers.
+4. Ask the Department of Health's records-management/FOI area whether the historic register entry exists in its current or transferred holdings and whether the facility was registered under the 1988 Act, under what legal name/address and with what facility number.
+5. Ask whether any older private-hospital registration regime or predecessor register covers the late-1960s/1970s period. Do not assume the 1988 Act register covers the whole Newhaven chronology.
+6. If the request concerns government organisational responses to child sexual abuse allegations, separately identify records potentially governed by PROS 19/08 and its exceptions; do not fold them indiscriminately into the ordinary private-hospital registration request.
+7. Record negative search terms, date ranges, custodial agency, transfer status and any authorised destruction schedule. A negative result in the current online catalogue is not proof that the record never existed.
+
+**Current evidentiary status:** **FACT** — PROS 12/05 VAR 3 prescribes the above retention categories and PROV lists it as current until revoked. **INVESTIGATIVE LEAD** — the Class 4.1.1 register may identify a Newhaven entry and legal address. **UNVERIFIED** — whether Newhaven was registered under the 1988 Act, whether its entry survives in PROV custody, and whether any revocation/complaint/investigation record exists. No Newhaven entry has been located in this research pass.
+
+**Durable sources:**
+- PROV, *Retention and Disposal Authority for Records of Statewide Health Services*, PROS 12/05 VAR 3, issued 13 December 2021, especially pp. 31–39, classes 4.1.1–4.4.2: https://prov.vic.gov.au/sites/default/files/files/documents/1205var3.pdf
+- PROV, “Statewide Health Services — Retention & Disposal Authority: PROS 12/05,” current-until-revoked status: https://prov.vic.gov.au/recordkeeping-government/document-library/pros-1205-statewide-health-services
+- PROV, “Health and welfare,” guidance that PROV generally does not hold records of non-government/private institutions: https://prov.vic.gov.au/explore-collection/explore-topic/health-and-welfare
+- PROV, “Organisational Response to Child Sexual Abuse Incidents and Allegations — PROS 19/08,” scope, exceptions and application guidance: https://prov.vic.gov.au/recordkeeping-government/document-library/pros-1908-organisational-response-child-sexual-abuse
+- PROV, PROS 19/08 PDF, issued 10 July 2019: https://prov.vic.gov.au/sites/default/files/files/documents/1908.pdf
+- Victorian Department of Health, “Private hospitals,” current explanation of private-hospital registration under Part 4 of the *Health Services Act 1988*: https://www.health.vic.gov.au/private-health-service-establishments/private-hospitals
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1048,7 +1086,18 @@ The following source references were present in prior working conversation conte
 - **Parliamentary submission:** R. J. Stove, “Sex Abuse in Victorian Catholicism: The Ronald Conway Connection,” Victorian parliamentary inquiry submission, Newhaven discussion at PDF page 7. The passage repeats a Broken Rites account and is not independent corroboration.
 - **Derivative survivor-account repost:** “Wikifreaks, Pt. 1 ‘Eat.Pray.Leak’,” psychedelicdungeon, 2 September 2010. Retain as a repost/provenance lead only; authenticate against the 1995 memoir.
 
+### 14.2 New government recordkeeping sources added 3 December 2026
+
+- **Public Record Office Victoria:** *Retention and Disposal Authority for Records of Statewide Health Services*, PROS 12/05 VAR 3, issued 13 December 2021. Key private-hospital regulatory classes 4.1.1–4.4.2, including permanent summary-register and revocation records. https://prov.vic.gov.au/sites/default/files/files/documents/1205var3.pdf
+- **Public Record Office Victoria:** “Statewide Health Services — Retention & Disposal Authority: PROS 12/05.” PROV's current document-library entry states the authority remains current until varied or revoked. https://prov.vic.gov.au/recordkeeping-government/document-library/pros-1205-statewide-health-services
+- **Public Record Office Victoria:** “Organisational Response to Child Sexual Abuse Incidents and Allegations — PROS 19/08.” Scope, recordkeeping exceptions and regulatory/oversight relationships. https://prov.vic.gov.au/recordkeeping-government/document-library/pros-1908-organisational-response-child-sexual-abuse
+- **Victorian Department of Health:** “Private hospitals.” Current explanation of registration under Part 4 of the *Health Services Act 1988*. https://www.health.vic.gov.au/private-health-service-establishments/private-hospitals
+
 ## 15. Change log
+
+- **3 December 2026:** Added a primary government-record pathway for Newhaven's late-period institutional identity: PROS 12/05 VAR 3 classes 4.1.1–4.4.2. Distinguished the permanent summary register and permanent revocation/significant investigation records from temporary application, change-notification and routine-investigation records. Added the explicit PROS 19/08 organisational-response route and its exceptions. Clarified that these provisions do not establish Newhaven's registration or cover its entire pre-1988 history; added a targeted PROV/Department enquiry plan and recorded that no Newhaven register entry has yet been located.
+
+
 
 - **3 December 2026:** Opened a name-collision audit for the Kew Historical Society's reported “Wodonga Hospital” phase at Goldthorns. Added the 1954 Gazette evidence that Wodonga Hospital Society became Wodonga District Hospital as a distinct Wodonga-town institution, without assuming it is the same facility as the reported Kew private hospital. Added explicit tests for contemporary directories, private-hospital licensing, newspaper evidence and author/archivist source clarification.\n\n- **3 December 2026:** Expanded the Goldthorns/Newhaven archival programme using Kew Historical Society catalogue records: Aged Care Facilities (Kew) 2017.0295; Buildings (Kew) 2017.0346; Medical practitioners 2017.600; and Kew City Municipal Collection 2017.0367. Added Maps and plans (1838–1998) as a catalogue lead with identifier still to verify. Explicitly distinguished catalogue existence and descriptions from uninspected file contents; added a targeted archivist enquiry schedule.\n\n- **3 December 2026:** Cross-matched the Kew Historical Society's Goldthorns-to-Wodonga Hospital-to-Newhaven chronology with the Victorian Heritage Database Place ID 22301 and Boroondara Amendment C208. Upgraded 86 Normanby Road from an uncorroborated address lead to STRONGLY SUPPORTED as the Newhaven site address, while retaining primary title, parcel and building-file verification as outstanding.
 
