@@ -2236,3 +2236,29 @@ These roles must be tested separately. In particular, “clinic passed into the 
 - **Megan Kristine Lomax, “Beyond the aetiology debate: the ‘great LSD scandal’ at Newhaven Private Hospital & the social foundations of mental health legislation in Victoria, Australia” (PhD thesis, 2017).** Referenced by later scholarship as a major source for Newhaven. Its relevant legal/administrative citations should be traced to original files; do not treat later summaries as substitutes for the thesis or underlying records.
 
 - 2026-12-03: Added §13.32 / §14.28 to separate Newhaven's published Vilimek/Villimek identity and reported foundation-control claims from unproven legal ownership, lease, registration and management facts; recorded primary-record tests and source-dependency cautions.
+
+
+### 13.33 “Wodonga Hospital” name collision: Kew property vs Wodonga's public hospital (3 December 2026)
+
+**New disambiguation issue:** the Kew Historical Society's 2017 account says the Goldthorns house in Normanby Road, Kew, later “became Wodonga Hospital” and then Newhaven. Separately, the City of Wodonga's Albury Wodonga Health master plan states that **Wodonga Hospital at its current Vermont Street location opened on 16 January 1954**. These are geographically distinct references. Do not assume the Kew facility was a branch, predecessor, successor or part of the Wodonga public hospital merely because both are called “Wodonga Hospital”.
+
+The KHS newsletter remains a secondary local-history account and does not establish the Kew facility's registered name, legal operator or exact dates. The Wodonga master plan establishes the public hospital's Wodonga location and opening date, not the identity of the Kew facility. The name collision is a research-control issue, not proof of a relationship.
+
+**Required test for the Kew usage:**
+1. Search contemporary Kew directories, newspapers, electoral/rate records and council permits for “Wodonga Hospital” at Normanby Road / Goldthorns.
+2. Search Victorian private-hospital registration records for the Kew premises and legal operator; keep these distinct from Wodonga Base Hospital records.
+3. When searching, require at least one geographic discriminator (Kew, East Kew, Normanby Road, Goldthorns, or the identified parcel) before accepting a “Wodonga Hospital” hit.
+4. Record the full address and operator for every similarly named hospital. Never merge records based on name alone.
+
+**Evidentiary status:**
+- **FACT:** City of Wodonga's master plan states Wodonga Hospital at Vermont Street opened on 16 January 1954.
+- **REPORTED:** Kew Historical Society's 2017 newsletter says the Goldthorns house in Kew became “Wodonga Hospital” before later becoming Newhaven.
+- **NOT ESTABLISHED:** the Kew facility's official registered name, its relationship (if any) to the Wodonga public hospital, and the exact dates of its operation under the reported name.
+- **Research rule:** treat “Wodonga Hospital” as an ambiguous name and geographically disambiguate every result.
+
+### 14.29 “Wodonga Hospital” geographic disambiguation sources (3 December 2026)
+
+- **City of Wodonga / Albury Wodonga Health, “Albury Wodonga Health Master Plan,” December 2021, section 3.4:** https://www.wodonga.vic.gov.au/Portals/0/Files/MWY/AWH_master_plan_December_2021.pdf . States that Wodonga Hospital at its current Vermont Street location opened on 16 January 1954. This is a distinct Wodonga, Victoria hospital reference and must not be conflated with the Kew premises.
+- **Kew Historical Society, “The Griffiths of Kew,” KHS Newsletter No. 120 (September 2017), p. 5:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Secondary local-history account says the Goldthorns house in Normanby Road, Kew, later became “Wodonga Hospital” and then Newhaven. It does not establish the Kew facility's registered legal name, operator, registration or relationship to the public hospital in Wodonga.
+
+- 2026-12-03: Added §13.33 / §14.29 to disambiguate the reported Kew “Wodonga Hospital” from Wodonga Hospital in Vermont Street, Wodonga; added geographic controls for future searches.
