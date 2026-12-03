@@ -2577,3 +2577,42 @@ It also summarises the institutional model, including the later development of t
 - **PROV, “Chief Parliamentary Counsel and Kew Asylum records now at PROV,” 17 August 2022:** https://prov.vic.gov.au/about-us/our-blog/whats-new-2022-august . Announcement of transfer and reading-room availability at time of publication; current access status to be reconfirmed.
 
 - 2026-12-03: Added §13.40 / §14.36 with exact scope of VPRS 18805–18807, distinguished Children's Cottages from the main asylum, clarified aggregate-only use of VPRS 18807 and non-identifying photo use of VPRS 18806, and cross-checked public institutional names against the Victorian Government history page.
+
+
+### 13.41 Goldthorns heritage designation, independent site distinction, and Newhaven address claims (3 December 2026)
+
+**Victorian Heritage Database / 1988 City of Kew Urban Conservation Study:** the official heritage citation identifies Goldthorns at 86 Normanby Road, Kew, as HO102. It describes the house as originally named Goldthorns and as a substantially intact mansion built for Melbourne merchant J. M. Griffiths. The citation's study source is the City of Kew Urban Conservation Study (Pru Sanderson Design Pty Ltd, 1988). The database's 2026 report includes two black-and-white architectural photographs captioned as coming from that 1988 study. This gives a dated visual baseline for comparing the mansion's external form, but does not establish the use of the property during the intervening decades.
+
+**Boroondara Planning Scheme schedule cross-check:** the schedule identifies HO102 as “Formerly Goldthorns, 86 Normanby Road, Kew” and separately identifies HO109 as “Former Willsmere Hospital, 1–258 Wiltshire Drive and 21 Vaughan Crescent, Kew.” This is an explicit planning-schedule distinction between the two heritage places. It does not prove there was never any institutional, personnel or business relationship between them; it means they must remain separate place/property records unless a primary source establishes a connection.
+
+**Newhaven address claim in a parliamentary inquiry submission:** Robert Stove's submission to the Victorian parliamentary inquiry “Betrayal of Trust” states that Newhaven psychiatric hospital was situated at 86 Normanby Road, Kew, and gives a claimed period of operation and closure. The submission is a primary source for what the submitter represented to the inquiry, but it is not, by itself, proof of title, hospital licensing, operating entity, dates or ownership. Treat it as a traceable investigative lead to test against property, health-department and municipal records. Do not upgrade the submission's assertions to established fact without corroboration.
+
+**KHS retrospective chronology:** the Kew Historical Society newsletter (2017) states that Goldthorns was sold in the late 1950s, had already been subdivided, then became “Wodonga Hospital” and later Newhaven, before use as a private nursing home in 1992. This is a secondary retrospective account. It provides a sequence to test, not a verified transaction history. In particular, “Wodonga Hospital” remains an unresolved name in the Kew property chronology and must not be conflated with the separate Wodonga Hospital in the city of Wodonga. The 1931 executor's auction flyer proves an advertised auction, not that the property sold at that auction or who acquired it.
+
+**Evidence ladder and next tests:**
+1. **FACT:** 86 Normanby Road is the heritage-listed place called Goldthorns, HO102; its heritage citation derives from the 1988 City of Kew Urban Conservation Study.
+2. **FACT:** the planning schedule lists the former Willsmere Hospital separately as HO109.
+3. **FACT (submission provenance only):** a parliamentary inquiry submission states that Newhaven was at 86 Normanby Road. The statement's truth remains to be independently tested.
+4. **REPORTED (KHS newsletter):** Goldthorns' post-1950s institutional sequence was “Wodonga Hospital” → Newhaven → private nursing home. Underlying conveyances, licences and council approvals have not yet been inspected.
+5. **NOT ESTABLISHED:** the exact date of Goldthorns' sale; purchaser; title continuity; whether “Wodonga Hospital” was a formal registered name or informal description; Newhaven's licensed proprietor and legal operating entity; the exact closure/transition date; any formal institutional link with Willsmere.
+6. **Highest-value next records:** historical title instruments and plans for the relevant parcel(s); municipal rate books and property cards; council planning/building files and permits; private-hospital registration/licensing files; Department of Health correspondence; contemporaneous directories and official hospital registers. Match each record to the exact lot/plan and date rather than relying on street-address continuity alone.
+
+**Sources:**
+- Victorian Heritage Database, “Goldthorns,” place 22301, report generated 28 November 2026: https://vhdstaging.heritagecouncil.vic.gov.au/places/22301/download-report
+- Boroondara Planning Scheme, Schedule to Clause 43.01 (Heritage Overlay), HO102 and HO109: https://planning-schemes.app.planning.vic.gov.au/BOROONDARA/map-lookup?level=LPP&mapCode=HO159
+- Robert Stove, submission to Victorian Parliamentary Inquiry “Betrayal of Trust,” p. 7: https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+- Kew Historical Society Newsletter 2017, p. 5: https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf
+- Kew Historical Society, “Goldthorns” subject file, identifier 2017.0447: https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5
+- Kew Historical Society, 1925 Goldthorns Hill Estate subdivision plan, identifier 2016.0347.1: https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574
+
+### 14.37 Goldthorns HO102 / Willsmere HO109 and Newhaven address-source register (3 December 2026)
+
+- **Victorian Heritage Database, “Goldthorns,” place 22301:** https://vhdstaging.heritagecouncil.vic.gov.au/places/22301 . HO102; 86 Normanby Road; significance statement identifies the house as originally named Goldthorns and built for J. M. Griffiths; citation source is the 1988 City of Kew Urban Conservation Study.
+- **Victorian Heritage Database report, generated 28 November 2026:** https://vhdstaging.heritagecouncil.vic.gov.au/places/22301/download-report . Includes two 1988 architectural photographs. Use as an external-appearance baseline only; no inference about institutional use from the photographs.
+- **Boroondara Planning Scheme, Heritage Overlay schedule:** https://planning-schemes.app.planning.vic.gov.au/BOROONDARA/map-lookup?level=LPP&mapCode=HO159 . HO102 is “Formerly Goldthorns, 86 Normanby Road, Kew”; HO109 separately identifies “Former Willsmere Hospital” at Wiltshire Drive/Vaughan Crescent.
+- **Robert Stove, submission to the Victorian Parliament's “Betrayal of Trust” inquiry, p. 7:** https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf . States Newhaven was at 86 Normanby Road. Evidence establishes the existence and content of the submission, not the truth of all statements in it.
+- **Kew Historical Society Newsletter 2017, p. 5:** https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHS-Newsletter-2017-3.pdf . Retrospective Goldthorns-to-institution chronology; reported claims pending primary-record corroboration.
+- **Kew Historical Society “Goldthorns” subject file, 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Catalogue describes the four-page 1931 executor's auction flyer, with front photograph, room list, site plan and garden photograph; the actual flyer remains to be inspected.
+- **Kew Historical Society Goldthorns Hill Estate subdivision plan, 2016.0347.1:** https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574 . Catalogue describes 1925 plan with 41 depicted allotments versus 43 in contemporary advertising; actual front and reverse remain to be inspected.
+
+- 2026-12-03: Added §13.41 / §14.37 distinguishing Goldthorns HO102 from Willsmere HO109, recording the 1988 heritage-photo baseline, and downgrading parliamentary-submission and KHS retrospective Newhaven statements to traceable claims pending title/licensing corroboration.
