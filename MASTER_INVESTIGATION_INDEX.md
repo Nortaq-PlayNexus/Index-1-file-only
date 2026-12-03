@@ -10,6 +10,52 @@
 
 ---
 
+## CURRENT INVESTIGATION DASHBOARD — 3 DECEMBER 2026
+
+**Current phase:** Reconstruct the Newhaven premises, its legal/operational identity, and the surviving government record trail. This dashboard is the current execution view; the detailed historical registers and prior leads remain below.
+
+### Current evidence position
+
+| Question | Current position | What would resolve it |
+|---|---|---|
+| Goldthorns site identity | STRONGLY SUPPORTED as 86 Normanby Road through heritage identification; exact parcel/building footprint still needs primary reconciliation | Inspect 1925 plan and 1931 flyer; title and council records |
+| Goldthorns → Wodonga Hospital → Newhaven sequence | REPORTED in Kew Historical Society secondary history | Dated rate books, title, council and Health Department records |
+| Newhaven's exact legal operator and licence holder | NOT ESTABLISHED | Private-hospital registration and company/association records |
+| Freehold owner, lessee, foundation and trustees | NOT ESTABLISHED; published accounts differ | Title instruments, probate, trust/company documents and lease |
+| Whitaker's Newhaven role and dates | REPORTED / INVESTIGATIVE LEAD | Appointment, employment, correspondence and hospital records |
+| Newhaven links to other Kew institutions | NOT ESTABLISHED as a general proposition | Specific dated primary records for each proposed connection |
+
+### Priority execution queue
+
+1. **Kew Historical Society originals:** request inspection or high-resolution copies of item 2016.0347.1 (1925 subdivision plan, both sides) and item 2017.0447 (1931 four-page executor's auction flyer, all pages). Record annotations, legal descriptions, lot numbers, dimensions, photographs, reverse-side content and any sale outcome. Catalogue records have been inspected; the physical originals have not.
+2. **PROV Public Building Files and Plans:** search VPRS 7882, 8044 and 8050 using Newhaven, Newhaven Private Hospital, Wodonga Hospital, Goldthorns, 86 Normanby Road, Normanby Road, East Kew and Kew. PROV explicitly includes privately owned hospitals in this public-building record group. Files are box-organised, so request the relevant box references and inspect the whole box where necessary.
+3. **Health Department finding aid:** ask the current Department of Health records custodian to confirm whether VPRS 14837's untransferred card index remains in its custody and whether it can search by institution/address/operator. Request card titles, file numbers and successor references only; no patient-level or clinical information.
+4. **Private-hospital regulatory records:** obtain the complete item list and search VPRS 14844 first, then VPRS 14845 and VPRS 14846. Keep these separate from VPRS 14836 public-health correspondence and VPRS 7882 building-compliance files.
+5. **Property and local-government chain:** identify the exact parcel from the plans; then seek title instruments, historical rate/valuation entries, planning/building permits and dated occupancy/operator entries from the relevant custodians.
+6. **Legal control and people:** only after the premises and date range are bounded, test the legal foundation, estate/probate, company, lease, licence and appointment claims separately.
+
+### Ready-to-send archival request — Kew Historical Society
+
+> I am researching the history and subdivision of Goldthorns, Normanby Road at the corner of Argyle Road, Kew, and its later reported use as Wodonga Hospital and Newhaven. Could the Society advise whether I may inspect, or obtain research-quality digital copies of, item 2016.0347.1 (1925 Goldthorns Hill Estate subdivision plan, including the reverse) and item 2017.0447 (the four-page executor's auction flyer dated 24 October 1931)? I am particularly interested in all lot/plan/legal-description references, handwritten agent annotations, recorded sales/prices, photographs and any reverse-side material. Please also advise whether the 1931 flyer records a completed sale or only the advertised auction, and whether the Society holds related Goldthorns correspondence or later property-history documents. I will observe the Society's access, reproduction and copyright conditions.
+
+### Ready-to-send archival request — Public Record Office Victoria
+
+> I am researching the former Goldthorns property on Normanby Road, corner of Argyle Road, Kew, later reported as Wodonga Hospital and Newhaven Private Hospital. Could PROV advise how to conduct a comprehensive search of Public Building Files and Plans (VPRS 7882, VPRS 8044 and VPRS 8050) for this premises? Please search or advise how to search the variants “Newhaven”, “Newhaven Private Hospital”, “Wodonga Hospital”, “Goldthorns”, “86 Normanby Road”, “Normanby Road”, “East Kew” and “Kew”. I understand these records are box-organised and may refer to multiple buildings. Please provide relevant box/unit/item references, date ranges, access status and any associated plan or public-building file numbers. I am seeking building approval, inspection, compliance and plan records, not patient records.
+
+### Ready-to-send archival request — Department of Health records custodian
+
+> I am researching the administrative history of Newhaven Private Hospital, reportedly at the former Goldthorns premises on Normanby Road, Kew. The PROV catalogue describes VPRS 14837 as an untransferred card index to VPRS 14836, apparently covering the VPRS 14836 files and recording file titles, numbers, movements and successor numbers where files were top-numbered into VPRS 14831 or VPRS 14832. Could the Department confirm whether the VPRS 14837 physical card index remains in departmental custody, identify the current records custodian, and advise whether a search can be made for institutional/address terms including Newhaven, Wodonga Hospital, Goldthorns, 86 Normanby Road, Normanby Road, East Kew and Kew? I seek only administrative file titles, file numbers, dates and successor references, not patient names, clinical records or other sensitive personal information. If a search is possible, please advise the applicable access/FOI process and any fees.
+
+### Execution controls
+
+- No catalogue description is treated as proof that a Newhaven item exists.
+- A property address, a building name, a licence holder, a freehold owner and an operator are separate data fields.
+- No patient-level records or sensitive personal details are required for this phase.
+- No proposed connection between individuals or institutions is promoted without a dated source proving that specific connection.
+- Update this dashboard only when the underlying evidence or request status changes; preserve all prior sections and source history.
+
+---
+
 ## 1. Operating rules
 
 ### 1.1 Evidence classifications
@@ -1684,6 +1730,8 @@ The following source references were present in prior working conversation conte
 
 ## 15. Change log
 
+- **3 December 2026 — consolidated execution dashboard and stronger PROV private-hospital building-file route:** Added a front-of-index current dashboard and ready-to-send requests for Kew Historical Society, PROV and the Department of Health records custodian. Added sections 13.31 and 14.27. Verified PROV's official guidance explicitly includes privately owned hospitals in VPRS 7882/8044/8050 and describes box-based records that can contain addresses, plans, inspections and compliance correspondence. Rechecked KHS catalogue descriptions for the physical 1925 plan and 1931 auction flyer; originals remain uninspected and no requests have yet been sent.
+
 - **3 December 2026 — correction and stronger Health Act archival routes:** Added section 13.30 and source register 14.26. Corrected the overbroad VPRS 5344/4523 building-plan lead: private hospitals under the Health Act were expressly exempt from the Hospitals and Charities Acts, so VPRS 5344 is not a likely direct series for Newhaven. Identified VPRS 7882/P1 and VPRS 8044 public-building approvals/plans, VPRS 14836 public-health correspondence, and the untransferred VPRS 14837 card index with top-numbered successor references into VPRS 14831/14832. Marked all Newhaven-specific hits unverified.
 
 - **3 December 2026 — new Charities Board / Commission archival routes:** Added section 13.29 and source register 14.25 after finding PROV's description of VPRS 4523 and the VPRS 4525/R1 index, plus VPRS 5344's explicit inclusion of private hospitals under the Health Act and its cross-references to correspondence, minutes and specifications. Marked all Goldthorns/Newhaven-specific matches as unverified and recorded the R1 access limitation and incomplete digitised extract.
@@ -2078,6 +2126,51 @@ This is a substantially better building-record lead for a premises that may have
 - **PROV / Research Data Australia, VPRS 14831, *General Correspondence Files*:** https://researchdata.edu.au/vprs-14831-general-correspondence-files/163977 . Full description identifies Health Commission (VA 652) and Department of Health II (VA 2695) central registry correspondence files, 1978–1986.
 - **PROV / Research Data Australia, VPRS 3686, *Pre-Metric Building Plans*:** https://researchdata.edu.au/vprs-3686-pre-building-plans/162911 . Full description says plans relate to works carried out by Public Works Department on buildings it designed and/or constructed; includes government offices, schools, hospitals and police stations; dates 1853–1996. Supplementary only if a Public Works Department connection is established.
 - **PROV, “Public Works Department plans”:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-works-department-plans . Lists VPRS 3686, 3687, 3821, 11519 and 5344 and notes plan catalogue data is progressively added; contact PROV where a plan cannot be found online.
+
+### 13.31 Consolidated execution phase: Goldthorns originals, private-hospital building files and VPRS 14837 finding aid (3 December 2026)
+
+**New confirmed PROV guidance materially strengthens the VPRS 7882 / 8044 / 8050 route.** PROV's own “Public building files and plans” guide expressly defines relevant public buildings to include “privately-owned hospitals”. It states that the Department of Health and predecessor agencies created and maintained files/plans on publicly accessible non-government buildings; records from the 1920s to 1988 primarily document compliance with health and safety regulations and approvals for construction or major alterations. PROV says records may include building name, address, plans and inspection/compliance correspondence. The files are organised in boxes containing references to multiple buildings; researchers may need to order and inspect the whole box. This is not merely a speculative analogy from the series title: private hospitals are expressly included in the official PROV guidance.
+
+**Scope refinement:** VPRS 7882 is the core Public Building Files series; VPRS 8044 contains oversized plan folios originally associated with VPRS 7882/P1; VPRS 8050 is also included by PROV in the Public Building Files and Plans search group. Search all three. VPRS 8044's own series description says plans record building name, location/site, suburb/city, plan number and PB file number, and that relevant plans were examined before construction and completed buildings inspected before approval to open. A VPRS 8044 hit can therefore provide a PB file number for retrieving the parent VPRS 7882 file. No Newhaven item has yet been identified.
+
+**Important distinction from VPRS 5344:** VPRS 5344 remains a separate public-hospital building-plan series associated with the Hospitals and Charities Acts. Its description expressly identifies private hospitals under the Health Act as exempt from those Acts. Do not conflate VPRS 5344 with the PROV Public Building Files group VPRS 7882/8044/8050. The latter is explicitly described by PROV as including privately owned hospitals.
+
+**Search mechanics:** PROV says VPRS 7882/8044/8050 records are organised into boxes containing references to multiple buildings, rather than one discrete box per building. A search may return a box-level reference. The research task must therefore capture the box/unit and inspect the entire relevant box for the Newhaven-related entry, including alternate names and historical addresses. The online series search is not necessarily exhaustive where names, spellings or street numbering differ.
+
+**Goldthorns originals — catalogue-level verification:** The Kew Historical Society's Victorian Collections catalogue was opened and inspected:
+- Item 2016.0347.1 is a physical paper plan by Jas R Mathers, Son & McMillan, dated 1925. Its catalogue description says Goldthorns mansion is shown between Normanby Road and Lady Loch's Drive; contemporary advertisements described 43 home sites while 41 appear on the plan. The catalogue also explains that many KHS subdivision plans are working plans with agents' handwritten sales/prices and that some are double-sided, sometimes with photographs on the reverse. This makes inspection of both sides particularly important. The plan itself has not been inspected.
+- Item 2017.0447 is a physical paper subject-file item containing the four-page flyer for the Executor's Auction of Goldthorns, Normanby Road at Argyle Road, on Sunday 24 October 1931. The catalogue describes a front-of-house photograph, room list, site plan including possible subdivisions, and rear-garden photograph. The flyer itself has not been inspected. The catalogue establishes an advertised executor's auction, not a completed sale or purchaser.
+- The collection search also surfaced a separate catalogue entry for the 1931 executor's auction document; this should be requested as the underlying item, not merely the broader subject-file description.
+
+**Interpretive consequence:** the 1925 plan and 1931 flyer can potentially resolve the physical footprint, subdivision geometry, auction terms and lot/legal-description references. They cannot alone establish the later hospital operator, licence holder or ownership chain. The reported late-1950s sale must be independently reconciled with the 1931 auction and subsequent title/rate records; an advertised auction does not prove the property sold.
+
+**Current execution order:**
+1. Ask Kew Historical Society for inspection or research-quality digital copies of the complete 1925 plan (front and reverse) and all four pages of the 1931 flyer. Request transcription of lot numbers, legal descriptions, dimensions, handwritten annotations, agent notes, recorded sales/prices and any references to a completed sale or purchaser.
+2. Search PROV VPRS 7882, 8044 and 8050 for Newhaven, Newhaven Private Hospital, Wodonga Hospital, Goldthorns, 86 Normanby Road, Normanby Road, East Kew and Kew. Capture all box/unit/item references and search terms. Inspect relevant box contents, because several buildings may be described within one box.
+3. Ask the current Department of Health records custodian whether the VPRS 14837 card index remains in departmental custody. The catalogue explicitly labels it records not transferred. Ask for institutional/address searches and administrative file titles/numbers/successor references, not patient information.
+4. Search VPRS 14844 as the direct private-hospital regulatory series; then VPRS 14845 and 14846. Search VPRS 14836/14837 separately as public-health correspondence and its finding aid.
+5. Once the parcel is identified, reconstruct title, rates, permits and occupancy. Do not use the current street number as the sole search key.
+6. Keep all results at lead status until the original file confirms premises, date, agency, function and relevant legal/operator relationship.
+
+**Ready-to-send request text** is recorded in the front-of-index Current Investigation Dashboard for Kew Historical Society, PROV and the Department of Health records custodian. No request has been sent by this research pass.
+
+**Evidentiary status:**
+- **FACT:** PROV's official guide expressly includes privately owned hospitals within VPRS 7882/8044/8050 Public Building Files and Plans, and says the files can contain building names, addresses, plans, inspection and compliance correspondence; files are box-organised.
+- **FACT:** VPRS 8044 plans were originally part of VPRS 7882/P1 and record building/location and PB file references according to the series description.
+- **FACT:** KHS catalogue identifies physical item 2016.0347.1 as the 1925 Goldthorns Hill Estate plan and describes the mansion's location and 41/43 allotment discrepancy.
+- **FACT:** KHS catalogue identifies physical item 2017.0447 as a four-page flyer advertising the executor's auction of Goldthorns on 24 October 1931 and describes its photographs, room list and site plan.
+- **NOT YET INSPECTED:** Both sides of the 1925 plan; all four pages of the 1931 flyer; any underlying title or auction completion record; any Newhaven-specific VPRS 7882/8044/8050 file.
+- **INVESTIGATIVE LEAD:** VPRS 7882/8044/8050 may contain Newhaven building compliance, inspection, approval or plan records.
+- **NOT ESTABLISHED:** That Newhaven appears in these series; that the 1931 auction completed; that the 1931 sale and reported late-1950s sale refer to the same transaction or parcel; or that any catalogue item proves Newhaven's legal operator or licence holder.
+
+### 14.27 PROV privately-owned hospital building files and KHS original property records (3 December 2026)
+
+- **Public Record Office Victoria, “Public building files and plans” (VPRS 7882, 8044 and 8050), last updated 26 July 2023:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans . Official PROV guidance explicitly includes privately-owned hospitals in its definition of public buildings for this record group. States that Department of Health and predecessor agencies created files/plans for publicly accessible non-government buildings; records from the 1920s to 1988 can document health/safety compliance, construction or major alteration approvals, building names/addresses, plans and inspection/compliance correspondence. Files are grouped in boxes containing multiple building references; whole-box inspection may be needed.
+- **PROV / Research Data Australia, VPRS 8044 Public Building Plans:** https://researchdata.edu.au/vprs-8044-public-building-plans/149698 . Plans originated in VPRS 7882/P1; series description states hospitals and benevolent/other asylums are included in the public-building definition, plans and specifications were examined before construction, completed buildings inspected before approval to open, and plans record name, location/site, suburb/city, plan number and PB file number.
+- **Kew Historical Society, “Subdivision Plan, Goldthorns Hill Estate,” item 2016.0347.1 (1925):** https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574 . Catalogue inspected 3 December 2026. Physical paper plan by Jas R Mathers, Son & McMillan. Description places Goldthorns mansion between Normanby Road and Lady Loch's Drive; 41 allotments appear on plan compared with 43 in contemporary advertisements. KHS collection description notes agent annotations/sales prices and reverse-side photographs may occur on plans. Original plan/reverse not inspected.
+- **Kew Historical Society, “Goldthorns” subject file, item 2017.0447:** https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Catalogue inspected 3 December 2026. Physical paper archive file contains the four-page 24 October 1931 executor's auction flyer for Goldthorns, Normanby Road at Argyle Road, Kew; described contents include front-house photo, room list, site plan with possible subdivisions and rear-garden photo. Original flyer not inspected; advertised auction does not prove completed sale.
+- **PROV, “Non-government school building records” (VPRS 8044, 7882, 10300):** https://prov.vic.gov.au/explore-collection/explore-topic/education/non-government-school-building-records . Supplementary description of records, agencies, and common VPRS 7882 file / VPRS 8044 plan relationships. Use the dedicated Public Building Files and Plans guide for the privately-owned hospital scope.
+- **PROV blog, “Charlton's Rex Theatre” (14 February 2012):** https://prov.vic.gov.au/about-us/our-blog/charltons-rex-theatre . Demonstrates a practical VPRS 7882 research example: an individual building file can contain correspondence and plans and may trace a building's regulatory history across decades. It is an example of search method, not evidence about Newhaven.
 
 ## 16. Ongoing maintenance protocol
 
