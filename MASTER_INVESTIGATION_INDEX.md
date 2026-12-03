@@ -2531,3 +2531,49 @@ PROV says these records were available to researchers in its North Melbourne rea
 - **Kew Historical Society, “Former Willsmere (Kew) Mental Hospital,” Victorian Collections:** https://victoriancollections.net.au/items/6057eb9e19438d304c0fbfef . Earlier KHS catalogue summary retained as a separate public-facing name chronology; superseded for the VA 2840 administrative sequence by PROV's more detailed chronology.
 
 - 2026-12-03: Added §13.39 / §14.35 with PROV's VA 2840 administrative name chronology, 2022 transfer of Kew Asylum history/photo/statistical series VPRS 18804–18807, closure-policy context, and explicit exclusion of identifiable patient records.
+
+
+### 13.40 VPRS 18805–18807 series-level scope correction and official Kew Asylum history cross-check (3 December 2026)
+
+**Critical scope correction for VPRS 18805:** despite shorthand descriptions in earlier notes, this is specifically a bound folio of original printed material relating to the **Kew Children's Cottages**, not a comprehensive history of the whole Willsmere main hospital. PROV's series description says it was created by Irena Higgins, a social worker at the Cottages and Kew Asylum from 1951–1968, and collected during her employment. It has no index or contents page and is divided into three approximate sections: archival material, Parents' Association newsletters, and notes/instructions. Content includes talks, correspondence, reporting to the Mental Health Authority and forms used at the Cottages. It passed through Dr Cliff Judge's collection and KHS before transfer to PROV. The date range 1954–1964 is the series' stated data period, not proof every folio item was created within those years. Treat the Cottages as a related but distinct institutional unit within the broader Kew complex.
+
+**VPRS 18807 precise description:** this is one volume of daily statistical reports for the numbers of residents and resident staff on duty at the Willsmere Unit and Surgical Unit of Kew Mental Hospital. The Willsmere Unit consisted of Wards G1, G3 and G4, proclaimed psychiatric hospital wards in January 1982 (G3/G4) and August 1983 (G1). The Surgical Unit was established in 1973 to treat Victorian mental/psychiatric hospital patients and closed 17 November 1986. This series can support aggregate operational chronology and staffing/resident-level totals, but not named-person research or claims about any other institution.
+
+**VPRS 18806 precise scope:** loose photographs of the Kew Mental Hospital/Willsmere site, buildings, facilities, staff and residents. Two sets are described: 2018.0185 (copies of early 1870s opening photographs plus images of residents, facilities, staff and events, 1950–1965) and 2018.0186 (mainly 1972 centenary event photographs, plus 1978 pharmacy and likely 1986 Surgical Unit images). For this project's use, select only building/facility images that do not identify residents; do not search for, extract or publish identifiable resident images or details.
+
+**Official public institutional history cross-check:** the Victorian Government's Kew Asylum history page gives the public-facing name sequence:
+- Kew Lunatic Asylum (1872–1956)
+- Kew Mental Hospital (1956–c.1960s)
+- Willsmere Mental Hospital (c.1960s–1982)
+- Willsmere Unit (1982–1989)
+It also summarises the institutional model, including the later development of the separate cottage system. This confirms the KHS catalogue's public-name chronology. Keep this separate from PROV VA 2840's archival authority chronology of administrative agency names (Kew Asylum 1871–1905; Kew Hospital for the Insane 1905–1934; Kew Mental Hospital 1934–c.1970s; Kew Mental/Psychiatric Hospital c.1970s–1988). These chronologies track different naming dimensions and should both be retained with explicit labels.
+
+**Related original KHS record lead:** Victorian Collections item 2018.0164 is the original Irena Higgins folio, described as sorted original and reproduced materials from 1952–1964, with typescripts, superintendent newsletters and published/unpublished reports. It is the KHS catalogue representation of the material now described as VPRS 18805; do not treat these as independent corroborating sources. KHS also lists the wider Irena Higgins papers collection (2015.514), with a broader date span 1951–2010 and subject keywords including Kew Lunatic Asylum, Kew Mental Hospital, Willsmere Mental Hospital and Willsmere Unit. These collection-level descriptions can guide institutional history research but do not authorise inspection or extraction of personal medical information.
+
+**Research priorities refined:**
+1. For Children's Cottages chronology, use VPRS 18805 and the broader Higgins collection only for non-personal institutional history, public policy, buildings and aggregate context; distinguish Cottages from main asylum.
+2. For late-period aggregate staffing/resident trends, consult VPRS 18807 at the aggregate level only; note the Willsmere Unit and Surgical Unit scope and ward proclamation dates.
+3. For physical-site history, use VPRS 18806 building/facility images without identifiable residents; record exact set, box, item, date and caption.
+4. Use the Victorian Government page for public-facing institutional names and PROV VA 2840 for administrative agency names; do not collapse them.
+5. Keep Willsmere/Kew Asylum, Kew Children's Cottages, and Goldthorns/Newhaven as distinct property/institution records. No relationship between the first two and Goldthorns/Newhaven is established by these series.
+
+**Evidentiary status:**
+- **FACT (PROV series description):** VPRS 18805 concerns Kew Children's Cottages; bound folio, no index/contents, three broad sections, compiled by Irena Higgins.
+- **FACT (PROV series description):** VPRS 18807 is a single volume of daily aggregate resident/staff counts for Willsmere Unit and Surgical Unit; Wards G1/G3/G4 proclamation periods and Surgical Unit dates specified above.
+- **FACT (PROV series description):** VPRS 18806 contains two described photograph sets, with building/facility images among a broader collection that also includes residents.
+- **FACT (Victorian Government history):** public institutional name sequence 1872–1989 as set out above.
+- **FACT (KHS catalogue):** item 2018.0164 describes the Irena Higgins folio, and collection 2015.514 describes her broader professional papers; these are related provenance records, not independent corroboration of VPRS 18805.
+- **NOT YET INSPECTED:** physical contents of VPRS 18805, 18806 and 18807.
+- **NOT ESTABLISHED:** any connection between the Kew Asylum/Cottages complex and Goldthorns/Newhaven.
+
+### 14.36 VPRS 18805–18807 detailed series descriptions and official Kew history cross-check (3 December 2026)
+
+- **PROV/Research Data Australia, “VPRS 18805 History of Kew Children's Cottages”:** https://researchdata.edu.au/vprs-18805-history-childrens-cottages/2589795 . Specifies the folio concerns the Children's Cottages; creator Irena Higgins; no index or contents; three broad sections; content includes talks, correspondence, reports and forms; provenance via Dr Cliff Judge and KHS.
+- **PROV/Research Data Australia, “VPRS 18807 Numerical Register of Patients and Staff”:** https://researchdata.edu.au/vprs-18807-numerical-patients-staff/2589801 . Specifies single-volume daily aggregate counts for Willsmere Unit and Surgical Unit; G1/G3/G4 ward proclamation dates; Surgical Unit established 1973 and closed 17 November 1986. Use only aggregate institutional statistics.
+- **PROV/Research Data Australia, “VPRS 18806 Photographic Collection”:** https://researchdata.edu.au/vprs-18806-photographic-collection/2589798 . Describes two sets 2018.0185 and 2018.0186, dates and subjects including buildings/facilities, staff and residents. For this research use only non-identifying building/facility images.
+- **Victorian Government, “Kew Asylum”:** https://www.vic.gov.au/kew-asylum . Official public history and name chronology: Kew Lunatic Asylum 1872–1956; Kew Mental Hospital 1956–c.1960s; Willsmere Mental Hospital c.1960s–1982; Willsmere Unit 1982–1989; describes development of the cottage model.
+- **Kew Historical Society, “Document, Irena Higgins, Kew Children's Cottages, 1952–1964,” item 2018.0164:** https://victoriancollections.net.au/items/5be0fb8f21ea670424ea5083 . Original/reproduced folio materials assembled by Irena Higgins; same underlying folio later transferred to PROV as VPRS 18805, not independent corroboration.
+- **Kew Historical Society, “Papers of Irena Higgins, Health & Human Services, 1951–2010,” collection 2015.514:** https://victoriancollections.net.au/items/6064fcd3503f5a32414fe6fa . Wider professional papers collection; collection-level lead only; avoid personal medical information.
+- **PROV, “Chief Parliamentary Counsel and Kew Asylum records now at PROV,” 17 August 2022:** https://prov.vic.gov.au/about-us/our-blog/whats-new-2022-august . Announcement of transfer and reading-room availability at time of publication; current access status to be reconfirmed.
+
+- 2026-12-03: Added §13.40 / §14.36 with exact scope of VPRS 18805–18807, distinguished Children's Cottages from the main asylum, clarified aggregate-only use of VPRS 18807 and non-identifying photo use of VPRS 18806, and cross-checked public institutional names against the Victorian Government history page.
