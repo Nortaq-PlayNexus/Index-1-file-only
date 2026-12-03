@@ -1458,6 +1458,42 @@ The following source references were present in prior working conversation conte
 - **Kew Historical Society / Victorian Collections:** Dorothy Rogers, *Lovely Old Homes of Kew* manuscript (1960), item 2015.0358; catalogue describes its provenance within the donated Rogers collection. https://victoriancollections.net.au/items/57ca2f08d0cdd11c7cc01a93
 - **Kew Historical Society:** KHS newsletter describing the Rogers collection and its use in her local-history publications. https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHSNewsletter-2023-1.pdf
 
+
+
+### 13.15 Kew Historical Society primary-archive targets — Goldthorns, maps, medical practitioners and name disambiguation (3 December 2026)
+
+**New archival discovery — Goldthorns subject file 2017.0447.** Victorian Collections identifies a Kew Historical Society physical subject file titled “‘Goldthorns’ (Houses, Kew)” (identifier 2017.0447). Its catalogue description states that it contains a four-page executor’s auction flyer for Sunday 24 October 1931, advertising Goldthorns, Normanby Road, corner of Argyle Road, Kew. The described flyer includes a front-of-house photograph, room list, site plan showing possible subdivisions, and rear-garden photograph. This is a high-value primary-source inspection target for the estate’s physical layout, pre-hospital building configuration and subdivision possibilities. The catalogue description does not itself establish later hospital use, ownership after 1931, or the identity of any later operator. The flyer has not yet been inspected.
+
+**New archival discovery — Maps and plans file 2017.0589.** Kew Historical Society’s physical subject file “Maps and plans, 1838–1998” (identifier 2017.0589) is described as containing maps from different periods, including MMBW maps, parliamentary maps and hand-drawn maps locating former buildings, people and places; some maps have newspaper clippings attached. This is a direct, practical retrieval target for MMBW Detail Plan 2406 and any later property/site maps. The file’s contents have not been inspected and no claim is made that Plan 2406 is included.
+
+**1925 Goldthorns Hill Estate plan — what the catalogue adds.** KHS item 2016.0347.1 identifies the Goldthorns Hill Estate subdivision plan, produced by Jas R Mathers, Son & McMillan in 1925. Its catalogue description says the mansion is shown between Normanby Road and Lady Loch’s Drive; contemporary advertising reportedly offered 43 home sites while 41 appear on the plan. KHS notes that its subdivision plans are often working copies annotated by agents with lots sold and prices, and some are double-sided with photographs on the reverse. The actual plan image and any annotations have not been inspected. Treat this as a potential parcel/estate boundary aid, not proof of the later Newhaven site boundary.
+
+**Medical practitioners file 2017.600.** KHS catalogue describes a physical file covering 1909–2012 with primary and secondary material about medical practice in Kew, including documents about doctors, media profiles, a vaccination certificate and correspondence from doctors to patients. It may be useful for testing local medical-practitioner chronology or identifying records to request, but the catalogue does not mention Newhaven, Howard Whitaker or Marion Villimek. No association should be inferred until the file is inspected and any named individuals are independently disambiguated.
+
+**Howard-family name collision — file 2017.0483 is not evidence about Howard Whitaker.** KHS file “HOWARD family” (identifier 2017.0483) is described as a single three-page family-research document about the Howard family in the United Kingdom and Australia, with a focus on Frederick William Howard, an early Studley Park landowner, and related family marriages. It is not described as a file about Dr Howard Whitaker. Keep this as a disambiguation warning; do not merge the two Howard identities or use this file to imply a Whitaker connection.
+
+**Negative catalogue observation.** The public description of Goldthorns file 2017.0447 contains no mention of Newhaven or Wondong. That is only a statement about the online catalogue description, not a finding that the physical file lacks such references.
+
+**Retrieval order:**
+1. Request inspection or high-resolution copies of KHS 2017.0447 (all four pages), including flyer verso and any attached material.
+2. Request a targeted search of KHS 2017.0589 for MMBW Detail Plan 2406, 86 Normanby Road, Goldthorns, Wondong/Wodonga and any post-1931 site plans.
+3. Request a targeted search of KHS 2017.600 for the names and spelling variants already established in the research register; record exact document titles, dates and source provenance before drawing links.
+4. Keep KHS 2017.0483 excluded from the Whitaker line unless new evidence demonstrates a real identity connection.
+5. Compare any plan/flyer with title volumes, rate books, Sands & McDougall directories, council building files and private-hospital registration records; do not use visual similarity alone to establish parcel identity.
+
+
+
+### 14.11 Kew Historical Society archival catalogue records — Goldthorns and related Kew research files (3 December 2026)
+
+- **KHS Goldthorns subject file 2017.0447:** Victorian Collections, “‘Goldthorns’ (Houses, Kew),” catalogue record. Physical file description identifies a four-page executor’s auction flyer dated Sunday 24 October 1931, with house and garden photographs, room list and site plan. Catalogue page: https://victoriancollections.net.au/items/5bfe611421ea6b03b41c4bc5 . Inspected online catalogue only; physical flyer not yet inspected.
+- **KHS Goldthorns Hill Estate subdivision plan 2016.0347.1:** Victorian Collections, “Subdivision Plan, Goldthorns Hill Estate, 1925,” Jas R Mathers, Son & McMillan. Catalogue description gives the mansion’s position between Normanby Road and Lady Loch’s Drive and notes a 43-advertised/41-depicted allotment discrepancy; KHS contextual note says working plans may carry sales annotations and reverse-side photographs. https://victoriancollections.net.au/items/59183d7ed0ce8b0d30a8c574 . Actual plan not yet inspected.
+- **KHS Maps and plans file 2017.0589:** Victorian Collections, “Maps and plans, 1838–1998.” Physical file description includes MMBW maps and hand-drawn location maps. https://victoriancollections.net.au/items/6242d915c76681e76131a2d1 . Contents not inspected; MMBW Plan 2406 inclusion unconfirmed.
+- **KHS Medical practitioners file 2017.600:** Victorian Collections, “Medical practitioners,” 1909–2012. Catalogue description says physical subject file includes documents about Kew doctors, media profiles and doctor-patient correspondence. https://victoriancollections.net.au/items/60e7af893f60538185ddd5a4 . No Newhaven or Whitaker connection is stated in catalogue.
+- **KHS Howard family file 2017.0483:** Victorian Collections, “HOWARD family,” 1970. Catalogue description identifies a three-page family research document focused on Frederick William Howard, an early Studley Park landowner, and relatives. https://victoriancollections.net.au/items/5c0281e521ea6712f433574d . Explicitly not evidence about Dr Howard Whitaker.
+- **KHS Dorothy Rogers *A History of Kew* item 2017.0789:** Victorian Collections, physical book record, xvi + 256 pages, 1973. https://victoriancollections.net.au/items/5f017d29c7804c18a8946ec6 . Book/page 177 and source notes remain uninspected.
+- **KHS Dorothy Rogers *Lovely Old Homes of Kew* manuscript item 2015.0358:** Victorian Collections record; original typescript used for owner/occupier sign-off, part of Rogers’ donated research collection. https://victoriancollections.net.au/items/57ca2f08d0cdd11c7cc01a93 . Relevant annotations and any 86 Normanby/Goldthorns references remain uninspected.
+- **Boroondara Amendment C208, 24 November 2014:** publicly available transcription, used only as a secondary citation lead for John Griffiths and Margaret Wightman nee Davidson at Goldthorns in 1891, and the citation to Rogers 1973 p.177 and MMBW Detail Plan 2406. https://doczz.net/doc/6600903/upc2--boroondara-planning-scheme-amendment-c208-- . Retrieve the official Council-hosted agenda and cited underlying sources before treating the transcription as definitive.
+
 ## 15. Change log
 
 - **3 December 2026:** Inspected the downloadable National Trust/VHD B6460 report for 86 Normanby Road: it contains a building photograph, identifies the category as residential buildings (private), labels the record “File only,” and states the record has minimal details; explicitly recorded that it does not establish hospital use or Newhaven history. Added precise Kew Historical Society catalogue item 2017.0789 for Dorothy Rogers' 1973 *A History of Kew*, the independent VGLS catalogue record, and the related Rogers manuscript collection lead 2015.0358. Added requests for page 177, Rogers' working papers and the underlying National Trust file; none of those materials is claimed as inspected.
@@ -1498,7 +1534,7 @@ The following source references were present in prior working conversation conte
 
 
 
-### 3 December 2026 — initial repository population
+- **3 December 2026:** Added newly identified Kew Historical Society retrieval targets: Goldthorns subject file 2017.0447 (1931 four-page executor’s auction flyer); Maps and plans file 2017.0589 (1838–1998, including MMBW and hand-drawn maps); Medical practitioners file 2017.600 (1909–2012); and Howard family file 2017.0483. Recorded the Howard-family homonym trap: 2017.0483 concerns Frederick William Howard and is not evidence about Dr Howard Whitaker. Added the 1925 Goldthorns Hill Estate plan catalogue details and a staged retrieval/comparison plan. Physical files and plans remain uninspected.\n\n### 3 December 2026 — initial repository population
 - Created this single-file master index from the research context available in the active conversation.
 - Consolidated core institutions, people, property questions, official-record leads, Catholic referral-network findings, survivor-account leads, archive references, and workflow controls.
 - Preserved earlier provisional IDs as legacy labels only; no claim that they are reconciled with the original first index.
