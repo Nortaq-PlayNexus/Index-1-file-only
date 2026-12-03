@@ -264,6 +264,16 @@ The calendar records concurrent institutional presence:
 **What it does not establish:** personal collaboration, shared clinical work, Family membership, knowledge of abuse, or misconduct.  
 **Next tests:** annual calendars across adjacent years, appointment files, committee minutes, faculty records, correspondence, and university archives.
 
+### 5.1A Newhaven and Whitaker — scholarly synthesis, not yet primary proof
+
+Cusack's 2020 scholarly article reports that Lance Howard Whitaker conducted a 1961 study at a private psychiatric clinic called Newhaven in Kew, later met Anne Hamilton-Byrne through Raynor Johnson in 1965, and became involved with The Family. It cites Megan Kristine Lomax's 2017 University of Melbourne PhD thesis for the Newhaven study and other sources for the later biographical claims.
+
+**Classification:** STRONGLY SUPPORTED as a published scholarly synthesis; the precise 1961 study, its setting, and the claimed 1965 introduction should be checked against the underlying thesis, contemporaneous professional records, and original correspondence before each is promoted to FACT.
+
+**Research consequence:** The Newhaven / Whitaker link is no longer merely a speculative address coincidence in the working index. There is a scholarly source explicitly connecting Whitaker's 1961 clinical study to Newhaven. However, that does not prove that every later claim about Whitaker's role, the hospital's management, or the group is correct.
+
+**Next tests:** retrieve the cited thesis through ordinary library access; identify the original 1961 study/report and its commissioning body; verify Whitaker's exact appointment and professional status at the time; and compare with hospital annual reports, licensing records, and university/hospital archives.
+
 ### 5.2 Lance Howard Whitaker — official-record leads
 
 1. **Victorian Government Gazette, 1951:** lists Lance Howard Whitaker, medical registration no. 6176, registered 7 October 1947, MB BS Melbourne 1947, address 12 The Ridgeway, Ivanhoe. Legacy refs: `turn192658search38`, `turn550672search54`, `turn596344search17`.
@@ -352,6 +362,20 @@ The decision refers to Daniel Hourigan being seen by Eric Seal and later Ronald 
 
 Do not reproduce the excerpt verbatim in this index. Summarise in original wording and record exact page references once the original work is found.
 
+### 6.1A Original survivor memoir identified
+
+**Original work:** Sarah Hamilton-Byrne, *Unseen, Unheard, Unknown: My Life Inside the Family of Anne Hamilton-Byrne* (Ringwood, Victoria: Penguin Books Australia, 1995), ISBN 978-0-14-017434-2. Penguin's catalogue confirms the title, author listing, imprint, publication date (17 April 1995), and ISBN. The scholarly article by Carole M. Cusack identifies the memoir as Sarah Moore's 1995 account, published under the name Sarah Hamilton-Byrne.  
+**Classification:** Bibliographic identity **CONFIRMED** by publisher catalogue and scholarly bibliography; the exact wording and page locations of the excerpt supplied in this investigation still require comparison against a physical or authorised copy.
+
+**Important attribution correction:** “Sarah Moore” is the name used in some later accounts; the publisher catalogue lists the author as Sarah Hamilton-Byrne. Keep both name forms in the source record, with the relationship explained by the scholarly source. Do not treat the 2010 blog repost as the original publication.
+
+**Source records:**
+- Penguin Books Australia catalogue, *Unseen Unheard Unknown*, published 17 April 1995, ISBN 9780140174342: https://www.penguin.com.au/books/unseen-unheard-unknown-9780140174342
+- Carole M. Cusack, “Anne Hamilton-Byrne and the Family: Charisma, Criminality, and Media in the Construction of an Australian ‘Cult’ Leader,” *Nova Religio* 24, no. 1 (2020), 31–54, DOI: 10.1525/nr.2020.24.1.31.
+- The 2010 repost titled “Wikifreaks, Pt. 1 ‘Eat.Pray.Leak’,” psychedelicdungeon, 2 September 2010, remains a derivative source. Its URL and exact excerpt boundaries should be captured in the protected source archive; it is not the primary source.
+
+**Next test:** obtain the memoir through a library or lawful copy, compare the supplied excerpt line-by-line, and record exact page numbers. Do not reproduce lengthy passages in this index.
+
 ### 6.2 Reported child welfare and household-control claims
 
 The supplied survivor narrative reports restrictive household rules, regimented routines, harsh discipline, food-related controls, surveillance, and restrictions on ordinary childhood activities.
@@ -383,6 +407,34 @@ The narrative alleges that a network of doctors, lawyers, social workers, nurses
 **Classification:** Author's reported allegation; each named person's role must be disaggregated and independently tested.  
 **Do not infer:** that every professional who treated, assessed, employed, or encountered a member of The Family knew of or supported alleged wrongdoing.  
 **Next tests:** professional registration and appointment records; hospital staff directories; company and title records; court exhibits; correspondence; invoices and financial records where lawfully accessible; official inquiry evidence.
+
+### 6.5A Newhaven ownership / control chronology — refined lead
+
+A scholarly article by Carole M. Cusack (2020), citing Gerard Ryle's *The Age* article of 10 September 1990, reports the following sequence:
+- Newhaven's owner is named as **Joy (or Marion) Vilimek**. The article preserves uncertainty in the given name rather than resolving it.
+- Cusack reports that Vilimek died in **1969**.
+- Cusack then reports that the clinic passed into the control of a “tax exempt, nonprofit making foundation,” with Anne Hamilton-Byrne as joint trustee and executor.
+- The same article identifies Harry Bethune and John Mackay as resident psychiatrists and describes Newhaven as an important point of contact between the institution and The Family.
+
+**Classification:** STRONGLY SUPPORTED as a published scholarly account of what its cited sources report; the underlying legal transfer and foundation identity remain **UNVERIFIED** until the cited contemporary report and original legal records are checked.
+
+**Why this matters:** This chronology may reconcile apparently conflicting statements that Marion Villimek owned/managed Newhaven during the late 1960s and 1970s. Legal ownership, operational management, trust control, and day-to-day administration are different roles. The index must not compress them into the single word “owner.”
+
+**Conflicting / less precise account:** A 2013 Victorian parliamentary submission by R. J. Stove repeats that Marion Villimek owned and managed Newhaven during the late 1960s and 1970s and that Anne was an administrator. The submission's Newhaven passage is reproduced from a Broken Rites report, so it is not independent corroboration of the underlying ownership claim. Treat it as a separate derivative source, not a second independent confirmation.
+
+**Next tests:**
+1. Identify the foundation's exact legal name and legal form.
+2. Locate the relevant 1969 probate, estate, trust, company, and land-title records.
+3. Establish the date and legal mechanism by which control changed.
+4. Determine whether Anne's reported roles as trustee, executor, and administrator refer to distinct legal or operational functions.
+5. Verify whether the facility continued operating under the same legal entity and address after 1969.
+6. Reconcile “Joy”, “Marion”, and “Joan” only through primary identity records and the original memoir's spelling.
+
+**Sources:**
+- Cusack, *Nova Religio* 24, no. 1 (2020), 31–54; Newhaven discussion and notes 23–27. DOI: 10.1525/nr.2020.24.1.31.
+- Gerard Ryle, “The Family and its Use of Drugs,” *The Age*, 10 September 1990, p. 11 (identified in Cusack's note 26; obtain and inspect the original newspaper page before treating it as direct evidence).
+- R. J. Stove, “Sex Abuse in Victorian Catholicism: The Ronald Conway Connection,” submission to Victorian parliamentary inquiry, Newhaven passage at PDF page 7. This repeats the Broken Rites account and should not be counted as independent corroboration.
+- Broken Rites Australia, “Ronald Conway: the church's ‘hands-on’ psychologist” (derivative source; use only as a lead to original records).
 
 ### 6.6 Joan / Marion Villimek and Newhaven
 
@@ -777,6 +829,13 @@ The following source references were present in prior working conversation conte
 | `turn456940search0` | RANZCP source lead; confirm exact title and scope |
 
 ---
+
+### 14.1 New source records added 3 December 2026
+
+- **Publisher catalogue:** Penguin Books Australia, *Unseen Unheard Unknown*, Sarah Hamilton-Byrne, published 17 April 1995, ISBN 9780140174342. https://www.penguin.com.au/books/unseen-unheard-unknown-9780140174342
+- **Scholarly article:** Carole M. Cusack, “Anne Hamilton-Byrne and the Family: Charisma, Criminality, and Media in the Construction of an Australian ‘Cult’ Leader,” *Nova Religio* 24, no. 1 (2020): 31–54. DOI 10.1525/nr.2020.24.1.31. Relevant discussion: pp. 35–36; notes 23–27.
+- **Parliamentary submission:** R. J. Stove, “Sex Abuse in Victorian Catholicism: The Ronald Conway Connection,” Victorian parliamentary inquiry submission, Newhaven discussion at PDF page 7. The passage repeats a Broken Rites account and is not independent corroboration.
+- **Derivative survivor-account repost:** “Wikifreaks, Pt. 1 ‘Eat.Pray.Leak’,” psychedelicdungeon, 2 September 2010. Retain as a repost/provenance lead only; authenticate against the 1995 memoir.
 
 ## 15. Change log
 
