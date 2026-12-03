@@ -842,6 +842,60 @@ A high-value archival route is Victorian government recordkeeping for private ho
 - ResearchData.edu.au, VPRS 14845 series description: https://researchdata.edu.au/vprs-14845-agency-multiple-number/148720
 - PROV, “Hospital patient records”: https://prov.vic.gov.au/explore-collection/explore-topic/health-and-welfare/hospital-patient-records
 
+
+### 13.2 New scholarly and secondary-source audit — Newhaven control, Whitaker chronology and 1992 inquest (3 December 2026)
+
+**New peer-reviewed source:** A. Watts, E. Clark and J. Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies*, published online 14 April 2026, DOI: https://doi.org/10.1080/14443058.2026.2655773. The article's Newhaven discussion identifies Marion Vilimek as owner/head matron and links Whitaker's introduction to Anne Hamilton-Byrne to Raynor Johnson. Its footnotes for these propositions point principally to Megan Lomax's 2017 thesis and Johnston & Jones's *The Family* (2016), rather than newly reproduced title, company, trust or hospital-licensing documents. Treat it as a useful scholarly synthesis and a route to its cited sources, not as independent primary proof of legal ownership or the foundation's constitution.
+
+**New secondary narrative and its bibliography:** Jonathan Carmichael, “From Clinical Rooms to Cult Rituals: The Dual Paths of Psychedelic Use in Melbourne,” Entheogenesis Australis, Part Three, 22 August (year to verify from page metadata), https://www.entheogenesis.org/articles-1/melbournes-forgotten-era-the-dawn-of-psychedelic-assisted-therapy-research-and-hallucinogenic-experimentation. Its linked reference page is https://www.entheogenesis.org/mfpe-references. The reference list identifies:
+- Evelyn Harrison testimony (2023);
+- ABC Four Corners, “Acid Test” (1990);
+- ABC *The Cult of the Family* (2019);
+- Sarah Hamilton-Byrne, *Unseen, Unheard, Unknown* (1995);
+- Johnston & Jones, *The Family* (2016);
+- Megan K. Lomax, *Beyond the aetiology debate* (2017);
+- the 2026 *Journal of Australian Studies* article;
+- contemporary newspaper reports, including the 1986 *Age* report by David Elias and 1990 press coverage.
+
+This is a useful source map, but the article mixes witness testimony, academic works, journalism and the author's own interpretations. Its strongest Newhaven ownership passage says that after Marion Vilimek's death in 1969, Hamilton-Byrne became sole executor of a foundation that leased the premises. That formulation does not match Carole M. Cusack's 2020 *Nova Religio* account, which describes a “tax exempt, nonprofit making foundation” with Hamilton-Byrne as joint trustee and executor. The discrepancy is material. Neither formulation should be promoted to FACT until the foundation's legal name, trust deed or incorporation record, trustee/executor appointments, estate/probate file, lease and relevant title records are located.
+
+**Ownership/control question now split into distinct propositions:**
+1. **Pre-1969 operator/owner:** Cusack (2020) reports the owner as “Joy (or Marion) Vilimek”; the 2026 article uses Marion Vilimek. Identity and legal name remain unresolved.
+2. **Post-1969 property interest:** Cusack reports that the clinic passed into control of a non-profit foundation. EGA says the foundation leased the premises. The exact legal relationship between landowner, hospital operator, foundation and leaseholder remains unverified.
+3. **Hamilton-Byrne's legal capacity:** “Joint trustee and executor” (Cusack) and “sole executor” (EGA) are not interchangeable descriptions. Executor is an estate-administration role; trustee is a trust role. Obtain the underlying instrument and probate/administration record before inferring control.
+4. **Practical hospital control:** Even if a foundation held a lease or business interest, that alone does not establish who held the hospital licence, employed staff, controlled clinical decisions, or owned the freehold.
+
+**Whitaker chronology — new source, cautious use:** The 2026 article describes Whitaker as withdrawing from Newhaven and The Family around 1969 and taking up the Mayday Hills senior psychiatric role in 1970. It cites the 29 May 1969 Commonwealth Gazette sequestration notice and Johnston & Jones (2016) for aspects of the transition. This adds a research lead to reconcile with the existing 1974 Gazette bankruptcy proceeding 181/69 and the 1974 Kew address. Do not assume the two Gazette references represent separate bankruptcies or separate people; compare the notices, petition/sequestration dates, court number and discharge status.
+
+**1992 inquest lead:** Multiple later summaries report that an inquest was ordered in 1992 into the 1975 death of a Newhaven patient and that the coroner reportedly found no evidence that deep-sleep therapy caused that death. A secondary reference trail identifies *The Age*, “Inquest on death in cult hospital” (13 March 1992) and “No sleep therapy – coroner” (25 August 1992). These newspaper references are leads, not a substitute for the coroner's finding or transcript. The index already records Kevin Joseph Storey's reported death at Newhaven on 28 February 1975; **do not identify him as the subject of this inquest without matching the coroner's name, date, hospital and file number.** Obtain the inquest finding, docket/index entry and any available transcript, then test whether it concerns Storey or another patient.
+
+**Address warning:** The 86 Normanby Road attribution continues to derive from a secondary Broken Rites page and a parliamentary submission that repeats it. It is not established by the new 2026 academic article. The existing Goldthorns / 86 Normanby Road conflict therefore remains open. Do not treat a repeated address claim as independent corroboration, and do not infer Newhaven's premises from the address until land, rate, planning, licensing and building records align.
+
+**Source quality and dependency notes:**
+- Cusack 2020 is scholarly secondary literature; its Vilimek/foundation passage is a precise lead, not the foundation instrument.
+- Watts, Clark & Munday 2026 is peer-reviewed and useful for Whitaker chronology, but its Newhaven claims cite Lomax and Johnston & Jones. It is not independent corroboration of those underlying claims.
+- Carmichael / EGA is a secondary synthesis with a disclosed reference list and a witness-testimony source. Its interpretations and legal characterisations require checking against the underlying materials.
+- Broken Rites and the parliamentary submission should be recorded as a source chain, not counted as two independent confirmations.
+- Wikipedia and derivative mirrors surfaced in searches repeat the 1992 inquest narrative; they are excluded as corroboration.
+
+**Priority tests opened by this audit:**
+- Identify “Joy” / “Marion” Vilimek through birth, marriage, death, probate, electoral, company and land records; test all spellings independently, without assuming the same identity.
+- Identify the foundation by searching exact quoted phrases from Cusack and tracing the article's note 26 to its original source; then obtain the legal instrument and relevant probate record.
+- Establish the freehold owner and lessee at the Newhaven premises separately for pre-1969, 1969–1992 and post-1992 periods.
+- Locate the 1992 *Age* inquest reports and then the underlying Coroners Court file; test Storey identity only from the primary record.
+- Reconcile the 1969 and 1974 Whitaker Gazette notices against the original bankruptcy court record and the 1974 address.
+- Trace the 1986 David Elias *Age* report and its contemporaneous source documents; do not rely solely on later citations to it.
+
+**New durable source records:**
+- Watts, A., E. Clark and J. Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* (online 14 April 2026), DOI 10.1080/14443058.2026.2655773. https://doi.org/10.1080/14443058.2026.2655773
+- Carmichael, Jonathan, “From Clinical Rooms to Cult Rituals: The Dual Paths of Psychedelic Use in Melbourne,” Entheogenesis Australis, Part Three. https://www.entheogenesis.org/articles-1/melbournes-forgotten-era-the-dawn-of-psychedelic-assisted-therapy-research-and-hallucinogenic-experimentation
+- Entheogenesis Australis, “Melbourne's Forgotten Psychedelic Era: Reference & Acknowledgments.” https://www.entheogenesis.org/mfpe-references
+- *The Age*, “Inquest on death in cult hospital,” 13 March 1992 — catalogue/newspaper copy and inquest file not yet obtained.
+- *The Age*, “No sleep therapy – coroner,” 25 August 1992 — catalogue/newspaper copy and inquest file not yet obtained.
+- *The Age*, David Elias, “Psychiatric Hospital Used By Cult to Shut Down After Financial Troubles,” 13 November 1986 — cited in 2026 article; original not yet obtained.
+- State Library Victoria / Trove source trail: Commonwealth of Australia Gazette, “Bankruptcy District of the State of Victoria: Sequestration Orders,” 29 May 1969, NLA newspaper-article identifier 241051587. https://nla.gov.au/nla.news-article241051587
+
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
