@@ -1341,6 +1341,31 @@ These accounts are not fully aligned on sale date, spelling, start of hospital u
 - Victorian Heritage Database, Goldthorns, Place ID 22301 / HO102, 86 Normanby Road, Kew: https://vhdstaging.heritagecouncil.vic.gov.au/places/22301
 - PROV, “Public building files and plans,” VPRS 7882, 8044 and 8050: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
 
+
+
+### 13.14 National Trust B6460 report inspection and Dorothy Rogers book-level retrieval (3 December 2026)
+
+**National Trust record inspected beyond the landing-page summary:** The downloadable Victorian Heritage Database report for B6460 / 86 Normanby Road, Kew, Place ID 64996, generated 29 November 2026, contains a photograph described as a two-storey red-brick house with pitched roof and prominent gables. It identifies the property as B6460, 86 Normanby Road, Boroondara City; listing authority National Trust; significance level “File only”; Hermes Number 64996. The live database page says the record has minimal details and that all information on the page is maintained by the National Trust. The record category is “Residential buildings (private).”
+
+**Interpretation limit:** The report does not state that the building was used as a hospital, does not mention Goldthorns, Wondong, Newhaven, any operator or individual, and does not provide an ownership or occupancy chronology. The photograph is a heritage-record image, but its capture date and whether it depicts the building during or after any former institutional use are not established by the report. The National Trust's underlying B6460 file remains the actual retrieval target.
+
+**Dorothy Rogers book now precisely catalogued:** Kew Historical Society's Victorian Collections record identifies *A History of Kew* (Dorothy Rogers, 1973) as collection item **2017.0789**, physical description xvi, 256 pages, maps on lining papers, plates and tables. The item is a physical book; the catalogue record does not provide digitised full text. The Victorian Government Library Service catalogue independently lists the 1973 book under Rogers' name. This confirms availability as a concrete consultation/request target, but page 177 and its notes have not yet been inspected in this pass.
+
+**Related Rogers archival collection lead:** Kew Historical Society's catalogue describes a substantial Dorothy Rogers collection donated by her son in 2015, containing manuscripts, photographs, maps and documents she used in preparing *Lovely Old Homes of Kew* (1961), *A History of Kew* (1973) and local-history articles. The catalogue record for the 1960 manuscript of *Lovely Old Homes of Kew* is identifier 2015.0358. This does not establish that the Rogers collection contains a Goldthorns/Newhaven file, but supports asking the Society to check Rogers' research notes, photograph annotations and source files relating to 86 Normanby Road.
+
+**Next actions:**
+1. Ask Kew Historical Society to consult *A History of Kew* item 2017.0789 at p.177 and photograph or transcribe the relevant passage and footnotes for research use.
+2. Ask whether Rogers' working papers, annotations, photographs or correspondence for 86 Normanby Road / Goldthorns survive in the Rogers collection; specifically check manuscript 2015.0358 and any related index cards or photograph captions.
+3. Ask the National Trust for the full B6460 file description, date range, classification history, inspection/assessment notes, photographs with dates, and any cross-references to Goldthorns or the Kew Urban Conservation Study.
+4. Continue to seek item-level PROV results in VPRS 7882 and 8044 by all historic institution names and address variants; the current web-index search is not a verified catalogue no-hit.
+
+**Evidentiary status:**
+- **FACT:** National Trust/VHD B6460 report exists and identifies 86 Normanby Road; it is “File only,” category “Residential buildings (private),” and contains a building photograph. The report has minimal details.
+- **FACT:** KHS catalogue item 2017.0789 is Dorothy Rogers' 1973 *A History of Kew*, a 256-page physical book.
+- **FACT:** KHS catalogue describes a donated Rogers collection of manuscripts, photographs, maps and documents used in her local-history work; the 1960 manuscript *Lovely Old Homes of Kew* is item 2015.0358.
+- **INVESTIGATIVE LEAD:** The National Trust B6460 underlying file and the Rogers working collection may contain historical photographs or references useful to the Goldthorns/Newhaven chronology.
+- **NOT ESTABLISHED:** Any hospital use, Newhaven/Wondong mention, named person, legal ownership or operating role in the B6460 report or uninspected Rogers materials.
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1423,7 +1448,19 @@ The following source references were present in prior working conversation conte
 - **PROV:** “Public building files and plans,” VPRS 7882, 8044 and 8050; privately operated hospitals are within scope, but no Newhaven-specific catalogue item has been verified in this research pass. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
 - **Broken Rites / Parliament submission:** Newhaven passage repeated in R. J. Stove's Parliament submission; treat as one dependent source family for repeated claims, not independent corroboration. https://www.brokenrites.org.au/drupal/node/136 ; https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
 
+
+### 14.10 National Trust report inspection and Dorothy Rogers collection retrieval — 3 December 2026
+
+- **Victorian Heritage Database / National Trust:** Downloadable report for B6460, 86 Normanby Road, Kew, Place ID 64996 / Hermes Number 64996, generated 29 November 2026. Contains one described building photograph; “File only”; category “Residential buildings (private)”; minimal details. https://vhdstaging.heritagecouncil.vic.gov.au/places/64996/download-report
+- **Victorian Heritage Database:** B6460 landing page; all page information maintained by National Trust; record has minimal details. https://vhdstaging.heritagecouncil.vic.gov.au/places/64996
+- **Kew Historical Society / Victorian Collections:** Dorothy Rogers, *A History of Kew* (1973), item 2017.0789; physical book, xvi + 256 pages. https://victoriancollections.net.au/items/5f017d29c7804c18a8946ec6
+- **Victorian Government Library Service:** Catalogue search result for Dorothy Rogers, *A History of Kew* (1973), record SD_ILS:51811. https://www.vgls.vic.gov.au/client/en_AU/vgls/search/results?av=0&ps=300&qu=Kew+%28Vic.%29+--+History.&st=RE
+- **Kew Historical Society / Victorian Collections:** Dorothy Rogers, *Lovely Old Homes of Kew* manuscript (1960), item 2015.0358; catalogue describes its provenance within the donated Rogers collection. https://victoriancollections.net.au/items/57ca2f08d0cdd11c7cc01a93
+- **Kew Historical Society:** KHS newsletter describing the Rogers collection and its use in her local-history publications. https://kewhistoricalsociety.org.au/khs/wp-content/uploads/KHSNewsletter-2023-1.pdf
+
 ## 15. Change log
+
+- **3 December 2026:** Inspected the downloadable National Trust/VHD B6460 report for 86 Normanby Road: it contains a building photograph, identifies the category as residential buildings (private), labels the record “File only,” and states the record has minimal details; explicitly recorded that it does not establish hospital use or Newhaven history. Added precise Kew Historical Society catalogue item 2017.0789 for Dorothy Rogers' 1973 *A History of Kew*, the independent VGLS catalogue record, and the related Rogers manuscript collection lead 2015.0358. Added requests for page 177, Rogers' working papers and the underlying National Trust file; none of those materials is claimed as inspected.
 
 - **3 December 2026:** Added the separate National Trust heritage-file lead B6460 / VHD Place ID 64996 for 86 Normanby Road, explicitly distinguished it from Boroondara's Goldthorns record, and recorded that the underlying National Trust file remains uninspected. Reiterated that the Broken Rites page and Parliament submission are a dependent source family for the repeated Newhaven claims. Recorded that public web-index searches did not establish a PROV catalogue no-hit and that no Newhaven-specific VPRS 7882/8044 item has yet been verified.
 
