@@ -3308,6 +3308,51 @@ The 1949 register lists Alan Frederick at **1451 Burke Road, East Kew**, and Nor
 4. Compare the official address records with the title, VPRS 8040 valuation, Kew rate-book and 1940/1925 plan evidence. Do not use the official hospital listing as a substitute for title evidence.
 5. Search official records around the reported 1992 cessation for cancellation, change of use or transition to a nursing-home/residential use; a secondary claim of closure remains unverified.
 
+
+### 13.57 Mayday Hills agency chronology — official PROV identity control and Whitaker search boundary (5 December 2026)
+
+**Official PROV agency description inspected:** VA 2842, “Beechworth” (Public Record Office Victoria; ARDC Research Data Australia record). The agency description states that the Beechworth institution operated under successive names and is registered as one continuous agency because its function and structure did not alter significantly:
+- Beechworth Asylum, 1867–1905;
+- Hospital for the Insane, 1905–1934;
+- Beechworth Mental Hospital, 1934–1967;
+- Mayday Hills Mental Hospital, 1967–1991;
+- Mayday Hills Psychiatric Hospital, 1978–1995.
+
+The same description states that a Psychiatric Hospital was proclaimed under the Mental Health Act 1959 in 1977; the former institution closed circa 1996 and psychiatric patient services moved to Beechworth Hospital (VA 5028). It describes a separate Beechworth Training Centre operating within the institution from 1964–1990. These are distinct functions/designations within the Beechworth institutional history, not Newhaven and not the Kew institutions.
+
+**Cross-lane significance:** This gives the Whitaker lane a precise institutional archive identity and date framework. Any proposed Whitaker/Mayday Hills appointment or transfer must be tested against VA 2842's staff/personnel and administrative records, and against the exact employing entity and date. The agency chronology alone does not establish that Howard/Lance Howard Whitaker worked there, that he met Raynor Carey Johnson there, or that Mayday Hills had any organisational relationship with Newhaven or The Family.
+
+**Negative search recorded:** The searchable full-text version of Eileen Clark's Charles Sturt University thesis, *Snapshots from Mayday Hills: A multidisciplinary study of Beechworth's psychiatric hospital, 1900–1995* (submitted January 2023), was searched for “Whitaker” and “Raynor”; neither term returned a match. This is a bounded negative search of that thesis text only, not proof that the individuals are absent from all Mayday Hills records. The thesis lists Clark, Munday and Watts' 2022 article “Working Up Top: Employment at Mayday Hills Mental Hospital, Beechworth, Victoria, 1960–1995” among its professional works. That article/thesis is relevant institutional employment context, but it is not a personnel register and does not supply the missing Whitaker bridge.
+
+**Archive identity and retrieval control:**
+- **Agency identifier:** VA 2842 (Beechworth / Mayday Hills institutional history).
+- **Official PROV agency page:** https://prov.vic.gov.au/archive/VA2842
+- **ARDC agency description:** https://researchdata.edu.au/beechworth-asylum-1867-1978-1995/491260
+- **Thesis:** Eileen Clark, *Snapshots from Mayday Hills* (Charles Sturt University, January 2023), repository PDF: https://researchoutput.csu.edu.au/ws/portalfiles/portal/349241275/CLARK_Final_CRO.pdf
+- The PROV/ARDC page is an agency description, not an item-level personnel record. No exact Whitaker staff file, appointment instrument, payroll entry, transfer record or correspondence was located in this pass.
+
+**Next tests:**
+1. Search the PROV catalogue under VA 2842 and its associated record series for staff establishment, appointment, payroll, superintendent/medical officer, correspondence and annual-report records covering the reported Whitaker dates.
+2. Search exact name variants separately: Howard Whitaker; Lance Howard Whitaker; L. H. Whitaker; Howard L. Whitaker. Require a second identifier (occupation, date, address, registration number or employer) before merging records.
+3. Search Raynor Carey Johnson independently and then test any proposed connection against dated correspondence, appointment records, committee minutes or institutional rosters.
+4. Keep the 1967–1991 Mental Hospital and 1978–1995 Psychiatric Hospital designations distinct in chronology, while recognising PROV's agency-level continuity description.
+5. Do not infer Newhaven involvement from any Mayday Hills appointment or from professional co-presence.
+
+**Evidentiary status:**
+- **FACT / CONFIRMED:** PROV's official agency description assigns VA 2842 to the Beechworth/Mayday Hills institutional sequence and states the listed designation periods.
+- **FACT / CONFIRMED:** the searched thesis text returned no matches for “Whitaker” or “Raynor.”
+- **INVESTIGATIVE LEAD:** VA 2842-associated personnel and administrative series are the correct institutional archive family to test reported Mayday Hills employment.
+- **NOT ESTABLISHED:** Whitaker employment at Mayday Hills, a Whitaker–Johnson professional relationship, any bridge to Newhaven, or any connection between the Beechworth institution and The Family.
+
+**Six-lane status at this run boundary (5 December 2026):**
+- **Lane 1 — Property/titles:** official 1962, 1977, 1978 and 1984 records already in §13.56 confirm the Newhaven facility/address pairing on those dates; no title/transfer/rate-book record obtained in this pass. Current property aggregator material is not accepted as title evidence.
+- **Lane 2 — Newhaven institution:** facility/address chronology is strengthened by the existing official records; legal proprietor, licensee, operator, trustee, administrator, staffing and exact closure remain NOT ESTABLISHED. No item-level licence or governance file obtained.
+- **Lane 3 — Villimek/probate:** no new primary identity/probate/death/company/trust record obtained. Joy, Marion and Joan remain separate identities; name similarity is insufficient.
+- **Lane 4 — Whitaker network:** VA 2842 supplies the correct Beechworth institutional archive identity and chronology; no Whitaker/Johnson personnel bridge found. Thesis negative search is bounded, not exhaustive.
+- **Lane 5 — newspapers/inquests:** Coroners Court public guidance confirms older published findings can be searched through AustLII; the current public findings page search did not identify a Newhaven/1992 case in this pass. No case number, finding or original newspaper/broadcast record obtained.
+- **Lane 6 — government/archives/courts:** VA 2842 agency identity confirmed. PROV item-level search, private-hospital register extraction, council file retrieval, AFP FOI response, AGD disposal authority and exact 1992 coronial file remain outstanding. No claim is made that an archive series was exhaustively searched where only an agency description or public guide was inspected.
+
+
 ### 14.52 Victorian primary-source register: Newhaven address and regulatory identifiers (5 December 2026)
 
 - **Victoria Government Gazette**, No. 96, 29 August 1962, p. 3151, item 2480: estate notice for Abbie Marie Thwaites, “late of Newhaven Private Hospital, 86 Normanby-road, Kew.” Official PDF: https://gazette.slv.vic.gov.au/images/1962/V/general/96.pdf
@@ -3318,3 +3363,14 @@ The 1949 register lists Alan Frederick at **1451 Burke Road, East Kew**, and Nor
 - **Access note:** the Gazette archive states that its PDFs are scans and that OCR/index errors may occur. Preserve the original PDFs and page images; where an OCR rendering conflicts with the scan, cite the scan and record the discrepancy. The official records above were inspected for the cited entries; no underlying licence application, renewal file, operator instrument or title record was obtained in this pass.
 
 - 2026-12-05: Added §13.56 / §14.52. Inspected official Victorian primary records locating Newhaven/Newhaven Private Hospital at 86 Normanby Road, Kew in a 1962 estate notice, the 1976-dated/1977-published Motor Accidents Board list, the 1978 private-hospital registration answer, and 1984 official Motor Accidents Board and Poisons Register records. Added licence no. 290012060 and agreement no. 004340 as search anchors. Updated the dashboard and property register to distinguish confirmed facility/address records from the still-unresolved legal operator, title, ownership, staffing and conduct questions.
+
+
+### 14.53 Mayday Hills / Beechworth institutional identity and personnel-search boundary — 5 December 2026
+
+- **Public Record Office Victoria / ARDC:** VA 2842, “Beechworth” agency description. Records the successive institutional designations and dates: Beechworth Asylum (1867–1905), Hospital for the Insane (1905–1934), Beechworth Mental Hospital (1934–1967), Mayday Hills Mental Hospital (1967–1991), and Mayday Hills Psychiatric Hospital (1978–1995); describes the agency as continuous and records the circa-1996 closure. https://researchdata.edu.au/beechworth-asylum-1867-1978-1995/491260
+- **PROV:** VA 2842 official agency page. https://prov.vic.gov.au/archive/VA2842
+- **Charles Sturt University:** Eileen Clark, *Snapshots from Mayday Hills: A multidisciplinary study of Beechworth's psychiatric hospital, 1900–1995* (January 2023). Searchable thesis text was checked for “Whitaker” and “Raynor”; no matches returned. This negative result is limited to this thesis text and does not establish absence from personnel records. https://researchoutput.csu.edu.au/ws/portalfiles/portal/349241275/CLARK_Final_CRO.pdf
+- **Coroners Court of Victoria:** Findings search guidance, including older published findings via AustLII; no Newhaven-specific 1992 finding/case was identified in this pass. https://coronerscourt.vic.gov.au/inquests-findings/findings
+
+
+- 2026-12-05: Added §13.57 / §14.53 with the official PROV VA 2842 Beechworth/Mayday Hills agency chronology, a bounded negative search of the CSU thesis for Whitaker/Raynor, and a six-lane status snapshot. No unsupported Whitaker, Johnson, Villimek or Newhaven governance connection was asserted.
