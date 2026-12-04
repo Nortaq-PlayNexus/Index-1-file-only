@@ -3,14 +3,14 @@
 **Repository:** Nortaq-PlayNexus/Index-1-file-only  
 **Canonical file:** `MASTER_INVESTIGATION_INDEX.md`  
 **Status:** Living master index — initial repository population  
-**Last updated:** 3 December 2026  
+**Last updated:** 5 December 2026  
 **Handling:** Research index; preserve source provenance, privacy, and evidentiary distinctions.
 
 > **Scope and integrity note:** This file consolidates the research facts, leads, archive references, and source notes available in the working conversation at the time of initial publication. It is not represented as a byte-for-byte recovery of any earlier index or as a complete inventory of the user's local archive. Earlier provisional IDs are retained where supplied, but must not be treated as canonical until reconciled against the original index. No source, document, archive file, relationship, or allegation is upgraded merely because it appears in this index.
 
 ---
 
-## CURRENT INVESTIGATION DASHBOARD — 3 DECEMBER 2026
+## CURRENT INVESTIGATION DASHBOARD — 5 DECEMBER 2026
 
 **Current phase:** Reconstruct the Newhaven premises, its legal/operational identity, and the surviving government record trail. This dashboard is the current execution view; the detailed historical registers and prior leads remain below.
 
@@ -19,8 +19,8 @@
 | Question | Current position | What would resolve it |
 |---|---|---|
 | Goldthorns site identity | STRONGLY SUPPORTED as 86 Normanby Road through heritage identification; exact parcel/building footprint still needs primary reconciliation | Inspect 1925 plan and 1931 flyer; title and council records |
-| Goldthorns → Wodonga Hospital → Newhaven sequence | REPORTED in Kew Historical Society secondary history | Dated rate books, title, council and Health Department records |
-| Newhaven's exact legal operator and licence holder | NOT ESTABLISHED | Private-hospital registration and company/association records |
+| Goldthorns → Wondong/Wodonga Hospital → Newhaven sequence | Predecessor sequence remains REPORTED in Kew Historical Society and heritage sources; Newhaven at 86 Normanby Road is now corroborated by official 1962–1984 records | Dated rate books, title, council and Health Department records |
+| Newhaven's facility/address and regulatory entries | CONFIRMED in official 1962–1984 records; legal operator and licence-holder identity NOT ESTABLISHED | Search licence no. 290012060, agreement no. 004340, private-hospital registration and company/association records |
 | Freehold owner, lessee, foundation and trustees | NOT ESTABLISHED; published accounts differ | Title instruments, probate, trust/company documents and lease |
 | Whitaker's Newhaven role and dates | REPORTED / INVESTIGATIVE LEAD | Appointment, employment, correspondence and hospital records |
 | Newhaven links to other Kew institutions | NOT ESTABLISHED as a general proposition | Specific dated primary records for each proposed connection |
@@ -30,7 +30,7 @@
 1. **Kew Historical Society originals:** request inspection or high-resolution copies of item 2016.0347.1 (1925 subdivision plan, both sides) and item 2017.0447 (1931 four-page executor's auction flyer, all pages). Record annotations, legal descriptions, lot numbers, dimensions, photographs, reverse-side content and any sale outcome. Catalogue records have been inspected; the physical originals have not.
 2. **PROV Public Building Files and Plans:** search VPRS 7882, 8044 and 8050 using Newhaven, Newhaven Private Hospital, Wodonga Hospital, Goldthorns, 86 Normanby Road, Normanby Road, East Kew and Kew. PROV explicitly includes privately owned hospitals in this public-building record group. Files are box-organised, so request the relevant box references and inspect the whole box where necessary.
 3. **Health Department finding aid:** ask the current Department of Health records custodian to confirm whether VPRS 14837's untransferred card index remains in its custody and whether it can search by institution/address/operator. Request card titles, file numbers and successor references only; no patient-level or clinical information.
-4. **Private-hospital regulatory records:** obtain the complete item list and search VPRS 14844 first, then VPRS 14845 and VPRS 14846. Keep these separate from VPRS 14836 public-health correspondence and VPRS 7882 building-compliance files.
+4. **Private-hospital regulatory records:** obtain the complete item list and search VPRS 14844 first, then VPRS 14845 and VPRS 14846. Use licence no. 290012060 and agreement no. 004340 as search anchors. Keep these separate from VPRS 14836 public-health correspondence and VPRS 7882 building-compliance files.
 5. **Property and local-government chain:** identify the exact parcel from the plans; then seek title instruments, historical rate/valuation entries, planning/building permits and dated occupancy/operator entries from the relevant custodians.
 6. **Legal control and people:** only after the premises and date range are bounded, test the legal foundation, estate/probate, company, lease, licence and appointment claims separately.
 
@@ -581,7 +581,7 @@ Do not import these claims into the factual people register, network map, or con
 
 | Property / place | Current classification | Main unresolved issue |
 |---|---|---|
-| 86 Normanby Road, Kew (Goldthorns) | Historic property fact; Newhaven association unresolved | Exact building/parcel/address chronology |
+| 86 Normanby Road, Kew (Goldthorns) | Historic property fact; Newhaven address corroborated by official 1962–1984 records | Exact building/parcel/title continuity and legal operator |
 | 34 Rowland Street, Kew | Address in 1974 bankruptcy notice for Lance Howard Whitaker | Nature and dates of occupancy or practice |
 | 12 The Ridgeway, Ivanhoe | Address in 1950/1951 Gazette entries for Whitaker names | Identity and relationship; duration of residence |
 | Santiniketan Lodge | INVESTIGATIVE LEAD | Exact address, ownership, occupancy, meeting use |
@@ -589,7 +589,7 @@ Do not import these claims into the factual people register, network map, or con
 | Belgrave–Ferny Creek Road / TP827991 Lots 1–2 | Existing Phase 38 property track | Title chain, site relationships, LFAC bridge evidence |
 | Dandenong Hills property lead | INVESTIGATIVE LEAD | Exact parcel and Whitaker link |
 | Albury location lead | INVESTIGATIVE LEAD | Exact address, date, and nature of connection |
-| Newhaven hospital site, East Kew / Kew | Core unresolved property | Legal address, title, boundaries, building identity, dates |
+| Newhaven hospital site, East Kew / Kew | Core property; 86 Normanby Road strongly supported by official records | Legal title, boundaries, building footprint, operator and dates |
 | Mayday Hills, Beechworth | Institutional site history | Any specific Whitaker appointment or Family connection |
 
 **Address-resolution protocol:** Record historical street number, current street number (if verified), lot/plan, title volume/folio, parcel geometry, source date, and whether the address is residential, postal, institutional, or clinical. Do not map a person to a property from an address-only coincidence.
@@ -1824,6 +1824,8 @@ The following source references were present in prior working conversation conte
 - **Third-party DOJ document search mirror:** discovery-only transcription pointer for EFTA00129247 p.4; not the official source PDF and not authentication. Do not cite as proof of allegations. Original DOJ file and duplicate comparison remain outstanding.
 
 ## 15. Change log
+
+- **5 December 2026 — Victorian primary-record sweep:** Added sections 13.56 and 14.52. Inspected official Victorian Gazette and Hansard records locating Newhaven at 86 Normanby Road, Kew in a 1962 estate notice, 1976-dated/1977-published and 1984 Motor Accidents Board lists, the 1978 private-hospital registration answer, and the 1984 Poisons Register hospital-authority entry (licence no. 290012060). Added agreement no. 004340 as a second administrative identifier. These records establish facility/address and regulatory-record leads, not ownership, operator identity, patient status, or alleged conduct. Updated the dashboard and property register while preserving unresolved legal-control questions.
 
 - **4 December 2026 — coordinated six-lane sweep:** Added section 13.55 and source register 14.51. Reconfirmed the official Goldthorns HO102 identity and MMBW 2406 retrieval lead; revalidated PROV VPRS 7882/8044/8050 public-building scope and box-level search method; retained Villimek ownership and Hamilton-Byrne administrator claims as source-dependent reports; recorded no primary probate/title/licensing hit in this web-indexed pass; kept Whitaker–Johnson/Mayday Hills links as unverified pending personnel and correspondence records; added the official Coroners Court findings search, Form 45 access policy and case-identification route for the reported 1992 Newhaven inquest; recorded AFP FOI and AGD disposal leads as pending; added a carefully qualified discovery-only transcription pointer for EFTA00129247 p.4 and the duplicate-authentication requirement for EFTA00129247–252 / EFTA00129253–258. Added a 16-item live unresolved-leads register and explicit negative-search/access-barrier log. No allegations were treated as fact, no deceased identity was inferred, and no restricted substance-use details were pursued.
 
@@ -3273,3 +3275,46 @@ The 1949 register lists Alan Frederick at **1451 Burke Road, East Kew**, and Nor
 5. Only after title volume/folio or lot/plan is established should the title chain be treated as the ownership test. A directory entry alone is not title evidence; VPRS taxpayer details should be corroborated by title where possible.
 
 - 2026-12-03: Added §13.54 / §14.50. Clarified PROV VPRS 8040 browse-by-location/street-letter retrieval, its property-level fields and the series catalogue's warning about removed/possibly destroyed filled pages. Confirmed the SLV guide specifically lists the 1942 Sands & McDougall Victorian Directory in its Ancestry/CD-ROM holdings and recorded directory limitations. No actual Goldthorns register or directory entry claimed as inspected.
+
+
+### 13.56 Victorian primary records: Newhaven at 86 Normanby Road, 1962–1984 (5 December 2026)
+
+**New primary-record finding:** official Victorian Government Gazette and Victorian Parliament records now establish the name/address pairing **Newhaven / Newhaven Private Hospital — 86 Normanby Road, Kew** across several dates. These records are stronger than later secondary address repetitions, but each record proves only the proposition stated below.
+
+1. **1962 estate notice:** *Victoria Government Gazette*, No. 96, 29 August 1962, p. 3151, item 2480, records the estate of Abbie Marie Thwaites as “late of Newhaven Private Hospital, 86 Normanby-road, Kew” and gives her death date as 20 February 1962. This establishes that the named facility/address was in use by February–August 1962. “Late of” is not a patient-status finding; the notice does not identify the operator, owner, registration category, or circumstances of the deceased person's presence there.
+2. **1976/1977 Motor Accidents Board list:** *Victoria Government Gazette*, No. 14, 11 March 1977, printed p. 657, publishes a list labelled November 1976 under the Motor Accidents Act 1973. In the “Private & Bush Nursing Hospitals” section it lists **Newhaven Private Hospital, 86 Normanby Road, Kew 3101**. This is an official agreement/listing record, not by itself a private-hospital licence or ownership record.
+3. **1978 private-hospital registration answer:** Victorian Parliamentary Questions on Notice, 10 October 1978, Question No. 1238, asks for hospitals and nursing-home beds registered under the private-hospital regulations and asks for the name/address of each registered hospital. The answer lists **Newhaven, 86 Normanby Road, Kew** among the metropolitan hospitals. The table gives aggregate bed totals by category; it does not assign a bed count, proprietor, or licence holder to Newhaven in the reproduced list.
+4. **1984 Motor Accidents Board list:** *Victoria Government Gazette*, No. 101, 20 September 1984, printed p. 3317, publishes the list dated 30 June 1984. It lists **Newhaven Private Hospital, 86 Normanby Road, Kew** with agreement number **004340** in the “Private & Bush Nursing Hospitals” section. The agreement number is a retrieval anchor, not proof of ownership or clinical practice.
+5. **1984 Poisons Register:** *Victoria Government Gazette*, No. 105, 5 October 1984, printed p. 3639, “Hospital Authorities” section of the *Poisons Register for 1984*, lists **licence no. 290012060 — Newhaven Hospital, 86 Normanby Road, Kew 3101**. The gazette identifies this as a hospital-authority entry under the Poisons Act 1962 register. It does not name a natural-person or corporate operator in the line itself, and the “Newhaven Hospital” wording should be retained as a name variant rather than silently treated as a new entity.
+
+**What this changes:**
+
+- The exact Newhaven address is now **CONFIRMED in official government records** for the 1962 notice, 1976-dated/1977-published agreement list, 1978 registration answer, and 1984 government lists. The records do not prove that the same legal entity, operator, building footprint, or title continued unchanged across every date.
+- The 1984 Poisons Register supplies a concrete licence number (**290012060**) for searches of successor regulatory records. The 1984 Motor Accidents Board agreement number (**004340**) is a second administrative identifier.
+- The official records support a bounded institutional chronology, not the claim that a particular person owned, managed, staffed, recruited at, or misused the hospital.
+- The separate **Wodonga District Hospital** entry in the 1977 Gazette's public-hospital list remains a useful name-collision control. It must not be conflated with Newhaven at Kew; the 1988 Kew heritage study's “Wondong Private Hospital” predecessor spelling remains a separate secondary-source issue.
+
+**Evidentiary status:**
+
+- **FACT / CONFIRMED:** the listed official records identify Newhaven/Newhaven Private Hospital at 86 Normanby Road, Kew, on the dates and in the administrative contexts described.
+- **INVESTIGATIVE LEAD:** licence no. 290012060, agreement no. 004340, the 1978 registration-list entry, and the 1962 estate notice can be used to request item-level regulatory, licensing, rate, title and operator records.
+- **NOT ESTABLISHED:** registered freehold owner, lessee, proprietor, licence-holder identity beyond the facility-name entry, incorporated entity, trust/foundation, manager, staffing, bed count for Newhaven, exact opening/closure date, and any allegation concerning patients or The Family.
+
+**Next tests:**
+
+1. Ask PROV and the Department of Health records custodian to search VPRS 14844, VPRS 14836/14837 and successor records using **Newhaven Hospital**, **Newhaven Private Hospital**, **86 Normanby Road**, licence **290012060**, and agreement **004340**.
+2. Request the underlying 1978 private-hospital registration item or register page and determine whether it records bed capacity, proprietor, superintendent, renewal, transfer or cancellation.
+3. Search the 1984 licence number in later *Poisons Register* issues and any Departmental indexes, recording whether the entry was renewed, varied, transferred or cancelled.
+4. Compare the official address records with the title, VPRS 8040 valuation, Kew rate-book and 1940/1925 plan evidence. Do not use the official hospital listing as a substitute for title evidence.
+5. Search official records around the reported 1992 cessation for cancellation, change of use or transition to a nursing-home/residential use; a secondary claim of closure remains unverified.
+
+### 14.52 Victorian primary-source register: Newhaven address and regulatory identifiers (5 December 2026)
+
+- **Victoria Government Gazette**, No. 96, 29 August 1962, p. 3151, item 2480: estate notice for Abbie Marie Thwaites, “late of Newhaven Private Hospital, 86 Normanby-road, Kew.” Official PDF: https://gazette.slv.vic.gov.au/images/1962/V/general/96.pdf
+- **Victoria Government Gazette**, No. 14, 11 March 1977, p. 657: Motor Accidents Act 1973 list labelled November 1976; “Private & Bush Nursing Hospitals” entry for Newhaven Private Hospital, 86 Normanby Road, Kew 3101. Official PDF: https://gazette.slv.vic.gov.au/images/1977/V/general/14.pdf
+- **Victorian Parliament**, *Questions on Notice*, 10 October 1978, Question No. 1238, printed pp. 4423–4424; Newhaven entry at p. 4424. Official PDF: https://www.parliament.vic.gov.au/4afc6b/globalassets/hansard-historical-documents/weekly/1978/19781010-19781012-hansard-combined.pdf
+- **Victoria Government Gazette**, No. 101, 20 September 1984, p. 3317: Motor Accidents Act 1973 list dated 30 June 1984; Newhaven Private Hospital, 86 Normanby Road, agreement no. 004340. Official PDF: https://gazette.slv.vic.gov.au/images/1984/V/general/101.pdf
+- **Victoria Government Gazette**, No. 105, 5 October 1984, p. 3639: *Poisons Register for 1984*, “Hospital Authorities”; licence no. 290012060 for Newhaven Hospital, 86 Normanby Road, Kew 3101. Official PDF: https://gazette.slv.vic.gov.au/images/1984/V/general/105.pdf
+- **Access note:** the Gazette archive states that its PDFs are scans and that OCR/index errors may occur. Preserve the original PDFs and page images; where an OCR rendering conflicts with the scan, cite the scan and record the discrepancy. The official records above were inspected for the cited entries; no underlying licence application, renewal file, operator instrument or title record was obtained in this pass.
+
+- 2026-12-05: Added §13.56 / §14.52. Inspected official Victorian primary records locating Newhaven/Newhaven Private Hospital at 86 Normanby Road, Kew in a 1962 estate notice, the 1976-dated/1977-published Motor Accidents Board list, the 1978 private-hospital registration answer, and 1984 official Motor Accidents Board and Poisons Register records. Added licence no. 290012060 and agreement no. 004340 as search anchors. Updated the dashboard and property register to distinguish confirmed facility/address records from the still-unresolved legal operator, title, ownership, staffing and conduct questions.
