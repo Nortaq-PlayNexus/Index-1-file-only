@@ -1412,6 +1412,63 @@ These accounts are not fully aligned on sale date, spelling, start of hospital u
 - **INVESTIGATIVE LEAD:** The National Trust B6460 underlying file and the Rogers working collection may contain historical photographs or references useful to the Goldthorns/Newhaven chronology.
 - **NOT ESTABLISHED:** Any hospital use, Newhaven/Wondong mention, named person, legal ownership or operating role in the B6460 report or uninspected Rogers materials.
 
+### 14.54 Gazette nurse-register identity chain and 2026 Whitaker article — 7 December 2026
+
+- **Victoria Government Gazette**, No.123, 28 June 1943, p.1535: Nurses Board supplement records Mary Elizabeth Trembath (née Bennett), registration 3595, address 86 Normanby Road, East Kew. https://gazette.slv.vic.gov.au/images/1943/V/general/123.pdf#page=25
+- **Victoria Government Gazette**, No.103, 9 August 1945, p.2121: Nurses Board supplement records Dorothy Mary Trembath, registration 12086, address 86 Normanby Road, East Kew; training establishment Royal Melbourne Hospital, February 1944. https://gazette.slv.vic.gov.au/images/1945/V/general/103.pdf#page=13
+- **Victoria Government Gazette**, No.14, 28 February 1958, p.548: Change of Name by Marriage and Deed Poll, 1956—General Nurses; registration 12086, Dorothy Mary Fenton (née Trembath). https://gazette.slv.vic.gov.au/images/1958/V/general/13.pdf#page=50
+- **Watts, Alison; Clark, Eileen; Munday, Jennifer**, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* 50(2) (2026), 202–217, DOI 10.1080/14443058.2026.2655773. Peer-reviewed oral-history/secondary synthesis; not a primary personnel or title record. https://doi.org/10.1080/14443058.2026.2655773
+- **Southern Cross University research portal:** bibliographic record and abstract for Watts, Clark & Munday 2026 article. https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Dr-Howard-Whitaker-and-LSD-Assisted-Therapy/991013371861002368
+
+### 13.58 Gazette identity chain for Trembath nurses and 2026 Whitaker study audit — 7 December 2026
+
+**New primary-source identity chain — Dorothy Mary Trembath / Fenton:**
+1. *Victoria Government Gazette*, No. 103, 9 August 1945, p.2121, Nurses Board Supplement to the Register of Nurses: registration **12086**, registered **31 March 1944**, “Trembath, Dorothy Mary,” address **86 Normanby-road, East Kew**; hospital/training establishment column says Royal Melbourne Hospital, February 1944. This is an official registration entry and address record. It does not say she worked at, was employed by, or was a patient of any institution at 86 Normanby Road.
+2. *Victoria Government Gazette*, No. 14, 28 February 1958, p.548, “Change of Name by Marriage and Deed Poll, 1956—General Nurses”: registration **12086**, “Fenton (née Trembath), Dorothy Mary,” address 7 Llewellyn-street, Beaumaris. The identical Nurses Board registration number and full given names strongly establish that the 1945 Dorothy Mary Trembath entry and 1958 Dorothy Mary Fenton entry are the same registered nurse.
+3. *Victoria Government Gazette*, No. 123, 28 June 1943, p.1535, Supplement to Register of Nurses for period ending 31 December 1942: registration **3595**, “Trembath (née Bennett), Mary Elizabeth,” address **86 Normanby-road, East Kew**. This is a separate registered individual from Dorothy Mary Trembath (registration 12086). No relationship between Mary Elizabeth and Dorothy Mary is established by these records.
+
+**Interpretive limits:** These official Nurses Board entries show that two separately registered nurses were recorded at the address in the early-to-mid 1940s. The register's “address” column is not a property title, employer record, hospital register, tenancy record or proof of institutional use. The training-establishment column identifies their recorded nursing training history, not an employer at the address. Do not infer family relationship, shared employment, or operation of a hospital at 86 Normanby Road from these entries.
+
+**New peer-reviewed secondary source — Whitaker / Newhaven / Johnson / Mayday Hills:** Alison Watts, Eileen Clark and Jennifer Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* 50(2) (2026), pp.202–217, DOI **10.1080/14443058.2026.2655773**, published online 13 April 2026; version-of-record bibliographic record gives June 2026 issue. The article's searchable full-text abstract and introduction make explicit a set of historical claims not previously assembled in this index: it describes Whitaker's Newhaven work and Mayday Hills appointment; identifies Raynor Johnson as the person through whom Whitaker was introduced to Anne Hamilton-Byrne; and identifies Newhaven's owner/head matron using the spelling “Marion Vilimek.” Its account draws on interviews with three former Mayday Hills employees and a wider social-history project; the article's own footnotes cite secondary works including Johnston and Jones, Lomax and Whitaker's published professional writing. It is therefore a valuable peer-reviewed synthesis and oral-history source, but it is not itself a personnel file, title, trust deed, hospital register or contemporaneous appointment letter. The publisher page was discoverable but not fully accessible to the web open tool in this pass; bibliographic details and searchable excerpts were obtained from Taylor & Francis and Southern Cross University research portal records.
+
+**Cross-lane significance and identity control:**
+- The 2026 article supplies a specific reported introduction route via Raynor Johnson, moving the Whitaker/Johnson question beyond mere university co-presence. This remains **REPORTED / STRONGLY SUPPORTED SECONDARY HISTORY**, not proof of the exact date, setting or content of an introduction; obtain the cited source behind the relevant footnotes and any contemporaneous correspondence.
+- The article spells the name **Vilimek** (one “l” after Vi) in its Newhaven account; the 2013 Parliament submission / Broken Rites source family spells **Villimek**. Treat this as a spelling discrepancy, not proof of two people or proof of a single person. Keep Joy, Marion and Joan as distinct identity candidates until primary civil/probate/title/company evidence links them.
+- The article reports a Newhaven-to-Mayday Hills career chronology, but institutional transition does not establish continuing organisational ties between Newhaven, The Family and Mayday Hills.
+- The article is not independent corroboration for every proposition where its footnotes rely on the same secondary works already in the source register. Record footnote-level dependencies before counting sources.
+
+**Negative search / access limits in this pass:**
+- Exact-name searches for “Howard Whitaker” / “Lance Howard Whitaker” with Mayday Hills / Beechworth did not surface a new primary PROV personnel file or appointment record.
+- Searches for Marion Villimek probate did not surface a primary probate result.
+- Searches for a Newhaven-specific 1992 coronial file or finding did not identify a case number.
+- PROV public-building guidance and VPRS 8040 valuation-register guidance were accessible as public descriptions, but the catalogue itself did not yield a Newhaven-specific item/file identifier in this pass.
+- Taylor & Francis full article page could not be opened by the web tool; use its DOI and the Southern Cross University repository record as bibliographic retrieval points. No full text has been independently downloaded or manually checked page by page in this run.
+
+**Next verification steps:**
+1. Search the Nurses Board Gazette sequence for all entries and name-change notices associated with registrations 3595 and 12086, retaining the two people as separate identity records.
+2. Trace Dorothy Mary Fenton's official registration and any further Gazette notices only as an identity-control exercise; do not infer a connection to Newhaven.
+3. Obtain the complete 2026 Watts/Clark/Munday article and build a footnote-level claim/source matrix for Whitaker, Johnson, Newhaven, Mayday Hills and Vilimek; distinguish interviews, contemporaneous documents and secondary references.
+4. Retrieve the specific sources cited in the article's footnotes concerning Whitaker's introduction to Johnson/Hamilton-Byrne, and test them against contemporary university, professional, employment and institutional records.
+5. Continue item-level searches for VPRS 7882/P1 and VPRS 8044 plans for 86 Normanby Road, and VPRS 8040 valuation registers for the address and parcel identifiers.
+6. Keep the 1992 coronial case, Villimek probate, Newhaven registration/governance and Goldthorns title-chain leads open; no result in this pass closes them.
+
+**Evidentiary labels:**
+- **FACT / CONFIRMED:** Gazette No.123 (28 June 1943), p.1535 records Mary Elizabeth Trembath, reg.3595, at 86 Normanby Road; Gazette No.103 (9 August 1945), p.2121 records Dorothy Mary Trembath, reg.12086, at the same address; Gazette No.14 (28 February 1958), p.548 records Dorothy Mary Fenton (née Trembath), reg.12086.
+- **STRONGLY SUPPORTED:** 1945 Dorothy Mary Trembath and 1958 Dorothy Mary Fenton are the same registered nurse because the full given names and unique registration number match.
+- **NOT ESTABLISHED:** Any relationship between Mary Elizabeth Trembath and Dorothy Mary Trembath; either nurse's employment at or connection with a hospital at the address; the property's institutional use in 1943–1945.
+- **FACT / CONFIRMED:** The 2026 peer-reviewed article exists, with the bibliographic details recorded above.
+- **REPORTED / STRONGLY SUPPORTED SECONDARY HISTORY:** The article's Whitaker–Newhaven–Mayday Hills and Raynor Johnson introduction claims, based on its mixed oral-history and secondary-source apparatus.
+- **NOT ESTABLISHED:** The precise introduction event/date, a Newhaven–Mayday Hills organisational relationship, or any inference of wrongdoing from professional or address overlap.
+
+**Durable sources:**
+- *Victoria Government Gazette*, No.123, 28 June 1943, p.1535: https://gazette.slv.vic.gov.au/images/1943/V/general/123.pdf#page=25
+- *Victoria Government Gazette*, No.103, 9 August 1945, p.2121: https://gazette.slv.vic.gov.au/images/1945/V/general/103.pdf#page=13
+- *Victoria Government Gazette*, No.14, 28 February 1958, p.548: https://gazette.slv.vic.gov.au/images/1958/V/general/13.pdf#page=50
+- Watts, Clark & Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* 50(2) (2026), 202–217, DOI: https://doi.org/10.1080/14443058.2026.2655773
+- Southern Cross University research portal record for the article: https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Dr-Howard-Whitaker-and-LSD-Assisted-Therapy/991013371861002368
+- PROV VPRS 8040 valuation registers (1930–1979): https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
+- PROV public building files and plans, VPRS 7882, 8044 and 8050: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1824,6 +1881,10 @@ The following source references were present in prior working conversation conte
 - **Third-party DOJ document search mirror:** discovery-only transcription pointer for EFTA00129247 p.4; not the official source PDF and not authentication. Do not cite as proof of allegations. Original DOJ file and duplicate comparison remain outstanding.
 
 ## 15. Change log
+
+- **7 December 2026:** Added a primary Nurses Board Gazette identity chain: Mary Elizabeth Trembath (reg.3595) at 86 Normanby Road in 1943; Dorothy Mary Trembath (reg.12086) at the address in 1945; and Dorothy Mary Fenton (née Trembath), same reg.12086, in 1958. Explicitly separated the two Trembath nurses and limited the address entries to register/address evidence, not proof of hospital employment or site use. Added the 2026 peer-reviewed Watts/Clark/Munday article as a secondary/oral-history source linking Whitaker, Newhaven, Mayday Hills and Raynor Johnson; recorded its source-dependency and access limitations and preserved the Vilimek/Villimek spelling discrepancy. No new title, Newhaven registration, probate, personnel or 1992 coronial file identifier was located.
+
+
 
 - **6 December 2026 — additional Nurses Board address entry:** Updated §§13.52 and 14.48 with the *Victoria Government Gazette*, No.103, 9 August 1945, p.2121 entry for Dorothy Mary Trembath (registration 12086), recorded at 86 Normanby-road, East Kew, with Royal Melbourne Hospital, February 1944 in the hospital/training-establishment column. Kept this person distinct from Mary Elizabeth Trembath (registration 3595); no family relationship, residence, Goldthorns hospital use or Newhaven connection inferred. Reconfirmed PROV's official VPRS 7882/8044/8050 privately-operated hospital building-file scope and box-level search method. No Newhaven-specific building file, title, Villimek probate, Whitaker personnel record or 1992 coronial case was identified in this web-indexed pass.
 
