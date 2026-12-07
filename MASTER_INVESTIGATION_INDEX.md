@@ -10,7 +10,7 @@
 
 ---
 
-## CURRENT INVESTIGATION DASHBOARD — 5 DECEMBER 2026
+## CURRENT INVESTIGATION DASHBOARD — 8 DECEMBER 2026
 
 **Current phase:** Reconstruct the Newhaven premises, its legal/operational identity, and the surviving government record trail. This dashboard is the current execution view; the detailed historical registers and prior leads remain below.
 
@@ -1469,6 +1469,76 @@ These accounts are not fully aligned on sale date, spelling, start of hospital u
 - PROV VPRS 8040 valuation registers (1930–1979): https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
 - PROV public building files and plans, VPRS 7882, 8044 and 8050: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
 
+### 13.58 2026 Whitaker article, Raynor Johnson introduction and Mayday Hills administrative-record leads (8 December 2026)
+
+**New scholarly source located:** Alison Watts, Eileen Clark and Jennifer Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies*, vol. 50, issue 2 (2026), pp. 202–217; published online 13 April 2026; DOI 10.1080/14443058.2026.2655773. Publisher and university repository metadata identify it as a peer-reviewed, open-access article. The indexed full-text excerpts provide a new chronology and a reported Whitaker–Johnson–Hamilton-Byrne connection. This entry deliberately records only institutional, professional, source-method and identity information; it does not reproduce or pursue operational details about dangerous substances or their use.
+
+**Reported chronology and network claims in the article (secondary evidence; not yet independently verified against primary records):**
+- The article says Whitaker was introduced to Anne Hamilton-Byrne by Raynor Carey Johnson, then Master of Queen’s College at the University of Melbourne (article footnote 58).
+- It states that Whitaker had become associated with The Family by 1964 (footnote 59).
+- It states that he severed ties with Hamilton-Byrne and The Family by late 1969 (footnote 67).
+- It states that in 1970 he accepted appointment as chief psychiatric superintendent at Mayday Hills Psychiatric Hospital, Beechworth (footnote 68).
+- It identifies Newhaven as a privately run psychiatric hospital and calls Marion **Vilimek** its owner and head matron.
+These statements are new, specific research leads, not primary appointment, membership, ownership or employment evidence. The article's footnotes 58–68 must be audited individually before the chronology or relationships are upgraded. In particular, the “introduced by Johnson” account requires its own source check and a dated independent record; a reported introduction does not by itself establish Johnson's knowledge of, participation in, or endorsement of later conduct.
+
+**Source-method limitation:** The authors state that their Mayday Hills oral-history component interviewed three former employees who had worked under Whitaker in the early 1970s (two former medical officers and one psychiatric nurse). They state that they did not interview former Mayday Hills patients. The article discusses the possibility that later public controversy and collective memory may have influenced staff recollections. It therefore provides useful oral-history evidence about institutional employment and recollection, but not a contemporaneous personnel register or independent patient testimony. Interviewees are identified by role rather than name. Do not attempt to identify them from contextual clues.
+
+**Publisher-access limitation:** The publisher's full-text URL could not be opened directly by the web retrieval service in this run. Search-indexed full-text excerpts and the Southern Cross University research-portal record were available. The bibliographic metadata, abstract, selected text and the stated footnote numbers were checked, but the entire article and reference list were not independently page-audited in this pass. Do not claim the article's underlying references have been verified.
+
+**Important spelling and capacity discrepancy — Marion Vilimek / Villimek:**
+- The 2026 article uses **Marion Vilimek** and describes her as owner and head matron.
+- R. J. Stove's 2013 Parliament submission uses **Marion Villimek** and says “owned and managed”; that passage is substantially reproduced from Broken Rites and is one source family, not two independent confirmations.
+- The 1988 Kew Urban Conservation Study's Wondong predecessor chronology does not itself establish Marion's identity or legal capacity.
+Keep “Vilimek” and “Villimek” as source-specific spellings. Do not merge Joy, Marion and Joan, or infer that spelling variants are one legal person, until probate, death, electoral, title, company or trust evidence provides matching identifiers. “Owner,” “head matron,” “manager,” “hospital proprietor,” registered proprietor and licensee are distinct capacities; the article's description is not a title or licence instrument.
+
+**New VA 2842 administrative-record leads:** PROV's 2018 archival snapshot, “Nurse training books,” lists the following Beechworth/Mayday Hills records:
+- **VPRS 17928 — Minute Books: Various Hospital Committees, 1952–1977; access status listed as Open.**
+- **VPRS 18155 — Register of Inward Correspondence, 1922–1968; access status listed as Open.**
+- **VPRS 18221 — School of Nursing Training Administration Files, 1940–1987; access status listed as Open.**
+These are administrative/committee/training series and are more appropriate initial targets for a staff/governance chronology than patient-level clinical records. The series descriptions and access status must be checked against the current PROV catalogue before ordering. They may not contain Whitaker or Johnson references. Search under VA 2842 and historical agency names; inspect item lists, date coverage and creators before assuming content. Do not search patient registers or clinical files for this project.
+
+**Cross-lane significance:**
+- **Lane 1 — Property:** the article's “owner” description for Marion Vilimek is a lead to test against title, lease, rates and valuation records; it is not proof of freehold ownership.
+- **Lane 2 — Newhaven institution:** “head matron” is a reported employment/operational capacity distinct from licence-holder, proprietor and trustee.
+- **Lane 3 — Villimek identity:** the Vilimek/Villimek spelling difference is now explicitly documented across two source families; identities remain unmerged.
+- **Lane 4 — Whitaker:** the article supplies a reported 1964 association, late-1969 separation and 1970 Mayday Hills appointment chronology, plus the Johnson introduction lead. None is yet verified by primary appointment or correspondence records.
+- **Lane 5 — newspapers/oral history:** the article's oral-history method and lack of patient interviews are recorded as source limitations; do not convert staff recollections into patient testimony.
+- **Lane 6 — government/archive:** VPRS 17928, 18155 and 18221 provide new item-level administrative record targets within VA 2842. They do not establish any Newhaven institutional link.
+
+**Next verification steps:**
+1. Obtain and audit the full article reference list and footnotes 58–68, recording the exact underlying source for the Johnson introduction, 1964 association, late-1969 separation and 1970 appointment.
+2. Search VA 2842 catalogue entries and item lists for VPRS 17928, VPRS 18155 and VPRS 18221; inspect only administrative, committee, correspondence and staff-training records relevant to the reported appointment/chronology. Confirm current access conditions.
+3. Search exact Whitaker variants separately: Howard Whitaker; Lance Howard Whitaker; L. H. Whitaker; Howard L. Whitaker. Require at least one additional identifier before merging.
+4. Search Raynor Carey Johnson independently; test the claimed introduction through dated correspondence, diaries, university records or other contemporaneous documents.
+5. Test the reported 1970 Mayday Hills appointment through staff establishment, superintendent appointment, payroll, annual report and correspondence records under VA 2842.
+6. Test Marion Vilimek/Villimek's legal capacity through title, probate, company, trust, lease and private-hospital registration records. Keep the source spellings and role descriptions separate.
+7. Continue VPRS 8040 valuation-register research for 86 Normanby Road. PROV states VPRS 8040 (1930–1979) may record dimensions, lot/plan identifiers, building improvements, sale/transfer particulars, owner details and title volume/folio; this is a high-value property-to-title bridge, but no 86 Normanby Road entry was located in this pass.
+8. Continue VPRS 7882/8044/8050 for Newhaven's government building file and plans. No Newhaven-specific file number was found in this pass.
+9. Continue the 1992 coronial, AFP FOI, AGD disposal-authority, Villimek probate and title leads independently; this article does not resolve them.
+
+**Negative searches and barriers this run:**
+- Publisher full-text URL: direct open failed; only search-indexed text and university repository metadata were available.
+- PROV VPRS 8040 and public-building guide pages: direct open returned an anti-bot/JavaScript challenge; search-indexed descriptions were available. No address-specific valuation or Newhaven building-file search result was established.
+- VPRS 17928/18155/18221: series identified in PROV's archival snapshot; no individual unit/item was retrieved or inspected.
+- No new probate, title, Newhaven licence, coronial case number, AFP FOI response or AGD disposal authority was obtained.
+
+**Evidentiary status:**
+- **FACT / CONFIRMED:** bibliographic existence, authorship, journal, volume/issue, pages, online publication date and DOI of the 2026 peer-reviewed article are confirmed by publisher/university repository metadata.
+- **REPORTED / STRONGLY SUPPORTED AS A SCHOLARLY ACCOUNT, NOT PRIMARY CONFIRMATION:** the article's claims about the Johnson introduction, Whitaker's reported association/separation chronology, the 1970 Mayday Hills appointment and Marion Vilimek's reported Newhaven roles.
+- **FACT / CONFIRMED:** PROV's 2018 archival snapshot lists VPRS 17928 (1952–1977), VPRS 18155 (1922–1968) and VPRS 18221 (1940–1987) with the stated titles and access status at the time of that snapshot.
+- **INVESTIGATIVE LEAD:** these VA 2842 administrative series may help test the reported Mayday Hills appointment and institutional chronology.
+- **NOT ESTABLISHED:** primary proof of Whitaker's appointment, Johnson's introduction, Whitaker's exact identity across name variants, Marion's legal identity/ownership, any Newhaven–Mayday Hills organisational relationship, or any wrongdoing by a person named in the article.
+
+**Durable sources:**
+- Watts, Alison; Clark, Eileen; Munday, Jennifer, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* 50(2), 2026, pp. 202–217, online 13 April 2026, DOI: https://doi.org/10.1080/14443058.2026.2655773 ; publisher page: https://www.tandfonline.com/doi/full/10.1080/14443058.2026.2655773
+- Southern Cross University Research Portal, article record and publication metadata: https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Dr-Howard-Whitaker-and-LSD-Assisted-Therapy/991013371861002368
+- PROV, “Nurse training books,” archival snapshot (29 June 2018), includes VA 2842 series list and access-status snapshot: https://prov.vic.gov.au/about-us/our-blog/nurse-training-books
+- PROV, VA 2842 Beechworth agency: https://prov.vic.gov.au/archive/VA2842
+- PROV, VPRS 8040 valuation-register guide (1930–1979): https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
+- PROV, public-building files and plans VPRS 7882, 8044 and 8050: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- Parliament of Victoria, R. J. Stove submission, p.7, source-family comparison for spelling and role wording: https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+- Broken Rites, Ronald Conway report; same source family as the reproduced passage in the Parliament submission: https://www.brokenrites.org.au/drupal/node/136
+
 ## 14. Source register — legacy references requiring durable citation
 
 The following source references were present in prior working conversation context. They are retained as navigation clues only; they are not durable public URLs and may not resolve outside that conversation. Replace or supplement them with full bibliographic citations, official URLs, page/paragraph references, access dates, and archive item metadata.
@@ -1880,7 +1950,22 @@ The following source references were present in prior working conversation conte
 - **Coroners Court of Victoria:** Form 45, Application for Access to Coronial Documents or Inquest Transcript. https://coronerscourt.vic.gov.au/sites/default/files/2022-11/Form%2045.pdf
 - **Third-party DOJ document search mirror:** discovery-only transcription pointer for EFTA00129247 p.4; not the official source PDF and not authentication. Do not cite as proof of allegations. Original DOJ file and duplicate comparison remain outstanding.
 
+### 14.54 2026 Whitaker scholarly article and VA 2842 administrative series — 8 December 2026
+
+- **Watts, Alison; Clark, Eileen; Munday, Jennifer:** “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies* 50(2), 2026, pp. 202–217; published online 13 April 2026; DOI 10.1080/14443058.2026.2655773. Used here only for its reported professional/institutional chronology, spelling and oral-history-method limits; no operational substance-use details are reproduced or pursued. Publisher: https://www.tandfonline.com/doi/full/10.1080/14443058.2026.2655773
+- **Southern Cross University Research Portal:** article record and publication metadata, record 991013371861002368. https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Dr-Howard-Whitaker-and-LSD-Assisted-Therapy/991013371861002368
+- **PROV:** “Nurse training books,” 29 June 2018. Its archival snapshot lists VA 2842 VPRS 17928 Minute Books: Various Hospital Committees (1952–1977, Open at snapshot); VPRS 18155 Register of Inward Correspondence (1922–1968, Open at snapshot); VPRS 18221 School of Nursing Training Administration Files (1940–1987, Open at snapshot). Verify current access and item details before ordering. https://prov.vic.gov.au/about-us/our-blog/nurse-training-books
+- **PROV:** VA 2842 Beechworth / Mayday Hills agency. https://prov.vic.gov.au/archive/VA2842
+- **PROV:** VPRS 8040 Valuation Registers (1930–1979), contents and retrieval guide. https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
+- **PROV:** Public Building Files and Plans, VPRS 7882, 8044 and 8050. https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- **Parliament of Victoria:** R. J. Stove submission, p.7; spelling/role wording comparison only. https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
+- **Broken Rites Australia:** Ronald Conway report; same source family as the reproduced passage in the Parliament submission. https://www.brokenrites.org.au/drupal/node/136
+
 ## 15. Change log
+
+- **8 December 2026:** Added §13.58 / §14.54 for the 2026 peer-reviewed Watts–Clark–Munday article, recording only the reported Whitaker–Johnson chronology, the article's Vilimek spelling and Newhaven role description, and its oral-history limitations. Added PROV VA 2842 administrative-series leads VPRS 17928, 18155 and 18221. Recorded publisher/PROV access barriers, bounded negative searches and the outstanding primary-record tests. No operational substance-use details were added; no patient-level records were pursued.
+
+
 
 - **7 December 2026:** Added a primary Nurses Board Gazette identity chain: Mary Elizabeth Trembath (reg.3595) at 86 Normanby Road in 1943; Dorothy Mary Trembath (reg.12086) at the address in 1945; and Dorothy Mary Fenton (née Trembath), same reg.12086, in 1958. Explicitly separated the two Trembath nurses and limited the address entries to register/address evidence, not proof of hospital employment or site use. Added the 2026 peer-reviewed Watts/Clark/Munday article as a secondary/oral-history source linking Whitaker, Newhaven, Mayday Hills and Raynor Johnson; recorded its source-dependency and access limitations and preserved the Vilimek/Villimek spelling discrepancy. No new title, Newhaven registration, probate, personnel or 1992 coronial file identifier was located.
 
