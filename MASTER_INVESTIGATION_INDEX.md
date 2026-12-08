@@ -3529,3 +3529,51 @@ The same description states that a Psychiatric Hospital was proclaimed under the
 
 
 - 2026-12-05: Added §13.57 / §14.53 with the official PROV VA 2842 Beechworth/Mayday Hills agency chronology, a bounded negative search of the CSU thesis for Whitaker/Raynor, and a six-lane status snapshot. No unsupported Whitaker, Johnson, Villimek or Newhaven governance connection was asserted.
+
+
+### 13.58 Private-hospital record survival rules and subdivision-survey retrieval route (9 December 2026)
+
+**New archival control — retention and disposal:** PROV's current *Retention and Disposal Authority for Records of Statewide Health Services*, PROS 12/05 VAR 3, gives materially different retention outcomes for private-hospital registration records:
+- **Class 4.1.2:** successful applications to register a private hospital/day procedure centre, including supporting information, assessments, conditions/variations and certain director-appointment notifications; temporary, destroy 7 years after the registration period concluded.
+- **Class 4.1.3:** unsuccessful applications; temporary, destroy 10 years after the decision.
+- **Class 4.1.4:** revocation of registration, including investigation records, reasons and notification; permanent, retain as State Archives.
+The relevant current PDF's printed pages 33–34 describe these classes. The earlier PROS 12/05 edition also describes class 4.1.2 on printed p.38 and class 4.1.4 on p.39. These rules apply only to records governed by the relevant authority and must not be used to assert that any specific Newhaven record was created, transferred, destroyed or retained. They do explain why a surviving revocation record may be more likely to remain available than a routine successful application file, subject to the applicable version and agency custody history.
+
+**Property/cadastral retrieval refinement:** PROV's 18 June 2026 collection update identifies:
+- **VPRS 21769/C1 — Subdivision Survey Information, Lodged Plan (LP) series, 1863–1997.** The description says survey information files relate to subdivisions approved under an LP number and can include licensed-surveyor reports, field notes, survey plans and correspondence.
+- **VPRS 17865/C8 — Certified Plans of Subdivision, Lodged Plan series, 1988–1989** (the recently described transfer only; not a complete historical series for Goldthorns).
+These are useful once an exact LP number has been established from a title, valuation entry, rate book or earlier plan. They do not replace the historical MMBW Detail Plan 2406 search, and VPRS 17865/C8's 1988–1989 date range cannot establish a 1925 or 1940 subdivision.
+
+**Mayday Hills archive-series status check:** PROV's 29 June 2018 archival snapshot lists the following VA 2842 Beechworth series as open at the date of that snapshot:
+- VPRS 17928 — Minute Books: Various Hospital Committees, 1952–1977.
+- VPRS 18155 — Register of Inward Correspondence, 1922–1968.
+- VPRS 18221 — School of Nursing Training Administration Files, 1940–1987.
+This is a dated access-status snapshot, not a guarantee of current item-level availability. No units, files or pages from these series were retrieved in this run. They remain administrative record targets, not evidence that Whitaker or Johnson appears in them.
+
+**Six-lane status and bounded negative results (9 December 2026):**
+- **Lane 1 — Property/titles:** VPRS 8040 remains the priority valuation series for 1930–1979; it may provide lot/LP and title volume/folio clues. VPRS 21769 is a subsequent LP-number-dependent route. No address-specific valuation entry, certified title, transfer or City of Kew rate-book page was obtained. Search-engine queries for MMBW Plan 2406 and 86 Normanby Road did not surface an item-level plan or title; this is not an exhaustive catalogue search.
+- **Lane 2 — Newhaven institutional records:** PROS 12/05 VAR 3 clarifies which classes of private-hospital registration records are permanent or temporary. The already indexed 1962–1984 official Newhaven address/licence-related entries remain facility/address evidence; they do not identify the title-holder, registered proprietor, lessee, operator, trustee or administrator. No Newhaven-specific registration application, revocation instrument or VPRS 7882/8044/8050 building file was retrieved.
+- **Lane 3 — Villimek identity/probate:** targeted web-index searches for the exact forms “Marion Vilimek”, “Marion Villimek”, “Joy Vilimek” and “Joan Vilimek” did not return a new primary probate, death, company, trust or title record. Search-index absence is not proof of non-existence. The 2026 scholarly spelling “Vilimek” and the parliamentary/Broken Rites spelling “Villimek” remain source-dependent variants; Joy, Marion and Joan remain separate identities.
+- **Lane 4 — Whitaker network:** VA 2842 and VPRS 17928/18155/18221 remain the best Mayday Hills administrative retrieval targets. The 2022 staff-employment article is contextual secondary literature, not a personnel register. No Whitaker appointment, payroll, transfer, Johnson correspondence or documentary bridge to Newhaven was obtained. Do not infer collaboration from co-presence.
+- **Lane 5 — newspapers/inquests:** targeted web-index searches for a Newhaven/East Kew 1992 inquest did not identify a case number or finding. No original newspaper page, broadcast recording, NFSA item or coronial file was retrieved. This is a bounded search result, not proof that no record exists. Continue to preserve survivor privacy and separate witness testimony from editorial framing.
+- **Lane 6 — government/archives/courts:** PROV's 2026 collection update supplies a new LP survey-information series route; the 2021/2026 retention authority supplies record-survival rules. PROV catalogue item-level searches, Boroondara file retrieval, private-hospital register extraction, AFP FOI-00071607 response, AGD disposal authority and Victoria Police/ODPP/court-file searches remain outstanding.
+
+**Cross-lane control:** a valuation register may yield an LP number/title reference; that can unlock subdivision survey files; parcel identity can then be compared with council rates and building files. Separately, a permanent registration-revocation record may identify a provider or premises but still does not prove land ownership. Keep owner, registered proprietor, lessee, licensee, operator, trustee, executor, administrator and clinician as distinct legal/occupational roles. Keep Goldthorns/Newhaven separate from Willsmere/Kew Asylum and Kew Cottages. The Kew “Wodonga Hospital” identity remains unresolved and must not be equated with Wodonga District Hospital.
+
+**Evidentiary status:**
+- **FACT / CONFIRMED:** PROS 12/05 VAR 3 specifies the different retention classes and disposal periods above; PROV's 2026 update identifies VPRS 21769/C1 and VPRS 17865/C8 with the stated date ranges; PROV's 2018 snapshot lists the three VA 2842 series and their then-recorded open status.
+- **INVESTIGATIVE LEAD / STRONGLY SUPPORTED:** seek any applicable permanent revocation record for Newhaven and use VPRS 21769 only after establishing an LP number.
+- **NOT ESTABLISHED:** survival, destruction, transfer or existence of a Newhaven-specific application/revocation file; any Goldthorns LP number; any Whitaker/Johnson entry in the listed Beechworth series; any Villimek identity match; the 1992 inquest case number.
+
+### 14.54 PROV retention authority, subdivision survey files and VA 2842 administrative series (9 December 2026)
+
+- **PROV, PROS 12/05 VAR 3**, *Retention and Disposal Authority for Records of Statewide Health Services*, printed pp. 33–34, classes 4.1.2–4.1.4. Official PDF: https://prov.vic.gov.au/sites/default/files/files/documents/1205var3.pdf
+- **PROV, PROS 12/05**, earlier published edition, printed pp. 38–39, classes 4.1.2 and 4.1.4. Official PDF: https://prov.vic.gov.au/sites/default/files/2016-05/1205.pdf
+- **PROV**, “Darebin photographic history among new collection items,” 18 June 2026; describes VPRS 21769/C1, Subdivision Survey Information—Lodged Plan (LP) series, 1863–1997, and VPRS 17865/C8, Certified Plans of Subdivision—Lodged Plan series, 1988–1989. Official page: https://prov.vic.gov.au/about-us/our-blog/darebin-photographic-history-among-new-collection-items
+- **PROV**, “Nurse training books,” archival snapshot, 29 June 2018; VA 2842 list includes VPRS 17928 (committee minute books, 1952–1977), VPRS 18155 (inward correspondence, 1922–1968) and VPRS 18221 (school of nursing training administration files, 1940–1987), each shown as Open in that snapshot. Official page: https://prov.vic.gov.au/about-us/our-blog/nurse-training-books
+- **PROV**, “Valuation registers (1930–1979),” VPRS 8040; describes possible lot/plan, improvements, sale/transfer, owner and title volume/folio fields. Official page: https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
+- **PROV**, “Public building files and plans,” VPRS 7882, 8044 and 8050; expressly includes privately owned hospitals and explains box-level browsing. Official page: https://prov.vic.gov.au/explore-collection/explore-topic/researching-land-and-property/public-building-files-and-plans
+- **Southern Cross University research portal**, Eileen Clark, Jenni Munday and Alison Watts, “Working Up Top: employment at Mayday Hills Mental Hospital, Beechworth, Victoria, 1960–1995,” *Oral History* 50(2), Autumn 2022, pp. 85–95. Secondary staff-history context, not a personnel register: https://researchportal.scu.edu.au/esploro/outputs/journalArticle/Working-Up-Top-employment-at-Mayday/991013053113802368
+
+- 2026-12-09: Added §13.58 / §14.54. Integrated PROS 12/05 VAR 3 retention distinctions, the 2026 PROV LP subdivision-survey series and the dated VA 2842 series-access snapshot. Recorded bounded negative web-index searches across the six lanes and kept all unresolved ownership, identity, appointment and coronial questions open. No claim was made that item-level archive searches or record retrievals occurred where only series descriptions, guides or web-index results were examined.
+
