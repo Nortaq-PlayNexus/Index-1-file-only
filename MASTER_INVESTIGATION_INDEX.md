@@ -3607,6 +3607,37 @@ This is a dated access-status snapshot, not a guarantee of current item-level av
 - **INVESTIGATIVE LEAD / STRONGLY SUPPORTED:** use the probate index to identify possible application numbers for later identity testing; use the Agesearch index and original newspaper holdings to authenticate the 1992 reporting; seek successor historical registration files through the Department's records custodian.
 - **NOT ESTABLISHED:** any probate result for a Villimek; any historical Newhaven office-bearer or licence-holder identity from the current Health Victoria page; the 1992 inquest case number/finding; any new Goldthorns title or Whitaker personnel record.
 
+
+### 13.60 Probate index status semantics, deposited-will limitation and court-file search route (11 December 2026)
+
+**Probate status clarification:** The Supreme Court of Victoria's current Probate Office application index distinguishes an application marked “Application granted” from one marked “Awaiting original document”. The latter status means the application has been transferred to the Public Record Office Victoria and cannot be searched through the ordinary RedCrest-Probate file-search path. This is a custody/status distinction, not evidence that the underlying application is missing. The Court's guide also states that applications filed before 1 July 2020 are generally searched through PROV, while later records may be searchable through RedCrest-Probate unless transferred. No name-specific application result for Joy, Marion or Joan Vilimek/Villimek was retrieved in this run.
+- Official application index: https://www.supremecourt.vic.gov.au/wills-and-probate/searching-probate-records/probate-office-application-index
+- Official search guide: https://www.supremecourt.vic.gov.au/wills-and-probate/searching-probate-records
+
+**Deposited-will limitation:** The Supreme Court's separate deposited-wills index may include wills deposited for safekeeping dating back to the 1800s, but the Court explicitly states that deposited wills cannot be searched as probate files. A name appearing in that index, if found in a later search, would not establish death, probate, executorship, estate assets or identity. Treat it only as a possible archival pointer and do not merge names without independent matching evidence.
+- Official guide: https://www.supremecourt.vic.gov.au/wills-and-probate/searching-probate-records/wills-deposited-with-the-probate-office
+
+**Court-file search route:** The Supreme Court announced RedCrest-Search on 30 June 2025 for litigation/name searches and court-file document requests. Its published description says searches can include up to 30 names, partial or exact matches and a date range, with results ordinarily available to download the next day; access to documents remains subject to registry approval. This supplies a current procedural route for testing court-file leads, but it does not identify a Newhaven inquest, extradition, criminal or civil proceeding and is not a substitute for coronial records held by the Coroners Court.
+- Official announcement: https://www.supremecourt.vic.gov.au/news/redcrest-search-is-now-available-to-file-litigation-and-court-file-search-requests
+
+**Property-record distinction:** PROV describes VPRS 8040 (1930–1979) valuation registers as State valuation records that may include property ownership, improvements, lot/plan identifiers, transfer particulars and title volume/folio. PROV expressly distinguishes these from municipal council rate records. Therefore a VPRS 8040 entry must not be described as a council rate-book entry; both record families may need separate searches.
+- Official guide: https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
+
+**Six-lane status / limitations:**
+- **Lane 1 — Property:** VPRS 8040 is a state valuation source, distinct from municipal rates. No 86 Normanby Road entry, title, transfer, LP number or council rate page was retrieved.
+- **Lane 2 — Newhaven:** no historical registration, licence-holder, revocation, governance or operator record was retrieved. The current Health Services Act 1988 framework remains temporally distinct from historical Newhaven arrangements.
+- **Lane 3 — Villimek:** the probate index status definitions and custody routes are clarified, but no name-specific result was obtained. Joy, Marion and Joan remain separate; Vilimek/Villimek remains an unresolved spelling discrepancy.
+- **Lane 4 — Whitaker:** VA 2842 and VPRS 17928, 18155 and 18221 remain series-level leads only. No item-level Mayday Hills personnel, committee or correspondence record was retrieved.
+- **Lane 5 — Newspapers/inquests:** no original newspaper page, broadcast, Newhaven coronial file number or finding was obtained. Supreme Court litigation search procedures do not establish the Coroners Court file identity.
+- **Lane 6 — Government/courts:** RedCrest-Search is a verified procedural route for eligible Supreme Court litigation/court-file searches; no such search was submitted and no case number was obtained. AFP FOI-00071607, AGD disposal authority and Victoria Police/ODPP leads remain outstanding.
+
+**Evidence labels and confidence:**
+- **FACT / CONFIRMED:** official Court and PROV pages describe the probate index, transfer status, deposited-will limitation, RedCrest-Search capability and VPRS 8040 record contents.
+- **INVESTIGATIVE LEAD / STRONGLY SUPPORTED:** use application-index results to identify candidate probate files, respecting the transfer status; use RedCrest-Search for eligible court-file/name searches; keep state valuation and municipal rate searches separate.
+- **NOT ESTABLISHED:** any probate or deposited-will result for a Villimek; any Newhaven inquest/court file number; any new Goldthorns parcel/title evidence; any Whitaker appointment or documentary link.
+
+**Cross-lane control:** A probate index entry is not an identity match or proof of property ownership; a deposited will is not a grant of probate; VPRS 8040 is not a council rate book; and a Supreme Court litigation search is not a coronial-record search. Keep owner, lessee, registered proprietor, licensee, operator, trustee, executor, administrator and clinician distinct. Keep Goldthorns/Newhaven, Willsmere/Kew Asylum and Kew Cottages separate. The Kew “Wodonga Hospital” identity remains unresolved and is not equated with Wodonga District Hospital. No operational access, procurement, dosing or use of dangerous substances was investigated.
+
 ### 14.55 Supreme Court probate index, State Library newspaper coverage and current private-hospital registration guidance (10 December 2026)
 
 - **Supreme Court of Victoria**, “How to search Probate Office advertisements and records.” States that the online application index covers probate/administration applications from 1970 onward; records filed before 1 July 2020 are searched through PROV, while later applications may be searched through RedCrest-Probate unless transferred to PROV. Official URL: https://www.supremecourt.vic.gov.au/wills-and-probate/searching-probate-records
@@ -3616,3 +3647,6 @@ This is a dated access-status snapshot, not a guarantee of current item-level av
 - **Victorian Department of Health**, “Private hospitals.” Current page states that the Secretary registers private hospitals under Part 4 of the Health Services Act 1988 and lists current registration and office-bearer forms. This is current process guidance, not evidence of Newhaven's historical registration or governance. Official URL: https://www.health.vic.gov.au/private-health-service-establishments/private-hospitals
 
 - 2026-12-10: Added §13.59 / §14.55. Recorded the Supreme Court/PROV probate retrieval split, SLV's precise newspaper coverage/access limitations relevant to the reported 1992 articles, and the current Health Victoria private-hospital registration framework with an explicit temporal limitation. No individual probate result, original newspaper page, Newhaven historical registration file, inquest file or personnel record was obtained. Six-lane negative/access status preserved.
+
+
+- 2026-12-11: Added §13.60 / §14.56. Clarified Supreme Court probate application status semantics (including “Awaiting original document” transfer to PROV), the non-searchable nature of deposited wills, RedCrest-Search's 2025 court-file/name-search capability and its limits, and the distinction between VPRS 8040 state valuation registers and municipal rate records. No individual probate result, court file, Newhaven registration/inquest record, property entry or Mayday Hills personnel record was retrieved. All six lanes' unresolved status and cross-lane evidentiary controls retained.
