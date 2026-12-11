@@ -3659,3 +3659,35 @@ This is a dated access-status snapshot, not a guarantee of current item-level av
 
 
 - 2026-12-11: Added §13.60 / §14.56. Clarified Supreme Court probate application status semantics (including “Awaiting original document” transfer to PROV), the non-searchable nature of deposited wills, RedCrest-Search's 2025 court-file/name-search capability and its limits, and the distinction between VPRS 8040 state valuation registers and municipal rate records. No individual probate result, court file, Newhaven registration/inquest record, property entry or Mayday Hills personnel record was retrieved. All six lanes' unresolved status and cross-lane evidentiary controls retained.
+
+
+### 13.61 Current parcel-reference lead for 86 Normanby Road / Goldthorns (12 December 2026)
+
+**Unverified cadastral search lead — not a title finding:** A current third-party property listing page for 86 Normanby Road, Kew displays the parcel description “Lot 1 LP015655” and an approximate land area of 2,039 m². This may provide a useful candidate Lodged Plan identifier for a subsequent check against an authoritative plan, title search and council property records. The listing is not a land-title instrument, cadastral certificate, council record or PROV record. Do not treat the displayed parcel description, land area, owner, sale details or property marketing text as independently verified legal facts.
+
+- Third-party pointer only: https://www.property.com.au/vic/kew-3101/normanby-rd/86-pid-4522754/
+- Independent official cross-check still required through authoritative Victorian land-title/cadastral records and the relevant lodged plan. No title volume/folio, proprietor, transfer instrument, easement, lease or historical parcel continuity was established by this pointer.
+- The current Boroondara Planning Scheme independently identifies “Formerly Goldthorns”, 86 Normanby Road, Kew as Heritage Overlay HO102. This establishes the planning-scheme heritage designation/address pairing, not cadastral ownership or title identity: https://planning-schemes.app.planning.vic.gov.au/Boroondara/histories/VC308/ordinance/19368191
+
+**Six-lane status / limitations:**
+- **Lane 1 — Property:** Lot 1 LP015655 is recorded only as an unverified third-party parcel lead. No authoritative cadastral plan or title was retrieved. VPRS 8040 and municipal rate records remain separate required searches.
+- **Lane 2 — Newhaven:** targeted public-web searches did not retrieve a Newhaven-specific historical registration, licence, revocation, trust, company or building-file item. VPRS 7882/8044/8050 and the relevant health-registration retention authority remain archival routes, not located item records.
+- **Lane 3 — Villimek:** targeted public-web searches for the exact Marion Vilimek/Villimek forms did not surface a primary probate, death, company, trust or title record. Joy, Marion and Joan remain separate identities; no name-similarity merge is permitted.
+- **Lane 4 — Whitaker:** no new primary Mayday Hills appointment, personnel, committee or correspondence record was retrieved. VA 2842 and VPRS 17928, 18155 and 18221 remain series-level targets. No substance-related operational or use research was undertaken.
+- **Lane 5 — Newspapers/inquests:** searches did not retrieve the original 13 March 1992 or 25 August 1992 newspaper pages, a Newhaven coronial file number, the finding or an original broadcast. The Coroners Court published-findings portal remains a public search route; no absence-of-record conclusion is drawn.
+- **Lane 6 — Government/courts:** the targeted public-web searches did not produce an exact Newhaven court file number, AFP FOI decision/release, AGD disposal authority or Victoria Police/ODPP file. No direct agency file request or registry application was submitted in this run.
+
+**Evidence labels and confidence:**
+- **FACT / CONFIRMED:** the current Boroondara Planning Scheme identifies HO102 as “Formerly Goldthorns”, 86 Normanby Road, Kew.
+- **INVESTIGATIVE LEAD / UNVERIFIED:** the third-party property page displays “Lot 1 LP015655”; this is a candidate LP reference requiring official verification.
+- **NOT ESTABLISHED:** that LP015655 is the correct historical parcel for every relevant date; any owner or transfer; any link between the present parcel and historic subdivisions without plan comparison; any new Newhaven, Villimek, Whitaker, newspaper or coronial fact.
+
+**Cross-lane control:** Do not use a current parcel description to back-project historic boundaries, ownership or institutional use. Reconcile the candidate LP number against the original lodged plan, title history, MMBW Detail Plan 2406, VPRS 8040 and municipal rate records. Keep owner, lessee, registered proprietor, licensee, operator, trustee, executor, administrator and clinician distinct. Keep Goldthorns/Newhaven, Willsmere/Kew Asylum and Kew Cottages separate. The Kew “Wodonga Hospital” identity remains unresolved and is not equated with Wodonga District Hospital.
+
+### 14.57 Current 86 Normanby Road parcel-description pointer and official HO102 cross-check (12 December 2026)
+
+- **Third-party property.com.au**, property details page for 86 Normanby Road, Kew. Displays “Lot 1 LP015655” and approximate land area of 2,039 m². Used solely as an unverified cadastral search pointer; not an authoritative title, survey or council record. URL: https://www.property.com.au/vic/kew-3101/normanby-rd/86-pid-4522754/
+- **Victorian Planning Schemes Online**, Boroondara Planning Scheme, Heritage Overlay schedule/history. Identifies HO102 as “Formerly Goldthorns”, 86 Normanby Road, Kew. Establishes the current planning-scheme designation and address, not ownership or cadastral continuity. URL: https://planning-schemes.app.planning.vic.gov.au/Boroondara/histories/VC308/ordinance/19368191
+- **Public Record Office Victoria**, “Valuation registers (1930–1979),” VPRS 8040. Retained as the official route for later title volume/folio and parcel cross-reference; distinct from municipal rate records. URL: https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/valuation-registers
+
+- 2026-12-12: Added §13.61 / §14.57. Recorded the third-party “Lot 1 LP015655” display strictly as an unverified parcel-search pointer, with an official Boroondara HO102 cross-check and explicit requirement for authoritative title/plan verification. Updated six-lane status with bounded public-web search limitations; no Newhaven item file, Villimek primary identity/probate record, Whitaker personnel record, original 1992 newspaper page, coronial file number, AFP decision/release, AGD disposal authority or Victoria Police/ODPP file was retrieved. No substance-related operational or use research was undertaken.
