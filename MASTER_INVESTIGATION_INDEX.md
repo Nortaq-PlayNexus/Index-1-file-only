@@ -4247,6 +4247,6 @@ PubMed records use the author form **WHITAKER L H** / **Whitaker L H**. The 1952
 - **City of Kew Urban Conservation Study, Volume 3, official PDF link:** https://www.boroondara.vic.gov.au/media/7161/download?inline
 - **Volume 3 locator:** title page “May 1988”, Pru Sanderson Design Pty Ltd; NORMANBY ROAD master list, East, 86, “Frnr ‘Goldthorns’”, citation no. 32.
 - **Volume 3 downloaded-byte SHA-256:** e322a1f6a85f0cf660a7edc28640da0f6dc49df91a1bb2bcfb5c17abbc377db9
-- **Official search-result reproduction of the citation text:** https://www.heritage.vic.gov.au/places-and-objects/heritage-inventory (the municipal PDF remains the inspected source; no separate heritage-register PDF was relied upon in this pass).
+- **Related Victorian Heritage Database place page (cross-reference only; the downloadable report was access-blocked and was not relied upon for the citation wording):** https://vhd.heritagecouncil.vic.gov.au/places/22301
 - **Access boundary:** the Boroondara web page and public PDFs were read-only inspected. No physical heritage study, Kew rate book, title, probate, trust, company, council, hospital or licensing record was ordered, paid for, copied, or retrieved.
 - 2026-12-14: Added §13.74 / §14.70. Directly inspected the municipal heritage citation and companion master list; recorded the reported 1940 Goldthorns-to-Wondong-Private-Hospital-to-Newhaven sequence, controlled the 86 Normanby Road designation, preserved Wondong/Wandong as distinct readings, and retained all legal/operator limits.
