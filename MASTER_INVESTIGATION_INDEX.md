@@ -4477,3 +4477,52 @@ The highest-value official employment targets identified in the guide are:
 - **Access boundary:** The Victorian Government page and collection-guide DOC were downloaded and inspected read-only. The PROV catalogue route was used for public metadata only; no PROV record, employee card, staff register, personnel file, superintendent subject file, patient file or physical/restricted material was ordered, paid for, copied or retrieved.
 - **2026-12-14:** Added §13.81 / §14.77. Recorded official Beechworth/Mayday Hills naming and auspice context, the employee/staff/personnel finding-aid targets, the VPRS 18157 catalogue cross-check and all access limits without claiming Whitaker employment.
 
+### 13.82 Official VGLS Mental Health Authority reports: Beechworth superintendent sequence, 1969–1973 (14 December 2026)
+
+**Source class:** official Victorian Government primary institutional reports. On 14 December 2026, the Victorian Government Library Service (VGLS) catalogue record and the downloaded official PDFs for 1969, 1970, 1971 and 1973 were inspected read-only. The reports are the *Report of the Mental Health Authority* for Victoria, not the separate Greenvale annual-report series discussed in §13.83.
+
+| Report year | Source-specific institution heading | Printed page(s) | Named Psychiatrist Superintendent | Narrow finding |
+|---|---|---:|---|---|
+| 1969 | **MENTAL HOSPITAL, BEECHWORTH**; **TRAINING CENTRE: BEECHWORTH** | 54; 72 | **Dr G. R. Jensen** | The preceding inspected report names Jensen in both Beechworth sections. |
+| 1970 | **MENTAL HOSPITAL, BEECHWORTH**; **TRAINING CENTRE: BEECHWORTH** | 57; 75 | **Dr L. H. Whitaker** | The report for the year ended 31 December 1970 names Whitaker in both sections. |
+| 1971 | **MENTAL HOSPITAL, BEECHWORTH**; **TRAINING CENTRE: BEECHWORTH** | 66; 85 | **Dr L. H. Whitaker** | The following report again names Whitaker in both sections; its Beechworth statistics run from 1 December 1970 to 30 November 1971. |
+| 1973 | **MENTAL HOSPITAL, BEECHWORTH**; **TRAINING CENTRE: BEECHWORTH** | 73; 97 | **Dr L. H. Whitaker** | The next directly text-inspected report names Whitaker in both sections for the 1973 report snapshot. |
+
+The 1970 report states that the year “might be epitomized as a year of change resulting from a complete new medical staff, including Psychiatrist Superintendent and Secretary” (printed p. 57–58). This is evidence of a contemporaneous staffing change, but it does **not** state Whitaker’s exact appointment date. The 1969-to-1970 sequence narrows the first positive annual-report listing to the interval between those reports; it does not prove whether the appointment occurred in late 1969, during 1970, or on the 24 November 1970 date appearing in the separate Gazette appointment notice. The Gazette notice identifies a Psychiatrist Superintendent appointment in the Mental Hygiene Branch, not Beechworth specifically.
+
+The 1971 and 1973 reports support continuation of the Beechworth listing through the 1973 report snapshot. They do not establish a precise cessation or transfer date after 1973. The source-specific report name remains **Mental Hospital, Beechworth**; it must not be silently replaced with the later “Mayday Hills” terminology.
+
+**What this establishes:** Official annual-report headings identify a person named Dr L. H. Whitaker as Psychiatrist Superintendent of the Mental Hospital, Beechworth, and the Beechworth Training Centre in the 1970, 1971 and 1973 reports; the 1969 preceding report names Dr G. R. Jensen. The 1970 report also records common staffing for the Training Centre and Mental Hospital.
+
+**What this does not establish:** an exact Whitaker appointment or departure date; a particular appointment to Mayday Hills under that later name; Newhaven employment, ownership, management or treatment; Hamilton-Byrne or Family membership; misconduct; or any patient-level fact. The reports are institutional administrative publications, not patient records.
+
+**Classification:** CONFIRMED official institutional role in the named report snapshots; chronology bounded, exact dates unresolved.
+
+### 14.78 Official VGLS Mental Health Authority report source notes (14 December 2026)
+
+- **Official VGLS catalogue record:** *Report of the Mental Health Authority*, corporate author Victoria. Mental Health Authority, Melbourne: Mental Health Authority; electronic access listed for reports from 1962 through 1976: https://www.vgls.vic.gov.au/client/en_AU/vgls/search/detailnonmodal/ent:$002f$002fSD_ILS$002f0$002fSD_ILS:540672/one
+- **Official 1969 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285811/0 — PDF, 90 pages, downloaded-byte SHA-256 `75515c719627eed24278701ae8c08ee60463cd82f4b0119b338ce6cc0a3d206d`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1969.pdf`.
+- **Official 1970 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285812/0 — PDF, 94 pages, downloaded-byte SHA-256 `48ba3d0c812e890d213bca6ee67a34365cf8fb921e592ab81d85c3608e3491bb`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1970.pdf`.
+- **Official 1971 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285813/0 — PDF, 104 pages, downloaded-byte SHA-256 `92bf4c4f132f4a2e7f450e4c168ae8a896b8116c6365a1a8a84182de8744fc2f`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1971.pdf`.
+- **Official 1973 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285815/0 — PDF, 58 pages, downloaded-byte SHA-256 `e5bdc8f1db648daae255fdde06a0843087c064bf0616c32b54165fe145b9f0f9`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1973.pdf`.
+- **Directly inspected locators:** 1969 printed pp. 54 and 72; 1970 printed pp. 57 and 75; 1971 printed pp. 66 and 85; 1973 printed pp. 73 and 97. The extracted text files are derived inspection copies and are not substituted for the official PDFs.
+- **Access boundary:** The VGLS catalogue and publicly available electronic assets were read-only inspected; the four PDFs were downloaded and text-inspected. No physical volume, patient record, personnel file, restricted record or paid archival copy was ordered or retrieved. The 1972 and 1974 assets were downloaded separately, but their first text-extraction pass was image-only and they are not used here as positive or negative Whitaker findings.
+
+### 13.83 PROV VPRS 18960 attribution check: Greenvale, not the Mental Health Authority (14 December 2026)
+
+A public PROV catalogue search identifies **VPRS 18960, Annual Reports (1967–1991)** and lists the item **Third Annual Report, 1970**, dated 30 June 1969–30 June 1970, as an open physical record. The official PROV agency page for **VA 5267, Greenvale Centre** identifies VPRS 18960 Annual Reports among the series created by that agency. The agency history names the institution as Greenvale Village for the Aged (1955–1972), Greenvale Geriatric Centre (1972–1986) and Greenvale Centre (1986–1991).
+
+This resolves the institutional attribution at series/agency level: the VPRS 18960 1970 item is a **Greenvale Centre annual-report record**, not Victoria’s *Report of the Mental Health Authority* and not a Beechworth/Mayday Hills annual report. Its date range and title also differ from the Mental Health Authority report for the year ended 31 December 1970. It must not be cited as direct evidence of Whitaker’s Beechworth appointment.
+
+The item-level PROV page for the 1970 record was not successfully rendered in this pass because direct catalogue retrieval was access-challenged. The finding therefore relies on the publicly indexed item metadata plus the official VPRS 18960 series and VA 5267 agency context. No VPRS 18960 report was ordered, copied or inspected.
+
+**Classification:** CONFIRMED catalogue/agency attribution; no inference about Whitaker, Newhaven, or Beechworth is drawn from the item.
+
+### 14.79 PROV VPRS 18960 and VA 5267 source notes (14 December 2026)
+
+- **PROV VPRS 18960 series:** *Annual Reports*, 1967–1991, open, North Melbourne: https://prov.vic.gov.au/archive/VPRS18960
+- **PROV item identified in the public catalogue:** *Third Annual Report, 1970*, date range 30 June 1969–30 June 1970: https://prov.vic.gov.au/archive/F8E057AB-F29A-11EC-82E6-77A6B4C76F26
+- **PROV VA 5267 agency:** Greenvale Centre, including historical names Greenvale Village for the Aged and Greenvale Geriatric Centre: https://prov.vic.gov.au/archive/VA5267
+- **PROV VA 5267 series list:** official agency route showing VPRS 18960 Annual Reports as a created series: https://prov.vic.gov.au/archive/VA5267/record_series
+- **PROV access boundary:** Public catalogue metadata and agency/series context were read-only inspected. Direct item-page rendering was access-challenged; no Greenvale annual-report volume was ordered, copied, downloaded or inspected. This update corrects attribution only and does not treat catalogue metadata as report content.
+- **2026-12-14:** Added §13.82 / §14.78 for the official VGLS report sequence and §13.83 / §14.79 for the VPRS 18960 Greenvale attribution check.
