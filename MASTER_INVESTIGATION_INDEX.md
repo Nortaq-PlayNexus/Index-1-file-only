@@ -4526,3 +4526,37 @@ The item-level PROV page for the 1970 record was not successfully rendered in th
 - **PROV VA 5267 series list:** official agency route showing VPRS 18960 Annual Reports as a created series: https://prov.vic.gov.au/archive/VA5267/record_series
 - **PROV access boundary:** Public catalogue metadata and agency/series context were read-only inspected. Direct item-page rendering was access-challenged; no Greenvale annual-report volume was ordered, copied, downloaded or inspected. This update corrects attribution only and does not treat catalogue metadata as report content.
 - **2026-12-14:** Added §13.82 / §14.78 for the official VGLS report sequence and §13.83 / §14.79 for the VPRS 18960 Greenvale attribution check.
+
+### 13.84 Official VGLS report continuation: Whitaker listed in the 1972 and 1974 scanned reports (14 December 2026)
+
+**Correction/addendum to §14.78:** The first `pdftotext` pass on the 1972 and 1974 VGLS PDFs returned image-only output. A non-destructive OCR derivative was then created solely to locate pages, and the corresponding pages in the **original unmodified PDFs** were rendered and visually inspected. The original page images clearly print Whitaker's name and title.
+
+| Report year | Original report page image | Source-specific heading | Named Psychiatrist Superintendent | Period shown in the source |
+|---|---:|---|---|---|
+| 1972 | 68 | **MENTAL HOSPITAL, BEECHWORTH** | **Dr. L. H. Whitaker** | Statistics compare 1 December 1971 with 30 November 1972. |
+| 1972 | 89 | **TRAINING CENTRE: BEECHWORTH** | **Dr. L. H. Whitaker** | The page states that staff are common with the Mental Hospital, Beechworth. |
+| 1974 | 76 | **MENTAL HOSPITAL, BEECHWORTH** | **Dr. L. H. Whitaker** | Statistics compare 1 December 1973 with 30 November 1974. |
+| 1974 | 105 | **BEECHWORTH TRAINING CENTRE** | **Dr. L. H. Whitaker** | The page states that staff are common with the Mental Hospital and that the Training Centre functions as part of the total institution at Beechworth. |
+
+The direct annual-report sequence is therefore:
+
+- 1969: Dr G. R. Jensen;
+- 1970: Dr L. H. Whitaker;
+- 1971: Dr L. H. Whitaker;
+- 1972: Dr L. H. Whitaker;
+- 1973: Dr L. H. Whitaker;
+- 1974: Dr L. H. Whitaker.
+
+This is a continuous sequence of positive annual-report snapshots from 1970 through the report's 30 November 1974 staffing/statistical endpoint. It still does not establish an exact appointment date or a departure date after 1974. The official source headings remain historically distinct: “Mental Hospital, Beechworth,” “Training Centre: Beechworth” and “Beechworth Training Centre.” A 1974 report research passage also uses “May Day Hills Hospital, Beechworth,” but that later/variant wording does not replace the source-specific institutional headings or establish a new appointment event.
+
+**Classification:** CONFIRMED official institutional role in the 1972 and 1974 report snapshots; OCR used only as a search aid and checked against original page images. No Newhaven, ownership, treatment, misconduct or Hamilton-Byrne inference is made.
+
+### 14.80 Official VGLS 1972/1974 scan and OCR provenance notes (14 December 2026)
+
+- **Official 1972 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285814/0 — original PDF, 106 pages, downloaded-byte SHA-256 `bfe3c982fa573a8846068d7c2714537918faf89168a7093be6641a9a53221d08`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1972.pdf`.
+- **1972 OCR derivative:** local derived PDF `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1972-ocr.pdf`, SHA-256 `fb0528b067373abce53a4f86768396eaae98dde55f53fa8651fa961da499661f`; it is not the source document and did not replace the original.
+- **Official 1974 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285816/0 — original PDF, 138 pages, downloaded-byte SHA-256 `60373a30dd3c633da8d8706449c0539def5dfb524f9b0394f163c813ca302aca`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1974.pdf`.
+- **1974 OCR derivative:** local derived PDF `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1974-ocr.pdf`, SHA-256 `af39dfe79a891ae050cc11dd808154afa26892a13ab11da17b0fbd030c5582ba`; it is not the source document and did not replace the original.
+- **Inspection method:** OCR derivatives were used to locate candidate pages; the original PDF page images were then rendered and visually checked. The original 1972 page images visibly show pp. 68 and 89; the original 1974 page images visibly show pp. 76 and 105.
+- **Access boundary:** Public official VGLS assets were downloaded and inspected read-only. No physical volume, patient record, restricted personnel file, paid archival copy or physical record was ordered or retrieved.
+- **2026-12-14:** Added §13.84 / §14.80, correcting the earlier extraction-status note and extending the direct annual-report chronology through the 1974 report snapshot without claiming an exact end date.
