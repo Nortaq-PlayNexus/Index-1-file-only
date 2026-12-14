@@ -4560,3 +4560,22 @@ This is a continuous sequence of positive annual-report snapshots from 1970 thro
 - **Inspection method:** OCR derivatives were used to locate candidate pages; the original PDF page images were then rendered and visually checked. The original 1972 page images visibly show pp. 68 and 89; the original 1974 page images visibly show pp. 76 and 105.
 - **Access boundary:** Public official VGLS assets were downloaded and inspected read-only. No physical volume, patient record, restricted personnel file, paid archival copy or physical record was ordered or retrieved.
 - **2026-12-14:** Added §13.84 / §14.80, correcting the earlier extraction-status note and extending the direct annual-report chronology through the 1974 report snapshot without claiming an exact end date.
+
+### 13.85 Post-1974 report-format boundary: the Mental Health Authority reports no longer list a Beechworth superintendent (14 December 2026)
+
+The 1975 and 1976 official Mental Health Authority reports were text-inspected to test whether they could bound the end of Whitaker's Beechworth listing. They cannot: both later reports are central/statistical publications and contain no individual Mental Hospital or Training Centre narrative section with a named Psychiatrist Superintendent. Their indexes list central officers' reports, community services, statistical summaries and finance tables only.
+
+- **1975 report (year ended 31 December 1975; 35 pages):** no “Mental Hospital, Beechworth” or “Training Centre: Beechworth” heading and no “Psychiatrist Superintendent” Beechworth entry. Beechworth appears in institutional planning and maintenance-cost contexts. The report's publication list includes item 16, “Krupinski, J.; Whitaker, L. H.; Carson, N.: ‘A comparative theory of phenotmazines and plaoebe [sic] in chronic schizophrenia’ presented at the First Pacific Congress of Psychiatry.” That is a research-publication citation; it names no institution or appointment.
+- **1976 report (year ended 31 December 1976; 45 pages):** no Whitaker occurrence and no individual Beechworth superintendent section. The report refers to “Mayday Hills Hospital” in a Country Women's Association home-craft-centre context (p. 31), showing that the later institutional name was in use in the report series, but it does not record a superintendent change.
+
+**Chronology consequence:** the direct annual-report listing evidence remains bounded at the last positive snapshot, the 1974 report (30 November 1974). The absence of a listing in 1975–76 is explained by a change in report format, not by evidence that Whitaker left. The end of his Beechworth tenure remains unbounded by these reports and is separately bracketed only by later Gazette posts (a temporary Traralgon appointment in October 1976; the Group II appointment of 20 December 1977; and the Footscray appointment effective 1 November 1978).
+
+**Classification:** CONFIRMED source-format observation and document-specific negative check. No cessation date, transfer reason or Newhaven connection is inferred.
+
+### 14.81 Post-1974 report source notes (14 December 2026)
+
+- **Official 1975 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285817/0 — PDF, 35 pages, downloaded-byte SHA-256 `6d4857329f14204f692d5da6c19af3334903ebd9849a25238ff8c15d2b25156e`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1975.pdf`.
+- **Official 1976 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285818/0 — PDF, 45 pages, downloaded-byte SHA-256 `6a5c7123780881439119a46a385560ea16a6514538bc480b7e173984f2b5713a`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1976.pdf`.
+- **Inspection method:** The two PDFs were converted with `pdftotext -layout` and searched in full for Beechworth, Whitaker, “Psychiatrist Superintendent”, “Mental Hospital” and May Day/Mayday. The 1975 Whitaker occurrence is the publication-list citation at p. 16; the 1976 Mayday Hills occurrence is at p. 31.
+- **Access boundary:** Public official VGLS assets were read-only downloaded and inspected. No physical volume, personnel file, patient record or paid archival copy was ordered or retrieved.
+- **2026-12-14:** Added §13.85 / §14.81 to record the format boundary rather than treating post-1974 non-listing as a personnel fact.
