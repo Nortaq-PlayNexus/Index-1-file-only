@@ -1961,7 +1961,30 @@ The following source references were present in prior working conversation conte
 - **Parliament of Victoria:** R. J. Stove submission, p.7; spelling/role wording comparison only. https://www.parliament.vic.gov.au/4917ed/globalassets/sections-shared/get-involved/historical-inquiries/betrayal-of-trust/submissions/stoverobert.pdf
 - **Broken Rites Australia:** Ronald Conway report; same source family as the reproduced passage in the Parliament submission. https://www.brokenrites.org.au/drupal/node/136
 
+
+### 13.77 University of Melbourne 1963 Calendar: Lance Howard Whitaker listed in Social Studies and Criminology (14 December 2026)
+
+**Direct document inspection:** On 14 December 2026, the 1963 *University Calendar* of the University of Melbourne was inspected as a complete 70-page PDF. The document's title page identifies it as the University of Melbourne's 1963 calendar. On printed page **59** (PDF page **34**), under **SOCIAL STUDIES**, the **Part-time Officers** list includes **LANCE HOWARD WHITAKER, M.B., B.S., D.P.M.** On the same printed page, under **CRIMINOLOGY**, the **Part-time Officer** list identifies **Lecturer, LANCE HOWARD WHITAKER, M.B., B.S., D.P.M.**
+
+**What this establishes:** This is direct publication evidence that a person named Lance Howard Whitaker, with the listed qualifications MB BS and DPM, was included in the University of Melbourne's 1963 teaching/research staff lists in both Social Studies and Criminology, in part-time roles as printed. It provides a contemporaneous university-affiliation and role lead for the Whitaker chronology. It does **not** by itself establish the precise appointment date, duration, clinical employment, hospital appointment, RAAF service, Newhaven employment, Newhaven ownership, treatment activity, or any relationship to Hamilton-Byrne or other people.
+
+**Source-provenance qualification:** The inspected PDF was downloaded from a non-University third-party host rather than an official University of Melbourne or State Library Victoria catalogue record. The document is therefore recorded as a primary institutional-publication lead based on its internal title/staff-list content, while the host provenance and official catalogue record remain to be independently confirmed. No adjacent-year calendar or official catalogue entry was treated as verified in this pass.
+
+**Classification:** Inspected primary-publication content, with third-party-host provenance requiring official catalogue confirmation. The staff-list entries are identity/affiliation evidence only and are kept separate from later reports, bibliographic authorship records, directory occupancy entries, regulatory records, and inference.
+
+### 14.73 University of Melbourne 1963 Calendar source notes (14 December 2026)
+
+- **Inspected document:** *University Calendar 1963*, University of Melbourne, printed p.59 / PDF p.34; Social Studies and Criminology staff lists.
+- **Public PDF URL inspected:** https://editions-ismael.com/wp-content/uploads/2018/12/108683_UMC196307_Members-Council-Boards-and-Faculties-Comiittees-Staff.pdf
+- **Local inspected copy:** `C:\Users\PlayNexus\AppData\Local\Temp\opencode\UMC1963-staff.pdf`
+- **Local downloaded-byte SHA-256:** `083ac4e7b67b7031b930e12aa61e699f4937d3f523c9f192d36504a2d1a71e04`
+- **Inspection result:** 70 PDF pages; printed p.59 is PDF p.34. The relevant text appears under Social Studies → Part-time Officers and Criminology → Part-time Officer.
+- **Access/provenance boundary:** The PDF was read-only inspected. No University archive item, adjacent-year calendar, paid copy, physical publication, or catalogue record was ordered, copied, or retrieved. The third-party host is not being treated as official University or SLV provenance.
+- 2026-12-14: Added §13.77 / §14.73. Recorded the contemporaneous 1963 staff-list entries for Lance Howard Whitaker in Social Studies and Criminology, while preserving the third-party-host and pending official-catalogue limitations.
+
 ## 15. Change log
+
+- **14 December 2026 — University of Melbourne Calendar:** Added §§13.77 and 14.73 for the inspected 1963 *University Calendar* staff lists, recording Lance Howard Whitaker as a part-time Social Studies officer and part-time Criminology lecturer. Classified the content as primary publication evidence with third-party-host provenance pending official University/SLV catalogue confirmation; no Newhaven employment, ownership, clinical conduct or chronology was inferred.
 
 - **8 December 2026:** Added §13.58 / §14.54 for the 2026 peer-reviewed Watts–Clark–Munday article, recording only the reported Whitaker–Johnson chronology, the article's Vilimek spelling and Newhaven role description, and its oral-history limitations. Added PROV VA 2842 administrative-series leads VPRS 17928, 18155 and 18221. Recorded publisher/PROV access barriers, bounded negative searches and the outstanding primary-record tests. No operational substance-use details were added; no patient-level records were pursued.
 
