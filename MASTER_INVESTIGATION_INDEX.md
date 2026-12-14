@@ -1984,6 +1984,8 @@ The following source references were present in prior working conversation conte
 
 ## 15. Change log
 
+- **14 December 2026 — Victorian Government Gazette appointment chronology:** Added §§13.80 and 14.76 after direct inspection and hashing of official Gazette page images and issue PDFs for 1970, 1976, and 1978. The records establish state Department of Health / Mental Hygiene Branch appointments, a temporary Traralgon appointment in 1976, and a Footscray Psychiatric Hospital appointment from 1 November 1978. The 1976 page's printed **WHITTAKER** spelling is preserved as a source variant. Gazette index searches for 1969–1980 found no in-range Mayday Hills hit and did not independently tie Whitaker to Beechworth/Mayday Hills or Newhaven; all negative results remain bounded by the indexed corpus and access method.
+
 - **14 December 2026 — University of Melbourne Calendar:** Added §§13.77 and 14.73 for the inspected 1963 *University Calendar* staff lists, recording Lance Howard Whitaker as a part-time Social Studies officer and part-time Criminology lecturer. Classified the content as primary publication evidence with third-party-host provenance pending official University/SLV catalogue confirmation; no Newhaven employment, ownership, clinical conduct or chronology was inferred.
 
 - **8 December 2026:** Added §13.58 / §14.54 for the 2026 peer-reviewed Watts–Clark–Munday article, recording only the reported Whitaker–Johnson chronology, the article's Vilimek spelling and Newhaven role description, and its oral-history limitations. Added PROV VA 2842 administrative-series leads VPRS 17928, 18155 and 18221. Recorded publisher/PROV access barriers, bounded negative searches and the outstanding primary-record tests. No operational substance-use details were added; no patient-level records were pursued.
@@ -4393,3 +4395,45 @@ The five downloaded staff PDFs were read-only inspected with their page text and
 - **2026-12-14:** Added §13.79 / §14.75. Extended the official Calendar chronology through 1970–71 and recorded document-specific negative checks for 1971–1975, without inferring an exact termination date or Mayday Hills appointment.
 
 
+
+
+### 13.80 Victorian Government Gazette appointment chronology for Lance Howard Whitaker (14 December 2026)
+
+**Direct official-page inspection:** On 14 December 2026, State Library Victoria's official Victorian Government Gazette page images and the corresponding issue PDFs were downloaded and inspected read-only. Four pages provide a dated, official appointment chronology:
+
+| Gazette issue and page | Printed appointment text | Narrow finding |
+|---|---|---|
+| No. 109, 2 December 1970, p. 3777 | **LANCE HOWARD WHITAKER, M.B., B.S., D.P.M., M.A.N.Z.C.P.,** “to be Psychiatrist Superintendent, Mental Hygiene Branch, Department of Health, pursuant to section 20 (3) of the Mental Health Act 1959.” The page states that the appointment orders were made on 24 November 1970. | Official Department of Health / Mental Hygiene Branch appointment; no hospital or town is named in this notice. |
+| No. 91, 27 October 1976, p. 3131 | **LANCE HOWARD WHITTAKER, M.B., B.S. 1947, D.P.M., M.A.N.Z.C.P.,** “to be Psychiatrist Superintendent, Psychiatric Hospital, Traralgon, pursuant to section 26 (1) of the Mental Health Act 1959 for the period 14th October, 1976, to 22nd October, 1976, vice Dr. W. Cullen, resigned.” The page states that the orders were made on 19 October 1976. | Official temporary Traralgon appointment. The page prints **WHITTAKER** with two t's; the source spelling is retained rather than silently normalised. |
+| No. 1, 6 January 1978, p. 44 | **LANCE HOWARD WHITAKER, M.B., B.S., D.P.M., M.A.N.Z.C.P.,** “to be Psychiatrist Superintendent, Group II, Mental Hygiene Branch, Department of Health, pursuant to the provisions of section 20 (3) of the Mental Health Act 1959.” The page states that the orders were made on 20 December 1977. | Official Group II Mental Hygiene Branch appointment; no hospital or town is named in this notice. |
+| No. 101, 8 November 1978, p. 3516 | **LANCE HOWARD WHITAKER, M.B., B.S., D.P.M., F.R.A.N.Z.C.P.,** “to be Psychiatrist Superintendent, Footscray Psychiatric Hospital, pursuant to the provisions of section 26 (1) of the Mental Health Act 1959, as from 1st November, 1978.” The page states that the orders were made on 31 October 1978. | Official Footscray Psychiatric Hospital appointment from 1 November 1978. |
+
+**Printed-name control:** The 1970 and 1978 pages print **WHITAKER**; the 1976 page prints **WHITTAKER**. The full name, medical qualifications and psychiatric-superintendent role make the 1976 entry a strong apparent identity match, but the exact printed variants remain visible in the evidence record. The 8 November 1978 page controls the institution: its page image says **Footscray Psychiatric Hospital**. Nearby Gazette index terms such as “Wodonga” are not evidence that Whitaker was appointed to Wodonga.
+
+**Surrounding official-index search:** The official SLV Gazette index was queried read-only across 1969–1980 for `Whitaker`, `Whittaker`, `Whittacker`, `Lance Howard Whitaker`, `Psychiatrist Superintendent`, `Mayday Hills`, `Beechworth Psychiatric Hospital`, `Beechworth Mental Hospital`, `Footscray Psychiatric Hospital` and `Mental Hygiene Branch`. The relevant same-name/variant results were the 1970 p. 3777, 1976 p. 3131, 1978 p. 44 and 1978 p. 3516 pages above. Other surname hits with different initials and unrelated offices were excluded rather than merged.
+
+The in-range `Mayday Hills` query returned no result. The `Beechworth Psychiatric Hospital` search returned a 21 September 1977 notice at p. 2998 appointing Douglas Anthony Craig as Manager and Jeffrey Neil Browning as Deputy Manager from 31 October 1977; the inspected page contains no Whitaker appointment. `Beechworth Mental Hospital` searches returned other 1976 superintendent/deputy-superintendent notices, not Whitaker. These are institutional context and bounded search results, not proof of absence from every Gazette issue or record class. The official Gazette record therefore verifies state psychiatric appointments but does **not** independently establish a Mayday Hills/Beechworth appointment, Newhaven employment, Newhaven ownership, treatment activity, misconduct, or a Hamilton-Byrne connection. The separate 2026 scholarly lead that Whitaker moved to Mayday Hills around 1970 remains secondary until a Mayday Hills appointment or staff record is located.
+
+**Classification:** Primary/official government-publication evidence for the four narrow appointment findings; catalogue-index results and negative searches remain metadata/access-limited evidence. The 1970 notice is compatible with, but does not prove, the separate Mayday Hills chronology.
+
+### 14.76 Victorian Government Gazette appointment source notes (14 December 2026)
+
+- **Official Gazette archive:** http://gazette.slv.vic.gov.au/
+- **1970 viewer page, No. 109, p. 3777:** https://gazette.slv.vic.gov.au/view.cgi?year=1970&class=general&page_num=3777&state=V&classNum=G109&id=
+- **1970 direct page image:** https://gazette.slv.vic.gov.au/images/1970/V/general/1970_3777.gif — downloaded-byte SHA-256 `ad6ad5d7e3162ed052a37aa0a57065c63af85319829bcd945ddee96132f01cf4`
+- **1970 full issue PDF:** https://gazette.slv.vic.gov.au/images/1970/V/general/109.pdf — downloaded-byte SHA-256 `4cb4d7f3d69c11588217e194384bda231155069c8f26057a328c4bd36541e847`
+- **1976 viewer page, No. 91, p. 3131:** https://gazette.slv.vic.gov.au/view.cgi?year=1976&class=general&page_num=3131&state=V&classNum=G91&id=
+- **1976 direct page image:** https://gazette.slv.vic.gov.au/images/1976/V/general/1976_3131.gif — downloaded-byte SHA-256 `5f646167f9d60bf66a72f94856c6a6b8e89361d97968c2571764ca526e8aa961`
+- **1976 full issue PDF:** https://gazette.slv.vic.gov.au/images/1976/V/general/91.pdf — downloaded-byte SHA-256 `446680b758ce9ca2ed84d7f3b4261bf67665413275b7945bb22dce0b31cd7748`
+- **1977 adjacent Beechworth notice, No. 77, p. 2998:** https://gazette.slv.vic.gov.au/view.cgi?year=1977&class=general&page_num=2998&state=V&classNum=G77&id=
+- **1977 direct page image:** https://gazette.slv.vic.gov.au/images/1977/V/general/1977_2998.gif — downloaded-byte SHA-256 `c3c29c134fe77909ff62eb29561462ca6be26a6e8ff55984784e7a5404fe8082`
+- **1977 full issue PDF:** https://gazette.slv.vic.gov.au/images/1977/V/general/77.pdf — downloaded-byte SHA-256 `93fd2031aaad662cc582e9a791f4306d979aca6156087ccd82404b1fb7b062e7`
+- **1978 viewer page, No. 1, p. 44:** https://gazette.slv.vic.gov.au/view.cgi?year=1978&class=general&page_num=44&state=V&classNum=G1&id=
+- **1978 direct page image:** https://gazette.slv.vic.gov.au/images/1978/V/general/1978_44.gif — downloaded-byte SHA-256 `82bf7c6191d5a724e31a1afbf672070cd1410ba192ac5c118550cbb3acbdb2ef`
+- **1978 full issue PDF No. 1:** https://gazette.slv.vic.gov.au/images/1978/V/general/1.pdf — downloaded-byte SHA-256 `829741f75f6098a89f59a3101db62144551150e84fb0f67c3fd5c61c240a7180`
+- **1978 viewer page, No. 101, p. 3516:** https://gazette.slv.vic.gov.au/view.cgi?year=1978&class=general&page_num=3516&state=V&classNum=G101&id=
+- **1978 direct page image:** https://gazette.slv.vic.gov.au/images/1978/V/general/1978_3516.gif — downloaded-byte SHA-256 `3761390e37e63ad141ed5c2bd9afea124975321478ce394f195a3b17093e178f`
+- **1978 full issue PDF No. 101:** https://gazette.slv.vic.gov.au/images/1978/V/general/101.pdf — downloaded-byte SHA-256 `e630e15f8220e3264b9dd295461ce92d4dfa1f25db6f65d14b14748d19d07200`
+- **Official Gazette index search method:** The SLV index was queried read-only for the terms and bounded years stated in §13.80. The index records catalogue/keyword context; exact appointment wording and institutional identification were taken from the inspected page images, not inferred from search-result snippets.
+- **Access boundary:** The public Gazette page images and issue PDFs above were downloaded and inspected read-only. No physical, restricted, paid, patient, personnel or other non-public record was ordered, copied or retrieved. The Mayday Hills negative result is limited to the 1969–1980 index queries and does not establish general absence.
+- **2026-12-14:** Added §13.80 / §14.76. Directly verified the 1970, 1976 and 1978 Whitaker appointment pages, preserved the 1976 WHITTAKER spelling variant, resolved the November 1978 institution as Footscray Psychiatric Hospital, and recorded the bounded surrounding-index search and Mayday Hills non-finding.
