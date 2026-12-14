@@ -4604,3 +4604,15 @@ Three official Victorian Government Gazette pages were page-image OCR-inspected 
 - **Index route:** the public SLV Gazette search index (https://gazette.slv.vic.gov.au/search/) was queried read-only to locate candidate pages. Index summaries are discovery metadata only; the May 1976 summary described “Barron, J. A., Superintendent” without showing that the appointment was temporary leave relief, which the page image established.
 - **Access boundary:** Public Gazette PDFs and page images were downloaded and inspected read-only. No physical volume, personnel file, patient record, restricted record or paid copy was ordered or retrieved.
 - **2026-12-14:** Added §13.86 / §14.82, narrowing the end of Whitaker's documented Beechworth superintendency to on or before the 13 January 1976 Darby appointment, while expressly leaving the exact date and reason unresolved.
+
+### 13.87 Pre-Beechworth annual-report check: 1968 still lists Jensen (14 December 2026)
+
+The official 1968 Mental Health Authority report (108 pages) was text-inspected as the earlier comparison point. Its Beechworth section at printed p. 63 is headed **MENTAL HOSPITAL, BEECHWORTH** with **Psychiatrist Superintendent: Dr G. R. Jensen** and Secretary Mr A. J. McDonald. A full-text search found no Whitaker/Lance Howard occurrence; the only “Whit” string was an unrelated “White cell count” table entry. Together with the 1969 report, this places the documented Beechworth superintendent change between the 1969 report year and the 1970 report snapshot (30 November 1970). The only located Gazette appointment order in that window is the 24 November 1970 Psychiatrist Superintendent appointment recorded in §13.80; it does not name a hospital, so temporal consistency with the Beechworth change is an inference, not direct identity proof. The exact Whitaker appointment date remains unresolved.
+
+**Classification:** CONFIRMED document-specific check of the 1968 report; bounded chronology only.
+
+### 14.83 1968 report source note (14 December 2026)
+
+- **Official 1968 report asset:** https://www.vgls.vic.gov.au/client/en_AU/search/asset/1285810/0 — PDF, 108 pages, downloaded-byte SHA-256 `c19eee0b007d2b6aa0cc3f38ed194f2bba40a08f705832dc9d9eaaa7faa32a91`; local preservation path `C:\Users\PlayNexus\AppData\Local\Temp\opencode\vgls-mental-health-authority-1968.pdf`.
+- **Inspection:** `pdftotext -layout` produced a 456,329-byte text layer; searches were run for Whitaker, Whit, Lance Howard and L. H. The Beechworth section was read at printed p. 63. No physical or restricted record was requested.
+- **2026-12-14:** Added §13.87 / §14.83 as a pre-Beechworth comparison without asserting that the unnamed 1970 Gazette order is the Beechworth appointment.
