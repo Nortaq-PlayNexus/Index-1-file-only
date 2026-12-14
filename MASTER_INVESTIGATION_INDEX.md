@@ -4177,3 +4177,48 @@ The thesis's later chronology is materially different from the previously repeat
 - **Gazette archive landing page for 1974:** https://www.legislation.gov.au/gazettes/historic/1974
 - **Access boundary:** public Trove text and the public official Gazette scan/search-accessible text were used read-only. No bankruptcy file, petition, trustee record, probate record, title record, paid copy or physical record was ordered or retrieved.
 - 2026-12-14: Added §13.72 / §14.68. Verified the 1969 sequestration order and 1974 section 149 discharge notice, reconciled them by proceeding 181/69, and preserved the limitation that neither notice establishes a Newhaven institutional role.
+
+### 13.73 PubMed and Crossref verification of L. Howard Whitaker's historical publications (14 December 2026)
+
+**Bibliographic search and inspection:** On 14 December 2026, the U.S. National Library of Medicine PubMed E-utilities records were queried for the exact author form **Whitaker LH [Author]** and the returned historical records were inspected. Crossref metadata was separately checked for the two 1964 Medical Journal of Australia DOIs. These are bibliographic/database records; the underlying journal pages were not downloaded or inspected.
+
+The exact-author record set verifies the following historical publications:
+
+| Date | Title as indexed | Journal/citation | Identifier and result |
+|---|---|---|---|
+| 1 March 1952 | **“Hypnosis in the treatment of traumatic neurosis; a case study.”** | *Diseases of the nervous system* 13(3):67–76; co-authors P. G. Dane and L. H. Whitaker | PubMed **14906174** |
+| 12 June 1954 | **“Group therapy: a review and report on its use in a therapeutic community.”** | *Medical Journal of Australia* 1(24):899–904 | PubMed **13184841**; DOI **10.5694/j.1326-5377.1954.tb110357.x** |
+| 14 January 1956 | **“The management of resistance in psychotherapy.”** | *Medical Journal of Australia* 43(2):48–50 | PubMed **13308512** |
+| 17 October 1959 | **“Oestrogen and psychosexual disorders.”** | *Medical Journal of Australia* 46(2):547–549 | PubMed **13844320**; DOI **10.5694/j.1326-5377.1959.tb129292.x** |
+| 4 January 1964 | **“LYSERGIC ACID DIETHYLAMIDE IN PSYCHOTHERAPY. I: CLINICAL ASPECTS.”** | *Medical Journal of Australia* 1:5–8 | PubMed **14116718**; Crossref DOI **10.5694/j.1326-5377.1964.tb133752.x** |
+| 11 January 1964 | **“LYSERGIC ACID DIETHYLAMIDE IN PSYCHOTHERAPY.”** | *Medical Journal of Australia* 1(2):36–41 | PubMed **14105435**; Crossref DOI **10.5694/j.1326-5377.1964.tb133783.x** |
+| 2 March 1968 | **“The hallucinogenic drugs— their use and abuse.”** | *Medical Journal of Australia* 1(9):370–371 | PubMed **5646708** |
+
+PubMed records use the author form **WHITAKER L H** / **Whitaker L H**. The 1952 record names P. G. Dane as co-author. Crossref publisher metadata for the second 1964 record supplies the author as **L. Howard Whitaker** and lists the affiliation **Honorary Consultant Psychiatrist, Royal Women's Hospital, Melbourne; Lecturer in Social Studies and Criminology Departments of the University of Melbourne**. That is deposited publisher metadata for that article, not an inspection of its printed affiliation line. The Part I Crossref record did not supply an affiliation.
+
+**Title/part-number control:** PubMed indexes the 11 January 1964 record without a “Part II” subtitle. Later scholarly citations describe it as the second/results paper, but the canonical index retains the exact PubMed/Crossref title and records the “Part II/Results” description as a secondary naming convention rather than silently changing the primary bibliographic title.
+
+**Targeted-list correction:** A targeted exact-author PubMed pass did not return a historical record titled **“Therapeutic abortion”** by L. H. Whitaker. That database result is a search limitation, not proof that no such publication or non-indexed item exists. The same pass does not verify a publication whose title is **“Diseases of the Nervous System”** by Dane and Whitaker; it verifies the distinct 1952 article above, published in a journal titled *Diseases of the nervous system*. The book/journal-title lead remains unresolved unless an original catalogue or publication is located.
+
+**Newhaven relevance and limits:** The records establish that a clinician identified as L. Howard/L. H. Whitaker published on group therapy, psychotherapy, psychosexual disorders and LSD-related subjects between 1952 and 1968. They do not, by themselves, establish that any study occurred at Newhaven, that Whitaker was employed by or appointed to Newhaven, that he owned or operated it, or that any treatment described in a paper occurred at the Kew premises. The 1964 article full texts and original printed affiliations remain needed to test location, study design, participants and institutional setting. No patient-level details or operational drug instructions are reproduced here.
+
+**Access result:** PubMed and Crossref metadata were publicly accessible. Direct Wiley pages for the two 1964 DOI records returned HTTP 403 in this pass; no full text was claimed as inspected. This is an access limitation, not a negative finding about the articles' contents.
+
+**Current conclusion:** The Whitaker publication identity is materially strengthened at the bibliographic level, and the publication list is corrected/expanded. The MJA metadata provides a direct professional-publication trail, while the Newhaven institutional connection remains a separate question requiring article text, original affiliations, appointment records or hospital/administrative records.
+
+### 14.69 Whitaker publication-record source notes (14 December 2026)
+
+- **PubMed exact-author query:** https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=Whitaker%20LH%5BAuthor%5D&retmode=json&retmax=100
+- **PubMed 1952 article, PMID 14906174:** https://pubmed.ncbi.nlm.nih.gov/14906174/
+- **PubMed 1954 article, PMID 13184841:** https://pubmed.ncbi.nlm.nih.gov/13184841/
+- **PubMed 1956 article, PMID 13308512:** https://pubmed.ncbi.nlm.nih.gov/13308512/
+- **PubMed 1959 article, PMID 13844320:** https://pubmed.ncbi.nlm.nih.gov/13844320/
+- **PubMed 1964 Part I record, PMID 14116718:** https://pubmed.ncbi.nlm.nih.gov/14116718/
+- **PubMed 1964 second record, PMID 14105435:** https://pubmed.ncbi.nlm.nih.gov/14105435/
+- **PubMed 1968 article, PMID 5646708:** https://pubmed.ncbi.nlm.nih.gov/5646708/
+- **PubMed EFetch records used for citation fields:** https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=14906174,13184841,13308512,13844320,14116718,14105435,5646708&retmode=xml
+- **Crossref Part I metadata:** https://api.crossref.org/works/10.5694/j.1326-5377.1964.tb133752.x
+- **Crossref second 1964 record:** https://api.crossref.org/works/10.5694/j.1326-5377.1964.tb133783.x
+- **Wiley DOI landing pages (access-limited in this pass):** https://onlinelibrary.wiley.com/doi/10.5694/j.1326-5377.1964.tb133752.x and https://onlinelibrary.wiley.com/doi/10.5694/j.1326-5377.1964.tb133783.x
+- **Access boundary:** PubMed E-utilities, PubMed search-result records and Crossref metadata were read-only inspected. No paid article, journal scan, patient record or physical publication was ordered or retrieved.
+- 2026-12-14: Added §13.73 / §14.69. Verified seven historical L. H. Whitaker publication records, added the 1968 hallucinogenic-drugs article, preserved exact indexed titles, and recorded the unresolved/non-confirmed “Therapeutic abortion” and “Diseases of the Nervous System” leads.
