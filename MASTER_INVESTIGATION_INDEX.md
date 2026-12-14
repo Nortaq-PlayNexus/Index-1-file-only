@@ -3982,3 +3982,90 @@ All four items are catalogued as part of **VPRS 17369, Central Correspondence Fi
 - **Access boundary:** public catalogue pages only; no PROV order, cart submission, copy request, reading-room inspection, or record download was made. No patient-level or restricted record was sought.
 
 - 2026-12-14: Added §13.66 / §14.62. Independently verified four open physical PROV Department of Health II RMS file leads for Newhaven—registration/proprietor transfers, staffing, buildings, and establishments/investigations—and recorded their official pages and box links. Targeted exact searches returned the same five-result set including the 1955 civil case; exact Newhaven/Kew and Newhaven/86 Normanby searches returned no matches. No catalogue title was treated as proof of file contents, ownership, operation, closure, outcome, or relationship to Vilimek, The Family, or 86 Normanby Road. No item was ordered or inspected.
+
+### 13.67 Trove contemporary newspaper and classified evidence — Kew site, operation and staffing (14 December 2026)
+
+**Independent newspaper check:** On 14 December 2026, selected Trove newspaper result pages, article renditions and one page image were inspected read-only. These are contemporaneous publications and advertisements, not hospital files, title records or regulatory decisions. The direct Trove article identifiers below are durable retrieval references.
+
+**1952–1959 facility, staffing and address evidence**
+
+- **20 December 1952, The Age, p. 26, Trove article 205424150:** a classified advertisement states, “NEWHAVEN Private Hospital requires semi-trained Nurses. Ring WY1120.” This establishes public recruitment under the Newhaven name and a telephone contact; it does not identify the legal employer, proprietor or operator.
+- **3 April 1953, Daily Telegraph, p. 3, Trove article 248858156; and 4 April 1953, Daily Telegraph, p. 3, Trove article 248866545:** reports from the same escape episode describe a 26-year-old Italian patient escaping from “Newhaven Private Hospital, East Kew” and identify Dr R. Kiel as the specialist who tried to assist. The two articles are not counted as separate incidents. They establish contemporaneous public reporting of Newhaven's East Kew operation and a clinical association for Dr Kiel, not his legal ownership or corporate role.
+- **15 June 1953, Sun News-Pictorial, p. 6, Trove article 279821701:** a short report says residents' letters claimed that semi-nude mental patients came from Newhaven, described as a private hospital on the corner of Normanby and Argyle roads. This is a report of residents' complaints, not an independent finding that the patients were dangerous, semi-nude or unlawfully treated.
+- **20 February 1954, The Age, p. 44, Trove article 206084091:** the classified-page image reads, “DOMESTIC, for private hospital, Newhaven, 86 Normanby Av., Kew. VY1120.” The historical abbreviation “Av.” is retained literally. This is the earliest direct source located in this pass that joins Newhaven to street number 86 and Kew in one contemporaneous record. It does not by itself prove that “Normanby Av.” was the same legal or cadastral road later recorded as 86 Normanby Road.
+- **1–2 April 1954, The Herald, p. 10, Trove article 245560765; The Argus, p. 3, article 26600575; The Age, p. 9, article 205707183; and Daily Mirror, p. 2, article 278054756:** reports about missing artist George Samuel Crossley say that he had been a patient at Newhaven and left in February 1954. The reports place the hospital at Normanby Road/road, Kew; The Age's report uses “Normandy Road.” The spelling difference is preserved as a search/address variant, not silently normalised.
+- **15 May 1954, The Herald, p. 2, Trove article 245559426:** reports that Kew City Council's health committee threatened to close a private hospital “run by” Collins Street psychiatrist Dr R. Kiel after runaway-patient incidents. The report quotes Town Clerk W. D. Birrell saying that Newhaven was not classified as a mental hospital and that its patients were mainly treated for nervous diseases. It reports Dr Kiel saying that about 30 patients were at Newhaven and that supervision existed, although a patient could occasionally slip away unnoticed. This is valuable contemporary evidence about the reported operator/clinical setting and administrative description, but the newspaper account is not a licence, company record or legal finding.
+- **23 January 1959, Broadford Courier, p. 2, Trove article 281820747:** reports that Henry P. Zwar died at Newhaven Private Hospital, Kew, on Monday 11 January 1959. This independently confirms contemporaneous use of Newhaven as a Kew private hospital by January 1959. It does not identify ownership, proprietor, operator or registration holder.
+
+**1992 coroner-report lead**
+
+- **11 August 1992, Canberra Times, p. 10, Trove article 137172223:** a contemporary report of Melbourne Coroners Court testimony identifies Kevin Joseph Storey, aged 49, as having died on 25 February 1975 after a month-long drug-induced sleep treatment. It reports that, on psychiatrist Arthur Klepfisz's advice, Storey was admitted to Newhaven Private Hospital in the eastern suburb of Kew in January 1975 for four or five weeks of treatment; it names widow Eileen Storey and Deputy State Coroner Wendy Wilmoth and says the hearing was continuing. This is a newspaper account of evidence, not the coroner's finding or transcript. It is a strong lead for the underlying inquest file, but it does not establish the final cause-of-death finding or independently resolve every detail of the reported treatment.
+
+**Search-contamination controls**
+
+The exact phrase search for “Newhaven Private Hospital” returned both Kew records and numerous unrelated Hopetoun records. The three exact “Wondong Private Hospital” results refer to family notices for facilities in the Wondong/Suverlo locality and were not used as Kew evidence. “Wodonga Private Hospital” results likewise were not treated as evidence of the Kew institution. Broad Newhaven searches also contain Phillip Island and other name-collision material. Only the dated Kew/Normanby records above are carried forward.
+
+**What this adds / what remains unestablished**
+
+- **FACT as contemporaneous newspaper or advertisement text:** Newhaven was publicly recruiting nursing staff in December 1952; was reported as a private hospital in East Kew in April 1953; was associated in reports with the Normanby–Argyle corner by June 1953; appeared in a February 1954 advertisement at “86 Normanby Av., Kew”; was repeatedly reported at Normanby Road/Normandy Road, Kew, in April–May 1954; and was still used as a Kew private hospital in January 1959.
+- **REPORTED, capacity-limited:** Dr R. Kiel was publicly identified as the specialist associated with Newhaven and the hospital was described as being “run by” him. This does not establish that R. Kiel was the same person as Robert Kiel named in the 1955 PROV civil-case catalogue entry, nor that either was owner, shareholder, proprietor, licence holder or employer.
+- **NOT ESTABLISHED:** the legal equivalence of “Normanby Av.” and current “Normanby Road”; freehold ownership; the hospital's corporate continuity; registration/licence holder; the identity of the 1952–1959 employing entity; the outcome of the 1954 council threat; or the final finding in the 1992 inquest.
+- **Source-dependency control:** the April 1953 articles report one episode and are not counted as two independent incidents. The April 1954 reports concern one missing-person episode and are not treated as separate proof of ownership or clinical practice.
+
+### 14.63 Trove contemporary Newhaven/Kew source notes (14 December 2026)
+
+- The Age, 20 December 1952, p. 26, classified advertisement, Trove article 205424150: https://trove.nla.gov.au/newspaper/article/205424150
+- Daily Telegraph, 3 April 1953, p. 3, “MENTAL PATIENT JUMPS FROM ROOF,” Trove article 248858156: https://trove.nla.gov.au/newspaper/article/248858156
+- Daily Telegraph, 4 April 1953, p. 3, “Drama in a Melbourne suburb,” Trove article 248866545: https://trove.nla.gov.au/newspaper/article/248866545
+- Sun News-Pictorial, 15 June 1953, p. 6, “In Half a MINUTE,” Trove article 279821701: https://trove.nla.gov.au/newspaper/article/279821701
+- The Age, 20 February 1954, p. 44, classified advertisement, Trove article 206084091: https://trove.nla.gov.au/newspaper/article/206084091
+- The Age page image inspected for the 86 Normanby address: https://trove.nla.gov.au/newspaper/page/19717696
+- The Herald, 1 April 1954, p. 10, “Two States seek missing artist,” Trove article 245560765: https://trove.nla.gov.au/newspaper/article/245560765
+- Daily News, 1 April 1954, p. 7, “WA Artist Missing For Six Weeks,” Trove article 266242166: https://trove.nla.gov.au/newspaper/article/266242166
+- Daily Mirror, 1 April 1954, p. 2, “ARTIST (34) MISSING,” Trove article 278054756: https://trove.nla.gov.au/newspaper/article/278054756
+- The Argus, 2 April 1954, p. 3, “Hunt for son,” Trove article 26600575: https://trove.nla.gov.au/newspaper/article/26600575
+- The Age, 2 April 1954, p. 9, “Search for Missing Artist,” Trove article 205707183: https://trove.nla.gov.au/newspaper/article/205707183
+- The Herald, 15 May 1954, p. 2, “Council warns psychiatrist,” Trove article 245559426: https://trove.nla.gov.au/newspaper/article/245559426
+- Broadford Courier, 23 January 1959, p. 2, “The late Henry P. Zwar,” Trove article 281820747: https://trove.nla.gov.au/newspaper/article/281820747
+- Canberra Times, 11 August 1992, p. 10, “Man ‘not dead of bad heart and alcoholism’,” Trove article 137172223: https://trove.nla.gov.au/newspaper/article/137172223
+- **Access boundary:** Trove's public metadata, OCR/rendition text and the cited public page image were used read-only. No physical newspaper, paid copy, or record was ordered.
+
+- 2026-12-14: Added §13.67 / §14.63. Independently inspected selected Trove Kew/Newhaven newspaper and advertisement records, separating contemporaneous facility/address/staffing evidence from reports of incidents and from unrelated Hopetoun, Wondong and Wodonga results. The 1954 advertisement's literal “86 Normanby Av., Kew” wording was retained as an address variant; no owner, operator, licence or legal continuity was inferred.
+
+### 13.68 1964 Medical Journal of Australia bibliographic audit — Whitaker primary-publication lead and Robjohns correction (14 December 2026)
+
+**Primary-publication metadata verified:** PubMed E-utilities and Crossref metadata establish two 1964 L. Howard Whitaker articles in the *Medical Journal of Australia*:
+
+- **Part I:** “Lysergic Acid Diethylamide in Psychotherapy. I: Clinical Aspects,” PubMed PMID **14116718**, *Med J Aust* 1, pp. 5–8, publication date **4 January 1964**, DOI **10.5694/j.1326-5377.1964.tb133752.x**.
+- **Part II:** “Lysergic Acid Diethylamide in Psychotherapy,” PubMed PMID **14105435**, *Med J Aust* 1, pp. 36–41, publication date **11 January 1964**, DOI **10.5694/j.1326-5377.1964.tb133783.x**. Crossref metadata gives Whitaker's affiliations as Honorary Consultant Psychiatrist, Royal Women's Hospital, Melbourne, and Lecturer in the Social Studies and Criminology Departments of the University of Melbourne.
+
+The metadata establishes authorship, publication dates, pagination, journal and affiliations. It does **not** establish that Newhaven was the study site, identify the patients, prove the hospital's operator, or prove the nature of Whitaker's role there. The original MJA article text was not inspected in this pass. Publisher PDF/full-text requests returned HTTP 403; the Google Books volume result did not yield the matching page text; and an archival catalogue lead for a Part I reprint at Purdue University was not directly accessible in this check. These are access limitations, not evidence that no lawful copy exists.
+
+**Robjohns correction:** The nearby *Med J Aust* citation for H. C. Robjohns is a different article: “Incidence of Osteoporosis in Ambulant Patients Admitted to the Queen Elizabeth Home, a Special Hospital for the Aged,” PubMed PMID **14105436**, *Med J Aust* 1, pp. 41–44, 11 January 1964, DOI **10.5694/j.1326-5377.1964.tb133784.x**. Crossref identifies affiliations at Marryatville, South Australia, and Queen Elizabeth Home, Ballarat, Victoria. This metadata points to an osteoporosis/aged-care paper concerning Queen Elizabeth Home, Ballarat, not Newhaven. It must not be used as Newhaven evidence without independent full-text confirmation.
+
+**Secondary pointer kept separate:** The 2026 *Journal of Australian Studies* article by Watts, Clark and Munday cites Whitaker's 1964 Part I and Part II papers and reports that he recruited patients at Newhaven. That is a later secondary synthesis; it is useful for locating the primary papers but does not substitute for inspecting them. The 1964 metadata and the 1952–1959 Trove evidence therefore justify a **primary-publication retrieval lead**, not a FACT that Whitaker conducted the reported study at Newhaven.
+
+**Current evidentiary result**
+
+- **FACT / CONFIRMED:** the two Whitaker MJA articles and the separate Robjohns Queen Elizabeth Home article exist with the bibliographic metadata listed above.
+- **INVESTIGATIVE LEAD:** obtain the original Whitaker Part I and Part II pages through lawful library, institutional or publisher access and inspect their acknowledgments, setting, methods, dates, authorship affiliations and any Newhaven wording.
+- **CORRECTION:** Robjohns PMID 14105436/DOI 10.5694/j.1326-5377.1964.tb133784.x is not a Newhaven publication on the verified metadata.
+- **NOT ESTABLISHED:** the MJA study site, Whitaker's exact Newhaven appointment or employment capacity, the relationship between Whitaker and any hospital company, and any connection to The Family.
+
+### 14.64 1964 MJA bibliographic source notes (14 December 2026)
+
+- PubMed E-utilities, Whitaker Part I PMID 14116718: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=14116718&retmode=json
+- Crossref, Whitaker Part I DOI 10.5694/j.1326-5377.1964.tb133752.x: https://api.crossref.org/works/10.5694/j.1326-5377.1964.tb133752.x
+- PubMed E-utilities, Whitaker Part II PMID 14105435: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=14105435&retmode=json
+- Crossref, Whitaker Part II DOI 10.5694/j.1326-5377.1964.tb133783.x: https://api.crossref.org/works/10.5694/j.1326-5377.1964.tb133783.x
+- Wiley DOI landing page, Whitaker Part I: https://doi.org/10.5694/j.1326-5377.1964.tb133752.x
+- Wiley DOI landing page, Whitaker Part II: https://doi.org/10.5694/j.1326-5377.1964.tb133783.x
+- PubMed E-utilities, H. C. Robjohns PMID 14105436: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=14105436&retmode=json
+- PubMed MEDLINE record, H. C. Robjohns PMID 14105436: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=14105436&rettype=medline&retmode=text
+- Crossref, Robjohns DOI 10.5694/j.1326-5377.1964.tb133784.x: https://api.crossref.org/works/10.5694/j.1326-5377.1964.tb133784.x
+- Watts, Clark & Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital,” *Journal of Australian Studies* (2026), secondary pointer: https://doi.org/10.1080/14443058.2026.2655773
+- University of Melbourne, Lomax thesis record, open-access secondary source map: https://minerva-access.unimelb.edu.au/items/9f8aba3b-d745-5bcf-bc25-41da8227968f
+- Purdue University Archives and Special Collections, catalogue lead for a Whitaker Part I reprint, not directly inspected: https://archives.lib.purdue.edu/repositories/2/archival_objects/26224
+- **Access boundary:** only public bibliographic metadata and secondary source pointers were used. No MJA article was represented as full-text inspected, and no patient-level material was sought.
+
+- 2026-12-14: Added §13.68 / §14.64. Verified the two Whitaker MJA citations and corrected the Robjohns lead using PubMed/Crossref metadata. The Whitaker papers remain a primary-publication retrieval lead only; no Newhaven study-site or legal-role claim was upgraded without original-text inspection.
