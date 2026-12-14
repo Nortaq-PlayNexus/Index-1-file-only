@@ -4156,3 +4156,24 @@ The thesis's later chronology is materially different from the previously repeat
 - **Lomax thesis citation path for the 1986 Elias article:** same item; the thesis bibliography identifies “Psychiatric hospital used by cult to shut down after financial troubles”, The Age, 13 November 1986, p. 20. The original newspaper page was not inspected.
 - **Access boundary:** the public 2019 reproduction was read-only inspected. No paid newspaper copy, library microfilm, physical issue, Corporate Affairs filing, police file or other physical record was ordered or retrieved.
 - 2026-12-14: Added §13.71 / §14.67. Inspected The Age's public reproduction of David Elias's 17 August 1987 report, recorded its Newhaven/Kew and attributed “clearing” claims without upgrading them to legal or independently proven facts, and preserved the uninspected 1983/1986 Elias articles as retrieval leads.
+
+### 13.72 Commonwealth Gazette verification of Lance Howard Whitaker bankruptcy proceeding 181/69 (14 December 2026)
+
+**Direct public-record inspection:** The National Library of Australia Trove text for the Commonwealth of Australia Gazette entry dated **29 May 1969**, issue no. 44, p. 3103, was read-only inspected. The heading is **“Bankruptcy District of the State of Victoria — SEQUESTRATION ORDERS.”** It records: **“No 181 of 1969—Re Lance Howard Whitaker, of 34 Rowland Street Kew, medical practitioner”** and gives the **date of order as 14 May 1969**. The entry directs debts due to the estates to the Official Receiver and is signed by the Registrar in Bankruptcy.
+
+**Later official notice:** The official Federal Register of Legislation scan for the **Australian Government Gazette, No. 48, 11 June 1974**, p. 28, under **“DISCHARGES PURSUANT TO SECTION 149,”** records **“181/69—Re Lance Howard Whitaker, 34 Rowland Street, Kew, medical practitioner (14.5.74).”** The notice's format states that the date in parentheses is the effective date of discharge.
+
+**Evidentiary result:** The two official Gazette notices strongly reconcile as stages of one bankruptcy proceeding: proceeding number **181/69**, Lance Howard Whitaker, 34 Rowland Street, Kew, medical practitioner; sequestration/order in May 1969 and a section 149 discharge effective 14 May 1974. This is materially stronger than treating the two notices as separate bankruptcies. The matching proceeding number, name, address and occupation support the reconciliation; the original bankruptcy court file, petition, trustee papers and any reasons were not inspected.
+
+**Classification and limits:** The 1969 Trove/Gazette entry and 1974 Federal Register/Gazette entry are official contemporaneous administrative/legal notices. They establish the notices' contents and a bankruptcy-proceeding chronology. They do not establish the cause of bankruptcy, the nature or profitability of Whitaker's practice, ownership or control of Newhaven, an employment or appointment at Newhaven, membership in The Family, or any allegation of misconduct. The Kew address is a residential/professional address as printed in the Gazette; it must not be converted into a Newhaven address. The 1969 notice's date of order and the 1974 notice's discharge date are not evidence that Whitaker remained at that address continuously throughout the intervening period.
+
+**Current conclusion:** The bankruptcy chronology is now a verified official-record lead for Whitaker's 1969–1974 professional and financial timeline. It narrows the question of whether two Gazette references describe the same proceeding, but leaves the Newhaven role, legal capacity and institutional relationship unresolved.
+
+### 14.68 Commonwealth Gazette bankruptcy source notes (14 December 2026)
+
+- **Commonwealth of Australia Gazette (National: 1901–1973), 29 May 1969, no. 44, p. 3103, “Bankruptcy District of the State of Victoria — Sequestration Orders,” Trove article 241051587:** https://trove.nla.gov.au/newspaper/article/241051587
+- **Trove plain-text rendition of the 1969 entry:** https://trove.nla.gov.au/newspaper/rendition/nla.news-article241051587.txt
+- **Official Federal Register of Legislation scan, Australian Government Gazette no. 48, 11 June 1974, p. 28:** https://www.legislation.gov.au/files/gazettes/historic/1974/1974GN48.pdf
+- **Gazette archive landing page for 1974:** https://www.legislation.gov.au/gazettes/historic/1974
+- **Access boundary:** public Trove text and the public official Gazette scan/search-accessible text were used read-only. No bankruptcy file, petition, trustee record, probate record, title record, paid copy or physical record was ordered or retrieved.
+- 2026-12-14: Added §13.72 / §14.68. Verified the 1969 sequestration order and 1974 section 149 discharge notice, reconciled them by proceeding 181/69, and preserved the limitation that neither notice establishes a Newhaven institutional role.
