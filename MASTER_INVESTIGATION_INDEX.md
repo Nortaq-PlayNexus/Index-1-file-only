@@ -4273,3 +4273,30 @@ PubMed records use the author form **WHITAKER L H** / **Whitaker L H**. The 1952
 - **PROV rate-record guide:** https://prov.vic.gov.au/explore-collection/explore-topic/researching-your-house/rate-records . Explains rate-record formats, potential fields and catalogue search method.
 - **Access boundary:** only public catalogue/collection descriptions and guides were read-only inspected. No Ancestry image or subscription/library access, PROV record order, physical record retrieval, paid copy, or consignment inspection occurred.
 - 2026-12-14: Added §13.75 / §14.71. Identified VPRS 2338 as the City of Kew series underlying the publicly listed 1862–1899 digitised subset; excluded VPRS 2339 as Hawthorn II; retained VPRS 2338/P1 as a qualified public-indexed microfilm/consignment lead pending direct PROV confirmation.
+
+
+### 13.76 Newspapers.com public page-index metadata for David Elias's 1983 and 1986 *The Age* articles (14 December 2026)
+
+**Public metadata inspection:** On 14 December 2026, the public Newspapers.com search and browse APIs were inspected read-only. The search was restricted to publication ID **3673 (The Age, Melbourne)** and to the relevant year, with the phrase **“Sect used drug sessions”** used as the machine-search form of the thesis citation **“Sect ‘used drug sessions’”**.
+
+- The exact-phrase query returned one *The Age* page record: **issue date 23 September 1983; page number 6; Newspapers.com page ID 122503307**. Its viewer URL is recorded below. This is the first public catalogue/index metadata located that supplies a specific publication day for the Elias citation.
+- The public browse response for the *The Age* issue dated **23 September 1983** lists page 6 as child ID **122503307**, confirming that the returned page belongs to that issue. The browse response is an issue/page listing, not an article scan.
+- A separate exact-phrase query for the 1986 citation returned **13 November 1986, page 20, page ID 126250705**, matching the date and page already supplied by Lomax's thesis bibliography. This is metadata corroboration, not inspection of the printed article.
+
+**Page-number conflict and access limitation:** Lomax's inspected thesis bibliography cites the 1983 article as *The Age*, **September 1983, p. 2**. The Newspapers.com exact-phrase result reports **p. 6**. A broader search for **drug sessions** on 23 September also returned page 1 and page 6, showing that search/OCR hits can occur on more than one page of the issue. The available evidence therefore supports **23 September 1983 as the best public metadata identification of the issue date**, but does **not** safely resolve the article's printed page. Page 2 and page 6 must remain parallel references until the original page or a lawful full-page scan is inspected. Direct Newspapers.com viewer/newspage requests returned an access challenge in this pass; no article image, OCR text, or full newspaper page was inspected.
+
+**Classification:** The thesis citation establishes a secondary bibliographic reference; the Newspapers.com API establishes public issue/page-index metadata. Together they provide a strong retrieval lead for the exact issue, but not direct inspection of the Elias article or proof of any claim reported in it. The 1983 date/page conflict is an unresolved source discrepancy, not evidence that either source is necessarily wrong.
+
+**Current result:** The 1983 Elias article can now be searched as **The Age, 23 September 1983, with page 2 reported by Lomax and page 6 returned by public Newspapers.com exact-phrase metadata**. The 1986 citation is independently consistent at **13 November 1986, p. 20** at the metadata level. Neither newspaper article has been represented as directly inspected.
+
+### 14.72 Newspapers.com Elias-article metadata source notes (14 December 2026)
+
+- **1983 exact-phrase search API, publication 3673, date range 1983:** https://www.newspapers.com/api/search/query?start=%2A&count=20&entity-types=page%2Cobituary%2Cmarriage%2Cbirth%2Censlavement%2Ccrime&product=1&sort=score-desc&publication-ids=3673&date-start=1983&date-end=1983&keyword=%22Sect%20used%20drug%20sessions%22
+- **1983 issue browse API, 23 September 1983:** https://www.newspapers.com/api/browse/1/australia/victoria/melbourne/the-age_3673/1983/09/23?all-ancestors=true
+- **1983 returned page viewer reference, page ID 122503307:** https://www.newspapers.com/image/122503307?terms=%22Sect+used+drug+sessions%22
+- **Broader 1983 “drug sessions” search used to test page-hit ambiguity:** https://www.newspapers.com/api/search/query?start=%2A&count=100&entity-types=page%2Cobituary%2Cmarriage%2Cbirth%2Censlavement%2Ccrime&product=1&sort=score-desc&publication-ids=3673&date-start=1983&date-end=1983&keyword=drug%20sessions
+- **1986 exact-phrase search API, publication 3673, date range 1986:** https://www.newspapers.com/api/search/query?start=%2A&count=20&entity-types=page%2Cobituary%2Cmarriage%2Cbirth%2Censlavement%2Ccrime&product=1&sort=score-desc&publication-ids=3673&date-start=1986&date-end=1986&keyword=%22Psychiatric%20hospital%20used%20by%20cult%22
+- **1986 returned page viewer reference, page ID 126250705:** https://www.newspapers.com/image/126250705?terms=%22Psychiatric+hospital+used+by+cult%22
+- **Secondary citation source:** Lomax thesis, University of Melbourne Minerva Access: https://hdl.handle.net/11343/208997
+- **Access boundary:** public API/index metadata was read-only inspected. Direct viewer/newspage requests were access-challenged; no paid newspaper copy, article scan, full-page OCR, physical issue, or library reproduction was ordered or retrieved.
+- 2026-12-14: Added §13.76 / §14.72. Identified 23 September 1983 as the best public metadata issue date for the Elias citation, recorded the Newspapers.com p. 6 result, preserved Lomax's p. 2 citation and the broader-search page-hit ambiguity, and independently matched the 1986 date/page metadata without claiming article inspection.
