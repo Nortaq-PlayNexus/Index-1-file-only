@@ -4651,3 +4651,32 @@ The official 1968 Mental Health Authority report (108 pages) was text-inspected 
 - **Pages inspected:** printed pp. 16–17, 150–152, 196, 216, 219–223 and 229 (with footnotes).
 - **Access boundary:** Public open-access repository PDF was downloaded and read-only inspected. No restricted thesis copy, archival order, paid newspaper copy or physical record was requested or retrieved.
 - **2026-12-15:** Added §13.88 / §14.84. Recorded the thesis's Whitaker–Newhaven evidence, its reported ownership chronology, its reported Whitaker death date, and the unresolved date/name discrepancies without promoting any of them to primary-record fact.
+
+### 13.89 Obituary verification, Gazette identity controls and the 2026 Whitaker scholarly assessment (15 December 2026)
+
+**Whitaker death independently verified:** The Age's public Tributes & Celebrations notice, published 24 November 2012, reads in relevant part “WHITAKER Dr Lance Howard 15.10.1923 20.11.2012. Howard passed away on 20.11.2012 at the Albury Base Hospital.” This independently confirms the dates cited by Lomax's thesis (§13.88, p. 150 n. 635) and closes the Whitaker chronology: born 15 October 1923, died 20 November 2012. It does not establish anything about his medical conduct or Newhaven ownership. Only the name, dates and place of death are recorded here; the notice's family names are deliberately not reproduced.
+
+**Identity controls for earlier Gazette hits:** Two 1970s Gazette pages previously surfaced by a surname search are **not** Lance Howard Whitaker and are excluded:
+- SLV Gazette 13 August 1969, p. 2870: “HAROLD DAVID WHITAKER” appears among trustees of the Willow Grove Public Cemetery.
+- SLV Gazette 4 August 1971, p. 2583: “CHARLES WHITAKER, 2 Carronshore-close, Balwyn” appears among commissioners for taking declarations and affidavits.
+Neither page names Lance Howard Whitaker or connects to Newhaven, Beechworth or psychiatry. Surname co-occurrence is not identity.
+
+**2026 peer-reviewed assessment:** Alison Watts, Eileen Clark and Jennifer Munday, “Dr Howard Whitaker and LSD-Assisted Therapy at Mayday Hills Psychiatric Hospital, Beechworth, Victoria, Australia,” *Journal of Australian Studies*, pp. 202–217, DOI 10.1080/14443058.2026.2655773, published online 13 April 2026. The article's inspected abstract reports that between 1967 and 1975 Whitaker directed a programme for the legal use of LSD and psilocybin in Victoria, draws on interviews with former Mayday Hills staff, and characterises his practices as marred by “misconduct, unscientific methods and evidence of malpractice.” The full text was not accessible (HTTP 403 in earlier attempts), so this is the authors' reported scholarly assessment, not an independently verified finding of misconduct. It concerns the LSD programme and Mayday Hills; it does not establish Newhaven ownership or a Hamilton-Byrne relationship.
+
+**Still-unresolved ownership date conflict:** For the Newhaven owner's death, the sources remain irreconcilable without primary records:
+- Lomax (2017), citing 1983/1986 *The Age*: Jaroslav Villimek died 1964; the widow created the foundation in 1978 and died about 1979.
+- Earlier Cusack-derived notes and a 2024 popular article: the widow died in 1969.
+- PROV catalogue metadata: a 1979 probate grant for **Marion Joan Vilimek** (previously verified), which is consistent with a late-1970s death but does not itself prove the date of death; estate administration may follow a death by years.
+No source inspected names a single legal entity “Newhaven Hospital Foundation” in a public register. The will/probate item and any Corporate Affairs company file remain the records that would resolve the sequence; they are physical/restricted and have not been ordered.
+
+**Classification:** CONFIRMED published death notice for the death dates; CONFIRMED identity exclusions; REPORTED scholarly assessment for the 2026 article; UNRESOLVED for the Villimek death and foundation dates.
+
+### 14.85 Obituary, identity-control and 2026 article source notes (15 December 2026)
+
+- **The Age obituary notice:** https://tributes.theage.com.au/au/obituaries/theage-au/name/lance-whitaker-obituary?id=44437833 , published 24 November 2012; read online. The notice is a family death notice, not a clinical or institutional record.
+- **1969 Gazette identity control:** official issue route for 1969; page 2870, Gazette 72 of 13 August 1969; local OCR copy `C:\Users\PlayNexus\AppData\Local\Temp\opencode\g1969-p2870.txt`. The 1969 page image was previously downloaded from the SLV Gazette archive.
+- **1971 Gazette identity control:** 1971 No. 71, 4 August 1971, p. 2583; local OCR copy `C:\Users\PlayNexus\AppData\Local\Temp\opencode\g1971-p2583.txt`. The 1971 page image was previously downloaded from the same archive.
+- **2026 article metadata:** https://doi.org/10.1080/14443058.2026.2655773 ; Taylor & Francis page https://www.tandfonline.com/doi/full/10.1080/14443058.2026.2655773 ; abstract also indexed at https://researchoutput.csu.edu.au/en/publications/dr-howard-whitaker-and-lsd-assisted-therapy-at-mayday-hills-psych . Authors Alison Watts (Southern Cross University), Eileen Clark and Jennifer Munday (Charles Sturt University). Only the public abstract was inspected; no full text or paywalled PDF was obtained.
+- **2024 popular article repeating the 1969 date:** Entheogenesis Australis, “From Clinical Rooms to Cult Rituals: The Dual Paths of Psychedelic Use in Melbourne” (22 August 2024), https://www.entheogenesis.org/articles-1/melbournes-forgotten-era-the-dawn-of-psychedelic-assisted-therapy-research-and-hallucinogenic-experimentation . It is a derivative web article and is not independent corroboration of the date.
+- **Access boundary:** Public web pages and previously downloaded public Gazette images were read only. No paid newspaper copy, probate file, company file or physical record was ordered or retrieved.
+- **2026-12-15:** Added §13.89 / §14.85 to verify the death dates, exclude unrelated surname hits, record the 2026 abstract, and preserve the unresolved ownership date conflict.
