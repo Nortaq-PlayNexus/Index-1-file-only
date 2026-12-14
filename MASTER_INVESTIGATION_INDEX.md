@@ -3,7 +3,7 @@
 **Repository:** Nortaq-PlayNexus/Index-1-file-only  
 **Canonical file:** `MASTER_INVESTIGATION_INDEX.md`  
 **Status:** Living master index — initial repository population  
-**Last updated:** 5 December 2026  
+**Last updated:** 14 December 2026  
 **Handling:** Research index; preserve source provenance, privacy, and evidentiary distinctions.
 
 > **Scope and integrity note:** This file consolidates the research facts, leads, archive references, and source notes available in the working conversation at the time of initial publication. It is not represented as a byte-for-byte recovery of any earlier index or as a complete inventory of the user's local archive. Earlier provisional IDs are retained where supplied, but must not be treated as canonical until reconciled against the original index. No source, document, archive file, relationship, or allegation is upgraded merely because it appears in this index.
@@ -3918,3 +3918,34 @@ No Newhaven patient records or restricted Health Department file contents were a
 - **Creese:** Phase 30 judgment analysis and red-team review, refs S000848 and S000852. The main archive also preserves the Creese judgment PDF in its originals layer; the analysis remains distinct from the judgment itself.
 - **Archive-control note:** the main archive's AGENTS/architecture require additive, provenance-aware handling, preservation of duplicate/snapshot history, and separation of source documents from derived analysis. Its project memory records 405 Newhaven workspace files hashed and deferred with zero central copies. This single-file index therefore records pointers and conclusions, not duplicated source files or local-only derivatives.
 - **2026-12-14: Added §13.64 / §14.60.** Read-only cross-repository review of the main archive; captured exact Newhaven PROV catalogue leads, 1979/1969 identity conflict, trust/company separation, restricted Health Department file targets, coronial access boundary, Whitaker dossier limitations, Operation Forest record inventory/volume discrepancy, Creese cross-lane controls, and main-archive navigation IDs. Main archive left unchanged; only this index file is the intended write target.
+
+
+### 13.65 Live PROV catalogue verification — probate, Newhaven company and Vilimek Family Trust (14 December 2026)
+
+**Independent catalogue check:** On 14 December 2026, the official Public Record Office Victoria catalogue was queried read-only for the three highest-priority legal-identity leads identified in §13.64. The live catalogue results independently confirm the following metadata. No item was ordered, copied, downloaded, or inspected beyond the public catalogue description.
+
+1. **Marion Joan Vilimek probate and will.** The catalogue returns two open physical records with control symbol **859/072**, residence **Kew**, occupation **Gentlewoman**, nature of grant **Probate**, date of death **18 February 1979**, and date of grant **28 June 1979**:
+   - **VPRS 28/P0009, 859/072 — Grant of probate**: [official record page](https://prov.vic.gov.au/archive/769851B3-F29A-11E9-AE98-35E97D9904B9); box link shown by the catalogue: [P0009 box 171](https://prov.vic.gov.au/archive/RG28-P0009/boxes/171).
+   - **VPRS 7591/P0005, 859/072 — Will; Grant of probate**: [official record page](https://prov.vic.gov.au/archive/30E83072-F615-11E9-AE98-F3ABE4733B62); box link shown by the catalogue: [P0005 box 32](https://prov.vic.gov.au/archive/RG7591-P0005/boxes/32).
+   
+   PROV's current [Wills and probates guide](https://prov.vic.gov.au/explore-collection/explore-topic/wills-and-probates) states that before 1994 the will and probate were kept as separate records and both should be ordered for the complete pre-1994 estate record. The catalogue metadata confirms that an open record exists; it does **not** disclose the will's clauses, executors, beneficiaries, assets, title interests, hospital references, or the identity of any person named in the document.
+
+2. **Newhaven's 1955 corporate case lead.** The official catalogue returns **VPRS 267/P0002, 1955/1981**, an open physical civil case file titled **“Salvatore Adamo v Robert Kiel and Newhaven Private Hospital Proprietary Limited: Civil Case File”**. The plaintiff is Salvatore Adamo; the defendants are Robert Kiel and Newhaven Private Hospital Proprietary Limited. The official record page is [here](https://prov.vic.gov.au/archive/A5E38430-F35D-11E9-AE98-9F498F017C74); the catalogue points to [P0002 box 730](https://prov.vic.gov.au/archive/RG267-P0002/boxes/730). This confirms that the corporate-style name appears in a 1955 Supreme Court catalogue description. It does not establish the hospital's address, shareholders, directors, operator, ownership, allegations, outcome, or continuity after 1955.
+
+3. **Vilimek Family Trust proceeding.** The official catalogue returns **VPRS 18582/P0001, S CI 1990 12951**, an open physical record dated **1990–1991**, titled **“PENWILL JRB MEEHAN MJ AS TRUSTEES OF VILIMEK FAMILY TRUST.”** The official record page is [here](https://prov.vic.gov.au/archive/F0E4C867-FA7A-11E9-AE98-77CF7169627B); the catalogue points to [P0001 box 162](https://prov.vic.gov.au/archive/RG18582-P0001/boxes/162). This confirms that the named trustees and trust name appear in a Supreme Court catalogue description. It does not disclose the trust deed, parties' full identities, beneficiaries, assets, subject property, or any relationship to Newhaven.
+
+**Reference reconciliation control:** The live item pages display the control symbol **859/072** for both the will and probate records. The numerical suffixes 5344 and 3615 recorded in §13.64 came from the main archive's captured catalogue report and are retained as source-reported navigation values; they were not used as the live catalogue's displayed control symbols in this check. Reconcile those legacy navigation values before placing an order or citing them as item-level control symbols.
+
+**Current evidentiary result:** The three legal-record routes are now independently verified as open, physical PROV catalogue targets. None has been ordered or read. The reported c.1969 death/transfer chronology, the 1979 Vilimek probate's identity/estate contents, the Newhaven company's legal continuity, the trust's subject property, and any connection among company, trust, foundation, freehold owner, operator, or The Family remain **NOT ESTABLISHED**.
+
+### 14.61 Live PROV catalogue verification source notes (14 December 2026)
+
+- **PROV Wills and probates topic search and guidance:** https://prov.vic.gov.au/explore-collection/explore-topic/wills-and-probates . The guide states that pre-1994 wills and probate files are separate and both are needed for the complete record.
+- **PROV VPRS 28/P0009, 859/072:** https://prov.vic.gov.au/archive/769851B3-F29A-11E9-AE98-35E97D9904B9 . Open, physical, North Melbourne; Marion Joan Vilimek; grant 28 June 1979; death 18 February 1979.
+- **PROV VPRS 7591/P0005, 859/072:** https://prov.vic.gov.au/archive/30E83072-F615-11E9-AE98-F3ABE4733B62 . Open, physical, North Melbourne; Marion Joan Vilimek; will/grant of probate; grant 28 June 1979; death 18 February 1979.
+- **PROV VPRS 267/P0002, 1955/1981:** https://prov.vic.gov.au/archive/A5E38430-F35D-11E9-AE98-9F498F017C74 . Open, physical, North Melbourne; Salvatore Adamo v Robert Kiel and Newhaven Private Hospital Proprietary Limited.
+- **PROV VPRS 18582/P0001, S CI 1990 12951:** https://prov.vic.gov.au/archive/F0E4C867-FA7A-11E9-AE98-77CF7169627B . Open, physical, North Melbourne; PENWILL JRB MEEHAN MJ AS TRUSTEES OF VILIMEK FAMILY TRUST; 1990–1991.
+- **PROV box references shown by the record pages:** VPRS 28/P0009 box 171; VPRS 7591/P0005 box 32; VPRS 267/P0002 box 730; VPRS 18582/P0001 box 162. These are retrieval aids, not evidence of file contents.
+- **Access boundary:** no PROV item was ordered, copied, downloaded, or opened beyond public catalogue metadata; no patient-level or restricted record was sought.
+
+- 2026-12-14: Added §13.65 / §14.61. Independently verified the open physical catalogue targets for Marion Joan Vilimek's 1979 will and probate, the 1955 Newhaven corporate case, and the 1990–1991 Vilimek Family Trust proceeding. Recorded official item and box links, the pre-1994 requirement to obtain both will and probate, and the discrepancy between live control symbol 859/072 and legacy navigation suffixes reported by the main archive. No record was ordered or inspected; no substantive ownership, trust, operator, or relationship claim was upgraded.
