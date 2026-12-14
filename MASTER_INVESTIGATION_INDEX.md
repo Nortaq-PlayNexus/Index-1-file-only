@@ -4069,3 +4069,40 @@ The metadata establishes authorship, publication dates, pagination, journal and 
 - **Access boundary:** only public bibliographic metadata and secondary source pointers were used. No MJA article was represented as full-text inspected, and no patient-level material was sought.
 
 - 2026-12-14: Added §13.68 / §14.64. Verified the two Whitaker MJA citations and corrected the Robjohns lead using PubMed/Crossref metadata. The Whitaker papers remain a primary-publication retrieval lead only; no Newhaven study-site or legal-role claim was upgraded without original-text inspection.
+
+### 13.69 Open-access University of Melbourne thesis inspection — Whitaker, directory and foundation retrieval leads (14 December 2026)
+
+**Public repository item and access boundary:** On 14 December 2026, the University of Melbourne's Minerva Access DSpace item for Megan Kristine Lomax's 2017 PhD thesis, *Beyond the aetiology debate: the “great LSD scandal” at Newhaven Private Hospital & the social foundations of mental health legislation in Victoria, Australia*, was inspected read-only. The public repository API identifies the item and its ORIGINAL bitstream, a 3,818,253-byte PDF titled “PHD THESIS FINAL - MEGAN KRISTINE LOMAX.pdf”. The downloaded public bitstream has SHA-256 319b046921ee330f2695b211d44b32db4c2a430fca08f5ca4cbfbb606eb3d495. The repository's displayed terms permit downloading, printing and saving whole works for personal non-commercial use with attribution; no patient-level material was sought and no restricted record was requested.
+
+**Directly inspected thesis pages and what they establish as a secondary academic source**
+
+- In the chapter headed “The Newhaven study” (thesis printed pp. 150–158), Lomax states that Whitaker had “a number of beds” at Newhaven Private Hospital, describes Newhaven as a small psychiatric facility in Kew, and reports that the study commenced in 1961. The thesis describes the treatment group as 100 consecutive patients and cites Whitaker's Part I pp. 5–8 and Part II pp. 36–41. It also notes that Whitaker thanked the staff of Newhaven Private Hospital in Part II p. 41. This is an inspected academic account and citation chain, not an inspection of the 1964 MJA originals; it upgrades the Whitaker/Newhaven connection only to a **secondary-source lead**, not to a direct primary-text fact in this index.
+- The thesis quotes the 1955 Stoller and Arscott report's listing of Newhaven under Victorian private psychiatric hospitals: “30 beds - male and female. O.T. [occupational therapy] was done here. Full-coma insulin (six average).” Lomax cites *Report on Mental Health Facilities and Needs of Australia*, p. 89. The report is a Commonwealth government publication and its National Library of Australia catalogue record was checked, but the physical volume was not ordered or copied. The quoted description is therefore recorded as **reported through the thesis**, not as directly inspected government-report text.
+- In footnote 639 and the surrounding text, the thesis reports a property/name sequence: the mansion at 86 Normanby Road was originally “Goldthorns”; it became Wondong Private Hospital after a 1940 sale/subdivision; Sands and McDougall is said to list it as Wondong Convalescent Hospital in 1942 and as Newhaven Private Hospital from 1958 to 1974. The thesis's directory statement is a useful year-range retrieval lead, but the underlying directory volumes and page entries were not inspected. It is not independent primary confirmation of the address chain or legal continuity.
+- On thesis pp. 220–221, Lomax attributes a later ownership/foundation chronology to David Elias's 1983 and 1986 *Age* investigations and their reported access to Corporate Affairs documents. The thesis reports that those investigations described Newhaven in the 1960s–1970s as owned and operated by Jaroslav Villimek and his wife; that the wife initially held director and matron roles; that Jaroslav died in 1964; that a tax-free not-for-profit foundation was created in 1978 naming Anne Hamilton-Byrne as trustee and executor; and that, after the wife's reported death in 1979, Hamilton-Byrne became director of the foundation. These are **secondary reports of newspaper investigations and purported Corporate Affairs material**, not inspected Corporate Affairs filings, trust instruments, title records or newspaper pages.
+
+**Chronology and identity control**
+
+The thesis's later chronology is materially different from the previously repeated “owner died in 1969 / foundation transfer in 1969” account. The 1979 PROV probate catalogue metadata independently records a Marion Joan Vilimek death on 18 February 1979 and grant on 28 June 1979, but does not establish Newhaven ownership or prove that she is the “wife” described by the thesis. The thesis, the 1969 secondary claim, and the 1979 catalogue metadata must remain parallel leads until the relevant Elias articles, Corporate Affairs records, probate file, trust/foundation instrument and title evidence are inspected. No identity equivalence among Jaroslav, Marion Joan, Joy or Joan Vilimek is inferred here.
+
+**Result**
+
+- **CONFIRMED:** a publicly accessible University of Melbourne thesis exists; its repository item, original PDF bitstream, date, author and SHA-256 were recorded, and the cited Newhaven/Whitaker pages were read.
+- **SECONDARY REPORT / RETRIEVAL LEAD:** the thesis supplies a detailed citation path to the 1964 Whitaker articles, the 1955 Stoller report, Sands and McDougall directory volumes, and the 1983/1986 *Age* investigations.
+- **CORRECTION / UNRESOLVED:** the thesis presents a 1964–1979 Villimek/foundation chronology that conflicts with the previously repeated 1969 transfer account; neither chronology is upgraded to legal fact.
+- **NOT ESTABLISHED:** the direct MJA wording, the legal operator or owner, the directory page entries, the foundation's legal name or instrument, the Corporate Affairs entities/filings, the identity of the relevant Vilimek individuals, or the title/lease chain.
+
+### 14.65 University of Melbourne thesis and linked catalogue source notes (14 December 2026)
+
+- University of Melbourne Minerva Access handle: https://hdl.handle.net/11343/208997
+- Minerva Access item record: https://minerva-access.unimelb.edu.au/items/9f8aba3b-d745-5bcf-bc25-41da8227968f
+- Minerva Access public repository API item metadata: https://minerva-access.unimelb.edu.au/server/api/core/items/9f8aba3b-d745-5bcf-bc25-41da8227968f
+- Minerva Access public repository API ORIGINAL bundle: https://minerva-access.unimelb.edu.au/server/api/core/bundles/7010f08e-9ffe-5c56-89e0-9c9dda804840/bitstreams
+- Minerva Access public thesis PDF bitstream: https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/93427cdf-cb5b-593d-b4a0-12663902e527/content
+- National Library of Australia catalogue, Stoller and Arscott, *Report on Mental Health Facilities and Needs of Australia* (1955), catalogue 639146; physical item and unrequested Copies Direct path: https://catalogue.nla.gov.au/catalog/639146
+- Whitaker Part I, DOI: https://doi.org/10.5694/j.1326-5377.1964.tb133752.x
+- Whitaker Part II, DOI: https://doi.org/10.5694/j.1326-5377.1964.tb133783.x
+- Elias article leads as transcribed in the thesis bibliography: *The Age*, “Sect ‘used drug sessions’,” September 1983, p. 2; and “Psychiatric hospital used by cult to shut down after financial troubles,” 13 November 1986, p. 20. The pages were not represented as inspected in this pass.
+- **Access boundary:** the public thesis PDF was read-only inspected under its repository terms. No NLA scan, newspaper copy, Corporate Affairs filing, physical directory, probate file, trust deed or title record was ordered, paid for, or retrieved.
+
+- 2026-12-14: Added §13.69 / §14.65. Inspected the public University of Melbourne thesis bitstream and recorded its provenance hash. Preserved its Whitaker, Stoller-report, directory and foundation claims as secondary-source leads; explicitly separated them from direct primary records and recorded the 1969-versus-1978/1979 chronology conflict without resolving it.
