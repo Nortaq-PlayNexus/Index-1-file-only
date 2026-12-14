@@ -3807,3 +3807,114 @@ PROV's VPRS 8040 guide describes valuation registers for 1930–1979 as property
 - **Research Data Australia**, VPRS 8040 series description, Public Record Office Victoria / Office of the Valuer-General. Describes the registers' lot-by-lot property and ownership information, including dimensions, improvements, sale particulars, taxpayer/owner and title volume/folio where known: https://researchdata.edu.au/vprs-8040-valuation-registers/155483 .
 
 - 2026-12-14: Added §13.63 / §14.59. Identified a more precise permanent archival route for private-hospital identity: PROS 12/05 VAR 3 classes 4.1.1 (permanent summary register) and 4.1.4 (permanent revocation records), with specified data fields and limitations. Distinguished temporary successful-application and registration-change classes to avoid assuming those files survive. Reconfirmed PROV's express inclusion of privately owned hospitals in VPRS 7882/8044/8050 and clarified VPRS 8040's parcel/title cross-reference value. No Newhaven-specific registration file, building file, plan, title instrument or owner/operator identity was retrieved; no agency request was submitted in this research pass.
+
+
+### 13.64 Cross-repository reconciliation: Newhaven, Vilimek, Whitaker, Operation Forest and Creese (14 December 2026)
+
+**Method and preservation boundary**
+
+Read-only review of `Nortaq-PlayNexus/investigation-master-archive-v2`, branch `main`, HEAD `2c7e78ca31a4071826e21b8a5ea86a2aee969990` (11 December 2026). Its `AGENTS.md`, project memory, handover, architecture and relevant canonical-workspace records were inspected. The source repository was not modified. The single-file index remains the only write target in this repository. No bulk copying of source files, images, patient records, or derivative folders is authorised or required; this update carries concise findings, source paths, archive cross-references and uncertainty controls only.
+
+The source repository contains a preserved legacy research workspace and many dated snapshots. Repeated copies of the same dossier across snapshots are preservation history, not independent corroboration. Its current mechanical source/document IDs identify repository records and migration rows; they are not independent evidence IDs and must not be confused with the older internal source labels (for example S008, S014, S029, S011) used inside the legacy research.
+
+**A. Newhaven: exact PROV catalogue leads surfaced in the main archive**
+
+The main archive's Phase 32 Newhaven catalogue report records the following official PROV catalogue metadata. These are catalogue entries for physical records, not records whose contents have been inspected:
+
+| PROV reference | Catalogue description / date | What it establishes | What it does not establish |
+|---|---|---|---|
+| `VPRS 7591/P0005/5344` (duplicate-series entry `VPRS 28/P0009/3615`) | `859/072 Marion Joan Vilimek: Will; Grant of probate`; death 18 February 1979; grant 28 June 1979; residence Kew | A named probate catalogue record and dates for Marion Joan Vilimek | Newhaven ownership, identity with every “Marion/Joy Villimek/Vilimek” secondary reference, or a 1969 death |
+| `VPRS 267/P0002/194845` | 1955/1981 civil case: `Salvatore Adamo v Robert Kiel and Newhaven Private Hospital Proprietary Limited` | An official catalogue entry naming the corporate-style entity **Newhaven Private Hospital Proprietary Limited** in a 1955 civil case | Hospital street address, shareholders, directors, ownership, case allegations, outcome or later corporate continuity |
+| `VPRS 18582/P0001/2644` | S CI 1990 12951; `PENWILL JRB MEEHAN MJ AS TRUSTEES OF VILIMEK FAMILY TRUST`, 1990–1991 | A Supreme Court catalogue description naming persons as trustees of a Vilimek Family Trust | Trust deed, full identities, assets, beneficiaries, or any Newhaven connection |
+
+**High-value restricted Newhaven Health Department items** are also identified in the same PROV catalogue report, all physical records marked access restricted:
+
+- `VPRS 17369/P0001/8037`: “Works & Services — Newhaven — Private Hospitals — Buildings — Plans — Approvals”, circa 1985–1987.
+- `VPRS 17369/P0001/2990`: “Legislation — Newhaven — Private Hospitals — Registrations — Certificates — Proprietors — Transfers”, circa 1985–1995.
+- `VPRS 17369/P0001/6616`: “Private Hospitals — Newhaven — Staffing — Nurses — Directors — Managers — Applications — Approvals”, circa 1986.
+- `VPRS 17369/P0001/6676`: “Private Hospitals Establishments — Royal Commissions — Investigations — Activities — Newhaven”, catalogue date circa 1995. This item date appears later than the stated 1986–1992 parent-series span and requires direct PROV clarification; do not silently resolve the date discrepancy.
+
+These four item references materially improve the earlier generic Health Department search route. They provide distinct documentary targets for buildings/approvals, registration/proprietor transfers, staffing/directors/managers and investigations. Their catalogue descriptions do not reveal their contents, prove wrongdoing, or identify any clinician's conduct. Because access is restricted, use the PROV access-review process and ask for the applicable restriction basis, review date and lawful access route; do not seek patient-level material.
+
+**B. The 1969 / 1979 identity and succession contradiction remains open**
+
+The legacy research describes a secondary/academic claim that after an owner's death in 1969 Newhaven passed into the control of a tax-exempt non-profit foundation, with Anne Hamilton-Byrne reportedly a joint trustee and executor. The foundation's legal name, governing instrument and appointment instrument were not identified. The main archive's trustee register classifies these as unverified secondary/academic claims.
+
+The official 1979 probate catalogue entry for **Marion Joan Vilimek** (death 18 February 1979; grant 28 June 1979) conflicts with the reported c.1969 death chronology if the two references are assumed to concern the same person. That assumption is not justified. The main archive also records spelling/name variants “Marion”, “Marion Joan”, “Villimek”, “Vilimek” and “Joy Vilimek”; no identity merge should be made without a will, death record, probate file, or other primary identity bridge. The 1979 probate file is open catalogue metadata but its physical contents were not acquired.
+
+The 1955 corporate defendant and 1990–1991 Vilimek Family Trust trustees are separate legal leads. No evidence yet joins the hospital company, the trust, the unidentified post-1969 foundation, any freehold owner, or the hospital's later operator. Do not collapse company, trust, foundation, proprietor, operator, trustee, executor, freehold owner and clinician into one role.
+
+**C. Coronial route and limits**
+
+The main archive records `VPRS 24/P0010` as a closed 1992 Inquest Deposition Files consignment containing 565 items, control symbols `920001`–`920563`. No item for the reported 1975 Newhaven patient death or 1992 inquest was identified. Exact item searches for the consignment endpoints and searches for Newhaven/Vilimek in the relevant index series returned no target. The report also identifies older inquests where “Newhaven” is a hearing location (1926, 1933 and 1947); these are not evidence about the later hospital or reported 1975 death. A closed consignment-level record is not an identified case file, and a zero-result catalogue search is not proof of non-existence.
+
+The Coroners Court access route recorded in the main archive is Form 45 for non-public coronial documents, subject to the coroner being satisfied that the applicant has sufficient interest and any imposed conditions. No Form 45 request was submitted. The 1992 inquest finding currently appears only through secondary summaries in the legacy workspace; primary inquest documents have not been inspected.
+
+**D. Howard and Elizabeth Whitaker: retain as leads, not findings**
+
+The main archive's person dossiers describe Howard Whitaker as a psychiatrist reportedly associated with Newhaven and The Family, while explicitly stating that professional credentials, employment dates and exact roles require verification. It records no identified criminal conviction, civil liability finding or professional disciplinary outcome against him in the reviewed workspace. Elizabeth Whitaker's dossier describes a reported relationship to Howard and secondary reports of association/co-defendant status; the relevant primary court record and precise legal outcome were not present in that dossier. These dossiers are secondary-source summaries, not independent corroboration.
+
+The Newhaven institutional dossier itself says no hospital admission records, internal correspondence, policies, licensing decisions or patient records were reviewed. It expressly warns against treating professional association or a name appearing in a source as proof of knowledge or participation in misconduct. Preserve this evidentiary boundary. Priority is registration/employment/appointment documentation and primary court or regulator records, not repetition of allegations.
+
+**E. Operation Forest: archival gap and two competing volume claims**
+
+The main archive's Phase 18 file index and evidence map structure reported Operation Forest records into specific retrieval targets: initial 1987 Monbulk contact/reports; an early-1988 instruction; a mid-1989 taskforce recommendation; December 1989 taskforce establishment; operational orders/running sheets; witness statements/interviews; a reported c.1990 Peter Kibby handwritten statement (about 365 pages); warrants, seizure inventories and property receipts; financial/identity/property enquiries; international liaison; briefs/evidence compilations; and an end-of-taskforce report. These are reported leads attributed mainly to parliamentary testimony and secondary timelines. The operational originals, file numbers and a confirmed PROV transfer inventory were not recovered in that phase.
+
+Two different reported archive-volume figures occur in the main archive: Phase 18 testimony summary records a claim of **more than 40,000 pages/documents and tapes** filed at state archives, while Phase 32's inventory records an approximately **35,000-page** secondary claim as unverified. Keep both as distinct attributed estimates; neither is a verified count or inventory. The custodian and transfer reference remain unconfirmed. The main archive explicitly says it is not yet possible to determine whether Operation Forest investigated particular assets, aliases, titles or witnesses when the underlying police material is unavailable.
+
+Creese [2022] VSC 153, para 72 (as analysed in the main archive) records later police-record review, discovery and FOI activity in the civil proceeding; para 73 records asset/alias investigation activity. The underlying police schedules, FOI agency/date/outcome logs, asset schedules and alias schedules were not present. This later civil-litigation work must not be equated with the original Operation Forest file or treated as proof of what the taskforce did or did not investigate.
+
+**F. Creese cross-reference: useful legal context, not a Newhaven ownership bridge**
+
+The main archive's judgment analysis identifies *Creese v Life For All Creatures Ltd* [2022] VSC 153, proceeding S CI 2017 03007. The judgment records LFAC's former name Hamilton-Byrne Ltd for 18 April 2001–17 April 2002 and Anne Hamilton-Byrne's directorship from 18 April 2001 to 3 April 2004. It records the settlement approval process, a $600,000 settlement without admission of liability, and the two Olinda property transfers discussed in the proceeding. The judgment is a settlement-approval decision, not a merits finding on historical abuse allegations or the pleaded s 172 claim. The main archive's red-team review specifically warns against treating the settlement, probate inventory, property transfers or missing police files as proof of fraud, concealed assets or police failure.
+
+This is a useful cross-lane reference for the documented later corporate identity of LFAC/Hamilton-Byrne Ltd and for the fact that civil lawyers later reviewed police material and pursued FOI/discovery work. It does not establish that LFAC, Hamilton-Byrne Ltd, the unidentified Newhaven foundation, the Vilimek Family Trust or Newhaven Hospital were the same entity or shared property. A documentary bridge is still required.
+
+**G. Main-archive navigation and source pointers**
+
+The following canonical-workspace records were read in the main archive. The paths are preserved here for traceability; the main repository remains unchanged:
+
+- Newhaven PROV catalogue report: `00_ADMINISTRATION/CONTROL/LEGACY_SOURCE_ARCHIVE/MASTER_ARCHIVE/01_PHASES/CANONICAL_WORKSPACE/PHASE_32/04_NEWHAVEN/prov_catalogue_search.md`.
+- Foundation identity and gaps: same directory, `foundation_identity.md` and `missing_records.md`.
+- Property and trustee leads: same directory, `property_chronology.csv` and `01_MASTER_INDEX/REGISTERS/LEGACY_SOURCE_ARCHIVE/MASTER_ARCHIVE/01_PHASES/CANONICAL_WORKSPACE/PHASE_32/04_NEWHAVEN/trustee_register.csv`.
+- Newhaven institutional/person dossiers: `.../dossiers/institutions/newhaven_hospital.md`; `.../dossiers/individuals/E002_anne_hamilton_byrne.md`, `E016_elizabeth_whitaker.md`, `E021_marion_villimek.md`, `E023_howard_whitaker.md`.
+- Later Newhaven reconstruction: `.../PHASE_35/04_MEDICAL_AND_PSYCHIATRIC/newhaven_reconstruction.md`.
+- Operation Forest access, inventory and holders: `.../PHASE_32/06_OPERATION_FOREST/` (`access_pathways.md`, `archival_inventory.csv`, `operation_forest_missing_material.md`, `record_holders.csv`).
+- Operation Forest primary-record map: `11_RESEARCH_ANALYSIS/REPORTS/LEGACY_SOURCE_ARCHIVE/MASTER_ARCHIVE/01_PHASES/CANONICAL_WORKSPACE/reports/phase18/OPERATION_FOREST_EVIDENCE_MAP.md`, `OPERATION_FOREST_FILE_INDEX.csv`, `OPERATION_FOREST_PRIMARY_RECORDS.md`.
+- Operation Forest comparisons: `.../phase26/OPERATION_FOREST_COMPARISON.md` and `.../phase27/OPERATION_FOREST_EVIDENCE_REVIEW.md`.
+- Creese legal analysis and red-team control: `.../phase30/CREESE_2022_JUDGMENT_ANALYSIS.md` and `CREESE_RED_TEAM_REVIEW.md`.
+
+The main archive's current mechanical source/document cross-references include S000084–S000088 (Phase 32 Newhaven records), S000095–S000098 (Phase 32 Operation Forest records), S000184 (Phase 35 Newhaven reconstruction), S000670 (Anne dossier), S000673 (Elizabeth dossier), S000677 (Marion dossier), S000679 (Howard dossier), S000686 (Newhaven institutional dossier), S000821 and S000838 (Operation Forest comparisons), and S000848/S000852 (Creese analysis/red-team review), with corresponding D000-series document references in that repository. These are navigation aids for administrative/derived research files, not primary-evidence confirmations. The main archive's README/project memory records that the Newhaven whole-PC batch hashed 405 files and deferred them with zero central copies; that is a scope/handling record, not proof that the underlying files are absent from the researcher's local workspace.
+
+**H. Updated retrieval priorities**
+
+1. Order or request inspection of the open physical probate file `VPRS 7591/P0005/5344` (and use `VPRS 28/P0009/3615` as the duplicate-series catalogue reference). Establish the full will, identity details, estate, executors and any hospital/company/trust references. Do not infer that this resolves the reported 1969 account until the document is read.
+2. Seek the 1955 civil case file `VPRS 267/P0002/194845` and identify the named company's address, parties, claim type, representation and disposition from the file itself.
+3. Seek `VPRS 18582/P0001/2644` to identify the Vilimek Family Trust's deed, parties, subject property and relationship, if any, to Newhaven.
+4. Submit a focused PROV access review for restricted Newhaven Health Department items `VPRS 17369/P0001/8037`, `/2990`, `/6616` and `/6676`; ask about the /6676 date/series discrepancy and whether any releasable administrative index, access decision or redacted extract exists.
+5. Ask PROV to identify the exact 1992 inquest item within `VPRS 24/P0010`, if possible, using the reported 1975 death/inquest particulars and all known name/facility variants; if the item remains unidentified, seek catalogue staff guidance rather than treating the consignment as a hit.
+6. Obtain the primary Form 45/inquest file only through the lawful access test; do not seek patient-level clinical material outside an authorised and appropriate process.
+7. For Operation Forest, request the original transfer inventory, accession/consignment reference, file list, page/tape count methodology and any retained index from Victoria Police/PROV; separately request the Creese discovery/FOI/asset/alias schedules through the appropriate court/party access route. Compare only after both schedules are available.
+8. Verify Howard Whitaker's registration/employment and any formal Newhaven appointment through lawful professional/health administrative records; keep this separate from the reported social association with The Family.
+
+**Evidence classification and conclusion**
+
+- **FACT / CONFIRMED as catalogue metadata:** the exact PROV catalogue entries and descriptions listed above exist as recorded in the main archive's captured catalogue responses.
+- **FACT / CONFIRMED as archive content:** the main archive contains the named research reports, registers, dossiers and comparison documents at the paths listed above.
+- **INVESTIGATIVE LEAD:** the 1955 hospital company, 1979 Vilimek probate, 1990–91 trust proceeding, four restricted Health Department files, 1992 inquest consignment, and reported Foundation/trustee arrangement.
+- **SECONDARY_REPORT / UNVERIFIED:** reported 1969 foundation transfer, Anne Hamilton-Byrne trustee/executor role, Marion's Newhaven ownership/management and Howard/Elizabeth Whitaker roles.
+- **NOT ESTABLISHED:** the foundation's identity; whether Marion Joan Vilimek is the same person described as dying c.1969; Newhaven's historic freehold owner, proprietor, operator and registration holder; any trust/foundation/company relationship; exact Whitaker professional role; full Operation Forest archive volume/custody; or any omission by police.
+
+No Newhaven patient records or restricted Health Department file contents were accessed. No physical PROV file was ordered, no Form 45 or FOI request was submitted, and no new substantive entity, relationship, claim, event, evidence or case IDs were created.
+
+### 14.60 Main-archive reconciliation source notes (14 December 2026)
+
+- **Nortaq-PlayNexus/investigation-master-archive-v2**, branch `main`, inspected HEAD `2c7e78ca31a4071826e21b8a5ea86a2aee969990`, read-only. Governance files read: `AGENTS.md`, `PROJECT_MEMORY.md`, `memory/HANDOVER.md`, `memory/SESSION_LOG.md`, `ARCHITECTURE.md`, `README.md`.
+- **PROV catalogue capture/report:** main archive Phase 32 Newhaven report at `00_ADMINISTRATION/CONTROL/LEGACY_SOURCE_ARCHIVE/MASTER_ARCHIVE/01_PHASES/CANONICAL_WORKSPACE/PHASE_32/04_NEWHAVEN/prov_catalogue_search.md`; it records the catalogue identifiers and access/date details transcribed in §13.64. Its embedded legacy source label is S029. The catalogue metadata is not a substitute for the physical files.
+- **Newhaven foundation/property/trustee work:** `foundation_identity.md`, `missing_records.md`, `property_chronology.csv`, and `trustee_register.csv` in the same Phase 32 directory. The main archive's current mechanical source refs include S000084–S000088; corresponding D000084–D000088.
+- **Newhaven person/institution dossiers:** E002, E016, E021, E023 and Newhaven Hospital dossier in the canonical workspace; current mechanical refs S000670, S000673, S000677, S000679 and S000686, corresponding D000670, D000673, D000677, D000679 and D000686.
+- **Phase 35 Newhaven reconstruction:** `PHASE_35/04_MEDICAL_AND_PSYCHIATRIC/newhaven_reconstruction.md`; current mechanical source ref S000184 / D000184.
+- **Operation Forest:** Phase 18 evidence map, file index and primary-record summary; Phase 32 access pathways, archival inventory, missing-material list and record-holder list; Phase 26/27 comparisons. Current mechanical refs include S000095–S000098, S000821 and S000838. The original file index marks its detailed operational targets “searched — not located” or custodian unconfirmed.
+- **Creese:** Phase 30 judgment analysis and red-team review, refs S000848 and S000852. The main archive also preserves the Creese judgment PDF in its originals layer; the analysis remains distinct from the judgment itself.
+- **Archive-control note:** the main archive's AGENTS/architecture require additive, provenance-aware handling, preservation of duplicate/snapshot history, and separation of source documents from derived analysis. Its project memory records 405 Newhaven workspace files hashed and deferred with zero central copies. This single-file index therefore records pointers and conclusions, not duplicated source files or local-only derivatives.
+- **2026-12-14: Added §13.64 / §14.60.** Read-only cross-repository review of the main archive; captured exact Newhaven PROV catalogue leads, 1979/1969 identity conflict, trust/company separation, restricted Health Department file targets, coronial access boundary, Whitaker dossier limitations, Operation Forest record inventory/volume discrepancy, Creese cross-lane controls, and main-archive navigation IDs. Main archive left unchanged; only this index file is the intended write target.
