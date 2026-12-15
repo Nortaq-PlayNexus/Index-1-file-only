@@ -4698,3 +4698,21 @@ The citation trail was checked: Johnston 2015 is Chris Johnston, “Notorious Cu
 - **Cited source inspected:** Chris Johnston, “Notorious Cult ‘Lodge’ in Legal Battle,” *Sydney Morning Herald*, 7 April 2015, https://bit.ly/3P1j8Nc (resolved to smh.com.au). Read online; it concerns Ferny Creek/Santiniketan Lodge.
 - **Access boundary:** Public open-access PDF and public newspaper page were read only. No paywalled court file, probate item or company record was ordered or retrieved.
 - **2026-12-15:** Added §13.90 / §14.86 to test the 1969 citation trail without adopting either the 1969 or the 1978/79 chronology.
+
+### 13.91 Later-career Gazette boundary: Group II names no hospital; no 1979–2000 Whitaker appointment found (16 December 2026)
+
+**Group II entry:** The 6 January 1978 Gazette page 44 entry (orders of 20 December 1977) reads “LANCE HOWARD WHITAKER, MB, BS, DPM. to be Psychiatrist Superintendent, Group II, Mental Hygiene Branch, Department of Health, pursuant to the provisions of section 20 (3) of the Mental Health Act 1959.” The adjacent entries on the inspected page are cemetery trustees and an unrelated Necropolis fee scale. The page gives **no hospital or town** for Group II. It must not be read as a Mayday Hills, Beechworth, Footscray or Newhaven appointment.
+
+**Later-career index search:** The public SLV Gazette search index was queried read-only for “Whitaker” restricted to 1979–2000, and for “Mental Health Review Board” with Whitaker in the same bounded period. The Whitaker query returned only three unrelated estate-notice pages: 4 January 1996 p. 1661 (Josephine Mary Whitaker), 10 July 1997 p. 1661 (Josephine Mary Whitaker), and 30 January 1997 p. 205 (T. V. R. Whitaker). The Mental Health Review Board query returned no Whitaker result. These are document/index-bounded negatives, not proof of absence from all Gazette issues or from the Board's own records.
+
+**Consequence:** A 2024 popular article's statements that Whitaker served on the Victorian Mental Health Review Board until 1998 and retired in 2002 remain unverified secondary claims. They are not used to extend the official appointment chronology. His verified public chronology ends with the November 1978 Footscray appointment; his death on 20 November 2012 is independently confirmed.
+
+**Classification:** CONFIRMED page text and index-search result; later-career claims remain REPORTED/UNVERIFIED.
+
+### 14.87 Later-career source notes (16 December 2026)
+
+- **1978 Group II page:** 1978 No. 1, 6 January 1978, p. 44; local OCR `C:\Users\PlayNexus\AppData\Local\Temp\opencode\g1978-1-p44.txt`; official page image and issue PDF URLs are recorded in §14.76.
+- **Gazette index:** the public SLV search index (https://gazette.slv.vic.gov.au/search/) was queried read-only with date filters for 1979–2000. Results: three unrelated Whitaker estate notices; zero Mental Health Review Board + Whitaker hits. Index summaries are discovery metadata; no later Whitaker page was inspected because none was returned.
+- **2024 later-career claims:** Entheogenesis Australis, “From Clinical Rooms to Cult Rituals” (22 August 2024), https://www.entheogenesis.org/articles-1/melbournes-forgotten-era-the-dawn-of-psychedelic-assisted-therapy-research-and-hallucinogenic-experimentation . It is a derivative web article; its statements about Board service and retirement were not independently verified.
+- **Access boundary:** Public index metadata and previously downloaded public Gazette images were used read-only. No Board personnel record, paid copy or physical record was ordered.
+- **2026-12-16:** Added §13.91 / §14.87 to bound the Group II wording and close the later-career index lane without adopting unverified claims.
