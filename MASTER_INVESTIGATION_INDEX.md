@@ -4680,3 +4680,21 @@ No source inspected names a single legal entity “Newhaven Hospital Foundation�
 - **2024 popular article repeating the 1969 date:** Entheogenesis Australis, “From Clinical Rooms to Cult Rituals: The Dual Paths of Psychedelic Use in Melbourne” (22 August 2024), https://www.entheogenesis.org/articles-1/melbournes-forgotten-era-the-dawn-of-psychedelic-assisted-therapy-research-and-hallucinogenic-experimentation . It is a derivative web article and is not independent corroboration of the date.
 - **Access boundary:** Public web pages and previously downloaded public Gazette images were read only. No paid newspaper copy, probate file, company file or physical record was ordered or retrieved.
 - **2026-12-15:** Added §13.89 / §14.85 to verify the death dates, exclude unrelated surname hits, record the 2026 abstract, and preserve the unresolved ownership date conflict.
+
+### 13.90 Cusack 2025 repeats the 1969 Newhaven control date, but its cited source does not resolve it (15 December 2026)
+
+A newer peer-reviewed Cusack article, “Revisiting Anne Hamilton-Byrne: New Evidence for Studying Australia's Most Notorious ‘Cult’,” *Journal of CESNUR* 9, no. 1 (2025): 3–15, was downloaded and inspected. It describes Howard Whitaker (1923–2012) as a Newhaven Clinic psychiatrist and an initiate of Anne Hamilton-Byrne, reports that medical and nursing personnel in the group worked there and other members were treated as LSD patients, and states: “By 1969, the clinic passed into the control of a ‘tax exempt, non-profit making foundation... with Anne Hamilton-Byrne being joint trustee and executor’” (p. 6), citing **Johnston 2015**.
+
+The citation trail was checked: Johnston 2015 is Chris Johnston, “Notorious Cult ‘Lodge’ in Legal Battle,” *Sydney Morning Herald*, 7 April 2015. The article was fetched through the published bit.ly link and read. In the inspected text it concerns ownership of Santiniketan Lodge, Ferny Creek, an adverse-possession claim by the Santiniketan Park Association, a 1999 Supreme Court matter involving Peter Kibby, and related Family history. It does **not** mention Newhaven Private Hospital or state a 1969 foundation date.
+
+**Consequence:** the 1969 date is a repeated secondary assertion whose citation, as inspected, does not supply the stated Newhaven chronology. It remains in conflict with Lomax's 2017 account (foundation 1978; widow's death c.1979, citing 1983/1986 *The Age*) and with the 1979 probate-grant catalogue metadata for Marion Joan Vilimek. No date is promoted. The will/probate file and any Corporate Affairs company file remain the primary records needed.
+
+**Classification:** CONFIRMED inspection of the 2025 article and the cited 2015 article; the underlying Newhaven foundation chronology remains UNRESOLVED.
+
+### 14.86 Cusack 2025 source notes (15 December 2026)
+
+- **Open-access article:** Carole M. Cusack, “Revisiting Anne Hamilton-Byrne: New Evidence for Studying Australia's Most Notorious ‘Cult’,” *Journal of CESNUR* 9, no. 1 (2025): 3–15: https://cesnur.net/wp-content/uploads/2025/01/tjoc_9_1_1_cusack.pdf
+- **Downloaded PDF:** 13 pages; local file `C:\Users\PlayNexus\AppData\Local\Temp\opencode\cusack-2025-cesnur.pdf`; SHA-256 `d1077cb4c31ee57285495bf04865ef6bef0ab4387719c88405dafcb51c092351`; text extracted with `pdftotext -layout`. The Newhaven passage is at printed p. 6.
+- **Cited source inspected:** Chris Johnston, “Notorious Cult ‘Lodge’ in Legal Battle,” *Sydney Morning Herald*, 7 April 2015, https://bit.ly/3P1j8Nc (resolved to smh.com.au). Read online; it concerns Ferny Creek/Santiniketan Lodge.
+- **Access boundary:** Public open-access PDF and public newspaper page were read only. No paywalled court file, probate item or company record was ordered or retrieved.
+- **2026-12-15:** Added §13.90 / §14.86 to test the 1969 citation trail without adopting either the 1969 or the 1978/79 chronology.
